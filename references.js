@@ -74,6 +74,11 @@ const references = {
     "Stanford Encyclopedia of Philosophy",
     "https://plato.stanford.edu/archives/spr2024/entries/time-travel-phys/"
   ],
+  "22": [
+    "Time Reversed Acoustics",
+    "Mathias Fink · Physics Today · 1997",
+    "https://physicstoday.aip.org/features/time-reversed-acoustics"
+  ],
   "23": [
     "Philosophy of Statistical Mechanics",
     "Stanford Encyclopedia of Philosophy",
@@ -84,10 +89,20 @@ const references = {
     "C. M. Sánchez et al. · 2020",
     "https://pubmed.ncbi.nlm.nih.gov/32031824/"
   ],
+  "25": [
+    "Arrow of time in cosmology",
+    "S. W. Hawking · 1985",
+    "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.32.2489"
+  ],
   "26": [
     "The Origin of Time Asymmetry",
     "S. W. Hawking et al. · 1993",
     "https://arxiv.org/abs/gr-qc/9301017"
+  ],
+  "27": [
+    "Arrow of time in a recollapsing quantum universe",
+    "C. Kiefer & H. D. Zeh · 1994 preprint",
+    "https://arxiv.org/abs/gr-qc/9402036"
   ],
   "28": [
     "Time",
@@ -108,6 +123,11 @@ const references = {
     "The causal set approach to quantum gravity",
     "Sumati Surya · 2019",
     "https://arxiv.org/abs/1903.11544"
+  ],
+  "32": [
+    "The Teen Brain: 7 Things to Know",
+    "National Institute of Mental Health",
+    "https://www.nimh.nih.gov/health/publications/the-teen-brain-7-things-to-know"
   ],
   "33": [
     "Personal Identity and Ethics",
@@ -168,5 +188,10 @@ const references = {
     "Brane-World Gravity",
     "Maartens & Koyama · 2010",
     "https://arxiv.org/abs/1004.3962"
+  ],
+  "46": [
+    "Brain Development During Adolescence: Neuroscientific Insights Into This Developmental Period",
+    "PubMed Central",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3705203/"
   ]
 };

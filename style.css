@@ -260,3 +260,152 @@ dialog::backdrop{background:#040916ab;backdrop-filter:blur(5px)}
 .jumplink:hover{color:var(--blue)}
 .sources button{padding-inline:10px;font-size:13px}
 @media(min-width:720px) and (max-height:815px){.hero .wrap{min-height:207px}.questions.grid{row-gap:10px}.grid .qcard{min-height:83px;padding-block:11px}}
+
+/* Research links and documents */
+.followup{margin-top:13px;border-color:color-mix(in srgb,var(--violet) 28%,var(--line));background:radial-gradient(ellipse at 10% 110%,#8854c51f,transparent 65%),var(--surface)}
+.followup small,.followup:hover,.bridge small{color:var(--violet)}
+.followup b{color:var(--bg);background:var(--violet)}
+.followup span,.bridge small{display:block;color:var(--faint);font-size:14px;font-weight:400;margin-top:6px}
+.bridge{border-color:var(--violet)}
+.continue{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0}
+.continue a,.scenarios a,.docs-list a{display:flex;gap:14px;align-items:center;font-size:16px;line-height:1.75;color:var(--text);font-weight:550;padding:16px 19px;border-radius:12px;border:1px solid var(--line);background:var(--surface)}
+.continue a:hover,.scenarios a:hover,.docs-list a:hover,.related a:hover,.regHead button:hover,.idlink:hover,.category:hover,.regPages .previous:hover{border-color:var(--cyan);color:var(--cyan)}
+.continue svg:not(.icon){width:35px;height:35px;color:var(--cyan)}
+.continue .icon,.docs-list .icon,.scenarios .icon{margin-inline-start:auto;color:var(--faint)}
+.scenarios,.docs-list{display:grid;gap:11px;margin:18px 0}
+.scenarios a,.docs-list a{padding:16px;gap:17px}
+.scenarios b,.docs-list b{color:var(--cyan);font-size:24px;text-align:center;min-width:42px}
+.docs-list b{font-size:15px;min-width:66px;color:var(--violet)}
+.scenarios small,.docs-list small{display:block;color:var(--faint);font-size:14px;font-weight:400;margin-top:3px}
+.docs-list small{text-align:start;width:fit-content}
+.related{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:15px 0}
+.related a{display:inline-flex;align-items:center;gap:6px;max-width:100%;padding:6px 12px;color:var(--cyan);border-radius:8px;border:1px solid var(--line);font-size:14px;background:var(--surface);line-height:1.7}
+.related bdi{font-weight:700;color:var(--violet)}
+.related .icon{width:15px}
+:root{--amber:#ffb16b;--gold:#e8cf60}
+:root[data-mode=light]{--amber:#a54804;--gold:#876407}
+/* Wave and memory experiments */
+.choiceLab,.waveLab{background:var(--surface);border:1px solid var(--line);border-radius:17px;padding:17px 22px;margin-top:19px}
+.choiceLab h2{margin:0}.choiceLab p{font-size:15px;margin:6px 0}.choiceLab .choices{margin-block:14px}
+#trajectory svg{max-width:440px;margin:auto;display:block;width:100%}
+.pathCode,.signal{font-family:Georgia,serif;text-align:center;font-size:19px;color:var(--text)}
+.signal{margin:12px auto 6px}
+.labTitle,.legend,.result,.labControls label{display:flex;align-items:center;gap:12px}
+.labTitle{justify-content:space-between}
+.labTitle span{display:block;width:fit-content;font:12px monospace;color:var(--faint)}
+.waveLab .choices{margin-top:8px}
+.waveLab .choices button,.choiceLab .choices button{font-size:14px;padding:5px 12px}
+.legend{justify-content:center;gap:27px;font:16px Georgia,serif;margin:10px 0}
+.legend span{display:flex;align-items:center;gap:8px}
+.legend span:before{content:'';width:25px;border-top:solid 3px var(--cyan)}
+.legend span:first-child:before{border-color:var(--violet);border-top-style:dotted}
+.legend span:last-child:before{border-color:var(--amber);border-top-style:dashed}
+#plot{width:100%;max-width:540px;display:block;margin:auto;color:var(--faint);font:14px Arial,sans-serif}
+#plot #original{stroke:var(--violet);stroke-dasharray:1 5}
+#plot #negative{stroke:var(--amber);stroke-dasharray:8 7;stroke-width:2}
+#plot #reversal{stroke:var(--cyan);stroke-width:3}
+.labControls{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin:12px 0}
+.labControls label{flex-wrap:wrap;justify-content:space-between;font-size:14px;gap:3px}
+.labControls output{font-size:15px;font-weight:600;min-width:0}
+.labControls input{width:100%;margin:0;accent-color:var(--cyan);cursor:pointer;height:25px}
+.result{border-top:1px solid var(--line);padding-top:14px;gap:20px}
+.metricBox{line-height:1.25;min-width:98px;text-align:center;background:var(--sub);padding:5px 12px;border-radius:10px;border:1px solid var(--line)}
+.metricBox strong{color:var(--cyan);font-size:25px;display:block;font-variant-numeric:tabular-nums}
+.metricBox small{font-size:13px;color:var(--faint)}
+.result p{margin:0;line-height:1.8;font-size:14px}
+/* Permanent hypothesis index */
+.registry{padding:34px 0 62px}
+.regHead,.regHead button,.idbar,.entryTitle,.kind,.regPages,.compactGroups{display:flex;align-items:center;justify-content:space-between;gap:15px}
+.regHead h1{font-size:clamp(28px,3vw,42px);margin-top:10px;line-height:1.45}
+.regHead button{padding:8px 17px;border-radius:11px;border:1px solid var(--line);background:var(--surface);color:var(--copy);font-size:14px}
+.regIntro{font-size:15px;color:var(--copy);max-width:930px;margin:5px 0 21px}
+.idbar{display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:7px;margin:0 0 27px}
+.idlink{border-radius:8px;border:1px solid var(--line);text-align:center;padding:7px 0;color:var(--copy);font-size:15px;line-height:1.7;font-weight:600;background:var(--surface)}
+.idlink.candidate{border:1px dashed color-mix(in srgb,var(--violet) 56%,transparent);color:var(--violet)}
+.idlink.active{color:var(--bg);background:var(--cyan);border-color:var(--cyan)}
+.idlink.active.candidate{background:var(--violet);border-color:var(--violet)}
+.regLayout{display:grid;grid-template-columns:minmax(245px,27%) minmax(0,1fr);gap:clamp(28px,4.6vw,72px);align-items:start}
+.groupNav{position:sticky;top:calc(var(--top) + 10px);border-inline-end:1px solid var(--line);padding-inline-end:20px}
+.groupLabel{color:var(--faint);font-size:14px;font-weight:500;line-height:1.7;margin-bottom:9px;padding-inline-start:13px}
+.category+.groupLabel{margin-top:15px;color:var(--violet)}
+.category{display:block;border:1px solid transparent;border-radius:11px;padding:9px 13px;color:var(--copy);line-height:1.65;font-size:15px}
+.category small{display:block;color:var(--faint);width:fit-content;font-weight:500;margin-top:2px;word-spacing:3px}
+.category.selected{background:var(--surface);border-color:var(--line);color:var(--cyan)}
+.category.selected:last-child{color:var(--violet)}
+.entryTitle{margin:0 0 16px}
+.entryTitle h2{font-size:23px;line-height:1.6}
+.entryTitle>span{font-size:13px;color:var(--faint);white-space:nowrap}
+.registry .record{margin:0 0 13px;scroll-margin-top:15px}
+.record[open]{border-color:color-mix(in srgb,var(--cyan) 28%,var(--line))}
+.record summary{padding:17px 20px;align-items:flex-start;gap:16px}
+.record summary strong{font-weight:600;color:var(--text);font-size:17px;line-height:1.8;display:block}
+.record .termTitle{display:block;width:fit-content;color:var(--faint);font-weight:450;font-size:14px;margin-bottom:4px;line-height:1.5}
+.record summary b{background:color-mix(in srgb,var(--cyan) 9%,transparent);color:var(--cyan);min-width:46px;line-height:2.5;text-align:center;border-radius:9px}
+.record summary .icon{margin-block-start:13px}
+.record .status{color:var(--faint);font-size:13px;font-weight:500;display:flex;gap:8px;align-items:baseline;margin-top:7px}
+.status:before{content:'';width:8px;height:8px;border-radius:50%;background:var(--tone);flex-shrink:0}
+.tone-orange{--tone:var(--amber)}.tone-yellow{--tone:var(--gold)}.tone-green{--tone:var(--green)}.tone-blue{--tone:var(--blue)}.tone-purple{--tone:var(--violet)}
+.tone-proposed:before{outline:1px dashed var(--violet)}
+.detailBody{color:var(--copy);margin-inline:21px;padding:10px 0 17px;border-top:1px solid var(--line)}
+.detailBody .kind{color:var(--cyan);font-size:14px}
+.detailBody .square{width:32px;height:32px;background:var(--hover)}
+.detailBody .square .icon{width:16px}
+.detailBody .eq{margin:12px 0;background:var(--sub);font-size:20px;overflow-wrap:anywhere;line-height:1.7}
+.detailBody h3{margin:13px 0 3px;color:var(--text);font-size:16px}
+.hyp .detailBody p{margin:3px 0 9px;font-size:16px;line-height:1.94}
+.hyp .detailBody a.ref{display:inline;font-size:13px;margin:0}
+.hyp .detailBody .jumplink{display:inline-flex;margin:5px 0 0;font-size:14px;gap:3px}
+.terms{display:grid;grid-template-columns:1fr 1fr;column-gap:20px;font-size:14px;margin:9px 0}
+.terms div{border-bottom:1px solid var(--line);display:flex;gap:11px;padding:6px 0}
+.terms dt{color:var(--cyan);font-weight:600;width:18px}.terms dd{margin:0}
+.proposalNote{background:color-mix(in srgb,var(--violet) 7%,transparent);padding:10px 15px;border-radius:10px;color:var(--copy);font-size:14px;margin-bottom:13px}
+.regPages{padding-top:10px}
+.regPages a{padding:10px 16px;font-size:14px;border-radius:10px}
+.compactGroups{display:none}
+@media(min-width:866px) and (max-width:1160px){nav{gap:17px;font-size:14px}.top{gap:12px}.brand{gap:6px}.idbar{gap:5px}}
+@media(max-width:865px){
+ .regLayout{display:block}.groupNav{display:none}
+ .compactGroups{display:flex;font-size:14px;gap:11px;margin-bottom:18px}
+ .compactGroups select{padding:8px;border-radius:9px;background:var(--surface);border:1px solid var(--line);flex:1;min-width:0}
+ .entryTitle h2{font-size:21px}
+ .idlink{font-size:14px}
+ .continue a{padding:12px;font-size:14px;gap:9px}
+ .continue svg:not(.icon){width:28px;height:28px}
+}
+@media(max-width:719px){
+ .continue{grid-template-columns:1fr;gap:9px}
+ .scenarios a,.docs-list a{padding:13px;gap:11px;font-size:15px}
+ .scenarios b,.docs-list b{min-width:29px;font-size:18px}
+ .docs-list b{font-size:13px;min-width:44px}
+ .scenarios small,.docs-list small{font-size:13px}
+ .registry{padding-top:20px}
+ .registry .kicker{justify-content:start}
+ .regHead button{display:none}.regHead h1{font-size:25px}
+ .regIntro{font-size:14px;margin-top:7px;margin-bottom:15px}
+ .idbar{grid-template-columns:repeat(6,1fr);gap:6px;margin-bottom:17px}
+ .idlink{padding:6px 0}
+ .idbar:after{content:"پیشنهادهای مستقل";grid-column:span 3;direction:rtl;font-size:12px;color:var(--violet);text-align:center}
+ html:lang(en) .idbar:after{content:"Separate proposals";direction:ltr}
+ .entryTitle{margin-bottom:10px;gap:7px}.entryTitle h2{font-size:17px}.entryTitle>span{font-size:12px}
+ .record summary{padding:12px;gap:10px}.record summary b{min-width:36px;font-size:14px}
+ .record summary strong{font-size:15px;line-height:1.75}.record .termTitle{font-size:12px}
+ .detailBody{margin-inline:14px}
+ .hyp .detailBody p{font-size:15px}
+ .terms{grid-template-columns:1fr}
+ .detailBody .eq{font-size:17px}
+ .regPages a{padding:9px 12px;font-size:13px}
+ .choiceLab,.waveLab{padding:12px}
+ .waveLab .choices button,.choiceLab .choices button{font-size:13px;padding:5px 9px}
+ .labControls{grid-template-columns:1fr;gap:9px}
+ .signal{font-size:16px}.legend{gap:12px;font-size:14px}.legend span{gap:5px}.legend span:before{width:18px}
+ .result{gap:12px}.result p{font-size:13px}.metricBox{min-width:78px}.metricBox strong{font-size:21px}
+ .related a{font-size:13px}
+ .jumpLink,.detailBody .jumplink{overflow-wrap:anywhere}
+}
+
+
+#plot text{direction:ltr;unicode-bidi:isolate}
+.axisCaption{text-align:center;font-size:12px;color:var(--faint)}
+#trajectory text{unicode-bidi:plaintext}
+.record[open]{scroll-margin-top:36px}
+@media(max-width:719px){#plot text{font-size:17px}.axisCaption{font-size:11px}.labControls{gap:4px}.waveLab .choices{margin-top:13px}.labTitle{gap:5px}.labTitle strong{font-size:15px}.labTitle #metric{font-size:20px}.metricBox{padding:5px 8px}.termTitle,.record summary{overflow-wrap:anywhere}.compactGroups select{max-width:100%}}

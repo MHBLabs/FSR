@@ -10,6 +10,7 @@ const chapters = [
 'کیهان و گذشته|Cosmos and past',
 'بازگشت زمان|Reversing time',
 'حافظه و هویت|Memory and identity',
+'آزمایش‌های ذهنی و موج|Thought experiments and waves',
 'چارچوب پژوهش|Research framework'
 ];
 const questions = [
@@ -23,6 +24,8 @@ const questions = [
 ['er-epr','ارتباط کرم‌چاله با نظریه ریسمان چیست؟|How are wormholes connected to string theory?','گرانش کوانتومی و هولوگرافی|Quantum gravity and holography']
 ];
 const coreQuestion='آیا جهان مجموعه‌ای از موجودیت‌هایی است که در فضا و زمان حرکت می‌کنند، یا ممکن است خود فضا و زمان از روابط و تغییرات میان موجودیت‌ها به وجود آمده باشند؟|Is the universe a collection of entities moving through space and time, or could space and time themselves arise from relationships and changes among those entities?';
+const frameworkQuestion='آیا می‌توان چارچوبی محاسباتی و ریاضی ایجاد کرد که در آن موجودیت‌ها، اطلاعات و روابط بنیادی باشند و مفاهیمی مانند فضا، زمان، حرکت، علیت و در سطوح پیچیده‌تر، حافظه، ادراک و هویت، از تحول این روابط پدیدار شوند؟|Can we build a computational and mathematical framework in which entities, information and relations are fundamental, and from their evolution emerge space, time, motion and causality and, at higher levels of complexity, memory, perception and identity?';
+const frameworkCaption='این پرسش فیزیک نظری، نظریهٔ اطلاعات، علوم شناختی و هوش مصنوعی را به هم پیوند می‌دهد.|This question connects theoretical physics, information theory, cognitive science and artificial intelligence.';
 const manuscript = `
 ::question 0 پرسش بنیادی|The fundamental question
 @core
@@ -30,6 +33,7 @@ const manuscript = `
 #ایدهٔ پژوهش|The research idea
 با یک قدم شروع می‌کنیم. بعد می‌پرسیم یک تصویر از جهان چه چیزی را ثبت می‌کند، مقایسهٔ دو تصویر چه چیزی دربارهٔ زمان می‌گوید و حافظه چگونه گذشته را در اکنون نگه می‌دارد.|We start with a single step. What would one image of the universe capture? What could comparing two images tell us about time? How does memory keep the past in the present?
 >در طول مسیر، هر جا از مدل فرضی به فیزیک آزموده‌شده می‌رسیم، باید بپرسیم چه چیزی واقعاً قابل اندازه‌گیری است.|At each step we can ask which part of the picture has a measurable consequence.
+@see:directions
 ::walking 1 وقتی یک انسان راه می‌رود، واقعاً چه اتفاقی می‌افتد؟|What actually happens when a person walks?
 فرض کن انسانی از نقطهٔ A به B می‌رود. از دور، جابه‌جایی یک جسم یکپارچه را می‌بینیم. با بزرگ‌نمایی، سطوح مختلف سازمان‌یافتگی بدن آشکار می‌شود.|Imagine a person walking from A to B. From a distance, one body changes position. Zoom in and different levels of organisation come into view.
 @body
@@ -294,6 +298,7 @@ const manuscript = `
 آیا در جهان B ساعت‌ها می‌ایستند؟ آیا در C زمان وارونه می‌شود؟ اگر نرخ انبساط بیشتر شود، ساعت نسبت به چه مرجعی تندتر می‌رود؟ در سامانه‌های مقید گرانشی که با انبساط کیهان بزرگ نمی‌شوند چه اتفاقی می‌افتد؟|Would clocks stop in B? Would time reverse in C? If expansion accelerated, what reference would reveal a faster clock? What about gravitationally bound systems that do not expand with the universe?
 در مدل ایستای اینشتین، مقیاس فضا ثابت است و زمان همچنان در هندسه تعریف می‌شود. حتی پایداری چنین جهانی در طول زمان بررسی شده است. بنابراین در نسبیت عام، انبساط شرط لازم وجود زمان نیست. انقباض هم به‌تنهایی وارونگی پیکان ترمودینامیکی را ایجاب نمی‌کند. [10] [26]|Einstein’s static universe has a constant spatial scale and a well-defined time coordinate. Its stability over time has even been studied. In general relativity expansion is therefore unnecessary for time to exist. Contraction alone does not require the thermodynamic arrow to reverse. [10] [26]
 !آیا می‌توانیم ضریب مقیاس را ساعت کیهانی بگیریم؟ روی شاخه‌ای که a به‌طور اکید یک‌جهته تغییر می‌کند، بله. در بازگشت به یک مقدار قبلی باید شاخهٔ تحول را هم مشخص کنیم.|Could the scale factor serve as a cosmic clock? Yes, on a strictly monotonic branch. If the same scale recurs we must also identify the branch.
+@see:contraction,arrows
 ::causes 6 کدام‌یک علت است؟|Which way does the explanation run?
 @causes
 این سه نمودار مسیرهای احتمالی توضیح را نشان می‌دهند. در خوانش اول، تغییر را با زمان پارامتربندی می‌کنیم. در دومی باید از رابطه‌ها به زمان برسیم. در سومی هر دو محصول ساختاری عمیق‌ترند.|These sketches show possible directions of explanation. In the first, time parametrises change. In the second, relations would have to yield time. In the third, both would follow from a deeper structure.
@@ -322,6 +327,7 @@ const manuscript = `
 @models
 >مدل A دربارهٔ شواهد اکنون است، B دربارهٔ آنچه وجود دارد و C دربارهٔ چگونگی استخراج زمان. درست بودن یکی، دو مدل دیگر را ثابت نمی‌کند.|A concerns present evidence, B concerns what exists and C concerns deriving time. Establishing one leaves the other two undecided.
 
+@see:eternalism
 ::reverse 7 چگونه می‌توان زمان را به عقب برگرداند؟|What would it mean to turn time back?
 %معنا;چه اتفاقی می‌افتد؟;مثال|Meaning;What happens?;Example
 :مشاهدهٔ گذشته;اطلاعات قدیمی دریافت می‌کنیم.;دیدن نور یک ستاره|Observing the past;Old information arrives.;Seeing starlight
@@ -330,6 +336,7 @@ const manuscript = `
 :سفر واقعی به گذشته;به رویدادی در گذشته دسترسی علّی پیدا می‌کنیم.;مسیر زمان‌گونهٔ بسته در یک مدل ریاضی [20]|Travelling to the past;A past event becomes causally accessible.;A closed timelike path in a mathematical model [20]
 #فرق تکرار، بازگشت و وارونگی|Repetition, recurrence and reversal
 تکرار یعنی الگویی دوباره رخ دهد. بازگشت یعنی سامانه دوباره به یک حالت قبلی یا نزدیکی آن برسد. وارونگی یعنی مسیر تحول با ترتیب معکوس و تبدیل مناسب کمیت‌هایی مانند تکانه طی شود. هیچ‌یک به‌تنهایی سفر به گذشته را اثبات نمی‌کند.|Repetition means a pattern occurs again. Recurrence brings a system back to or near a previous state. Reversal retraces evolution in reverse order with appropriate transformations of quantities such as momentum. None alone establishes travel to the past.
+@see:distinctions,wave
 ::glass 7 برای بازگرداندن یک لیوان چه چیزی باید برگردد؟|What must return to restore a glass?
 @glass
 جمع کردن تکه‌ها شاید شکل لیوان را برگرداند. برای بازگردانی دقیق باید موقعیت، تکانه و وضعیت درونی مولکول‌های لیوان را هم لحاظ کنیم. مرز مسئله کجاست؟|Reassembling the pieces might restore the shape. Exact restoration also involves molecular positions, momenta and internal states. Where does the system end?
@@ -356,6 +363,7 @@ const manuscript = `
 @reset
 برای تشخیص آگاهانهٔ بازگشت از راه خاطره، باید اطلاعاتی از فاصلهٔ حذف‌شده باقی بماند. همان اطلاعات، بازگردانی را از حالت دقیق اولیه متمایز می‌کند.|Recognising the reset through memory requires retaining information from the erased interval. That information would distinguish the result from the exact earlier state.
 !حتی اگر همان وضعیت را بی‌کم‌وکاست بسازیم، آیا به همان رویداد گذشته رسیده‌ایم یا وضعیت یکسانی را دوباره ایجاد کرده‌ایم؟|Even if we reproduce every detail of a state, have we reached the same event or created another occurrence of that state?
+@see:future-memory,H12
 ::ctc 7 سفر واقعی به گذشته|Travel into one’s own past
 در بعضی جواب‌های معادلات نسبیت عام، مسیر زمان‌گونه‌ای می‌تواند بسته باشد. چنین مسیری را منحنی زمان‌گونهٔ بسته یا CTC می‌نامند. [20]|Some solutions of Einstein’s field equations admit a closed timelike curve, or CTC. [20]
 %دیدگاه;آنچه رخ می‌دهد|Perspective;What happens
@@ -380,6 +388,7 @@ A نسبت به B دورتر و نسبت به C نزدیک‌تر شده است.
 @learning
 >نتیجهٔ خوب می‌تواند حاصل شانس باشد. برای مطالعهٔ چرخه، کیفیت تصمیم در لحظهٔ انتخاب را جدا از موفقیت پیامد می‌سنجیم.|A good outcome can be lucky. For this loop we would evaluate the quality of a decision at choice time separately from the success of its outcome.
 ::identity 8 چه چیزهایی هویت شناختی را شکل می‌دهند؟|What shapes cognitive identity?
+در نسخهٔ نخست، ترجیحات، اهداف و تاریخچه را جدا نوشته‌ایم. در H6 تأکید روی فرایند تصمیم و پیامد است. در صورت‌بندی رشدی، بلوغ عصبی را هم صریح می‌کنیم. نمادها در هر سه مدل محلی‌اند.|This first version lists preferences, goals and history separately. H6 focuses on decisions and outcomes. The developmental formulation makes maturation explicit. Symbols are local to each model.
 ~Iₜ = f(Bₜ, Mₜ, Kₜ, Vₜ, Pₜ, Gₜ, Hₜ, …)
 %نماد;در این مدل پیشنهادی|Symbol;Role in the proposal
 :Iₜ;هویت شناختی فرد|Iₜ;Cognitive identity
@@ -391,6 +400,7 @@ A نسبت به B دورتر و نسبت به C نزدیک‌تر شده است.
 :Gₜ;اهداف|Gₜ;Goals
 :Hₜ;تاریخچهٔ تجربه‌ها و تصمیم‌ها|Hₜ;History of experiences and decisions
 این نمادها به همین مدل تعلق دارند. تابع f هنوز تعیین نشده است. می‌توان در یک عامل آزمایشی، با ثابت نگه داشتن دانش، دسترسی به تاریخچه را تغییر داد و ثبات ترجیح‌ها را سنجید. این فقط یک شاخص رفتاری است.|These symbols are local to this model. The function f is unspecified. In a test agent one could hold knowledge fixed, vary access to history and measure preference stability. This would give a behavioural indicator only.
+@see:H6,development
 ::engram 8 اطلاعات چگونه در مغز ذخیره می‌شوند؟|How is information stored in the brain?
 نورون‌ها از راه سیناپس‌ها با هم ارتباط دارند. «انگرام» به ردّ فیزیکی و زیستی یک خاطره اشاره می‌کند. شبکه‌هایی از سلول‌ها و تغییرات آن‌ها در شکل‌گیری، تثبیت و بازیابی خاطرات نقش دارند. [11] [12]|Neurons communicate through synapses. An engram is a physical, biological trace of a memory. Ensembles of cells and their changes contribute to encoding, consolidation and retrieval. [11] [12]
 %سطح;نمونهٔ تغییر|Level;Examples of change
@@ -400,6 +410,7 @@ A نسبت به B دورتر و نسبت به C نزدیک‌تر شده است.
 :مولکولی;بیان ژن‌ها و سنتز پروتئین‌های تازه|Molecular;Gene expression and new protein synthesis
 :شبکه;سازمان ارتباط و فعالیت گروه‌های نورونی|Network;Connectivity and ensemble activity
 !شیمی بخشی از پاسخ است. برای توضیح بازنمایی یک خاطره باید سازمان و وضعیت فیزیکی شبکهٔ عصبی را هم در نظر گرفت.|Chemistry is part of the answer. Explaining a memory also requires considering the organisation and physical state of neural networks.
+@see:childhood,H11
 ::copy 8 آیا می‌شود مغز را مولکول به مولکول منتقل کرد و خاطرات را جا گذاشت؟|Could we transfer a brain molecule by molecule but leave memories behind?
 اگر شناخت کاملاً به وضعیت فیزیکی مؤثر وابسته باشد، اطلاعات خاطرات نیز بخشی از همان آرایش و وضعیت است. دانستن فهرست مولکول‌ها با بازسازی همهٔ روابط و حالت‌هایشان فرق دارد.|If cognition depends fully on the relevant physical state, memory information is embodied in that state. Knowing an inventory of molecules differs from restoring their complete arrangement and dynamics.
 %آنچه بازسازی می‌کنیم;انتظار مشروط|What is reproduced;Conditional expectation
@@ -426,6 +437,7 @@ A نسبت به B دورتر و نسبت به C نزدیک‌تر شده است.
 @synthesis
 !فرضیهٔ پیوندی این است که تجربهٔ ذهنی گذر زمان و بخشی از هویت شخصی ممکن است هر دو به توانایی حفظ، بازنمایی و مقایسهٔ اطلاعات وضعیت‌های قبلی وابسته باشند.|The connecting hypothesis is that both felt passage and some aspects of personal identity may depend on retaining, representing and comparing information about prior states.
 این ایده به تجربهٔ ذهنی مربوط است. دربارهٔ وجود زمان فیزیکی در غیاب انسان یا حافظه حکمی نمی‌دهد.|This concerns subjective experience. It leaves the existence of physical time without humans or memory undecided.
+@see:H14,H15
 ::legacy 8 هزار سال پس از یک زندگی|A thousand years after a life
 به نویسندهٔ کتاب برگردیم. شاید ردّ او امروز در یک اثر هنری، فرزندان، معماری شهر، باورهای اجتماعی یا حتی تصمیمی که خوانندهٔ کتاب می‌گیرد حضور داشته باشد.|Return to the author of the book. Their traces may survive in art, descendants, the architecture of a city, shared beliefs or a choice made by a reader today.
 %نوع تداوم;پس از مرگ|Continuity;After death
@@ -434,18 +446,113 @@ A نسبت به B دورتر و نسبت به C نزدیک‌تر شده است.
 :اطلاعات;برخی ثبت‌ها، خاطرات و آثار فرد باقی می‌مانند.|Information;Some records, memories and effects survive.
 :آگاهی;برای ادامهٔ آن پس از مرگ برگشت‌ناپذیر مغز شواهد قابل اتکا نداریم. [38]|Consciousness;Reliable evidence of continuation after irreversible brain death is lacking. [38]
 !عمر یک اثر می‌تواند بسیار بیشتر از عمر زیستی پدیدآورنده‌اش باشد. تداوم اطلاعات و تداوم تجربه دو پرسش جداگانه‌اند.|An effect can outlast the biological life of its author. Persistence of information and persistence of experience are separate questions.
-::hypotheses 9 هفت فرضیهٔ اولیه|Seven initial hypotheses
-شناسه‌های این هفت گزاره ثابت‌اند. بعضی ادعای تجربی‌اند و برخی تمایز مفهومی یا نتیجهٔ منطقی. برای دیدن روش بررسی هر گزاره، آن را باز کن.|The seven statements have fixed identifiers. Some are empirical proposals, others conceptual distinctions or logical consequences. Open a statement to see how to assess it.
+::experiments 9 سه سؤال برای ادامهٔ تفکر|Three thought experiments
+اگر فقط یک چیز را تغییر دهیم، چه چیزی از گذشته باقی می‌ماند؟ در هر آزمایش، اول پیش‌بینی خودت را بساز و بعد نتیجهٔ آن را با فرض‌های مدل مقایسه کن.|If we change just one thing, what survives from the past? Make a prediction for each case, then compare it with what the assumptions actually imply.
+@scenarios
+!آزمایش سوم، زمان و اسنپ‌شات‌ها را به انتقال اطلاعات، هویت و تصمیم‌گیری وصل می‌کند. اگر حتی یک خاطره از آینده باقی بماند، کدام بخشِ جهان واقعاً به گذشته برگشته است؟|The third experiment connects time and snapshots with information transfer, identity and decisions. If even one future memory survives, which part of the world has actually returned to its past?
+::contraction 9 ۱. اگر انبساط جهان معکوس شود چه اتفاقی می‌افتد؟|1. What if cosmic expansion reversed?
+فرض کن از فردا مقیاس جهان کوچک‌تر شود و تمام فرایندهای زیستی، شیمیایی و ذهنی مثل امروز ادامه پیدا کنند.|Imagine that the scale of the universe begins to shrink tomorrow while biological, chemical and mental processes carry on as they do today.
+!آیا انسان‌ها جوان‌تر می‌شوند، خاطراتشان از آخر به اول پاک می‌شود و مردگان زنده می‌شوند؟ یا همچنان رو به آینده می‌رویم و فقط مقیاس کیهان کوچک‌تر می‌شود؟|Would people grow younger, memories disappear in reverse order and the dead return to life? Or would we keep moving into the future as the cosmos shrank?
+#چه چیزی را معکوس کرده‌ایم؟|What exactly did we reverse?
+~H = ȧ / a　　 H > 0 → H < 0
+در این آزمایش فقط علامت تغییر ضریب مقیاس را عوض کرده‌ایم. با فرض ادامهٔ فرایندها، فردا خاطرهٔ امروز را می‌سازی. هیچ شرطی در صورت مسئله تو را به بازخوانی وارونهٔ خاطرات مجبور نمی‌کند.|Only the sign of the change in scale factor has switched. Under the assumed continuity of local processes, tomorrow you will remember today. No condition requires memories to unwind.
+اگر فرض «مثل امروز» را برداریم، برای پیش‌بینی رفتار آنتروپی باید دینامیک و شرایط مرزی را مشخص کنیم. انقباض به‌تنهایی پاسخ را تعیین نمی‌کند. [25] [26] [27]|Remove the assumption that local processes carry on as usual and the behaviour of entropy depends on dynamics and boundary conditions. Contraction alone leaves the question open. [25] [26] [27]
+@see:arrows,H10
+::childhood 9 ۲. اگر اطلاعات گذشته را به مغز امروز منتقل کنیم چه می‌شود؟|2. What if we put past information into today’s brain?
+فرض کن بتوانیم تمام اطلاعات شناختی تو را به وضعیت ده‌سالگی برگردانیم. بدن، اتاق و آدم‌های اطرافت به امروز تعلق دارند. در آینه، چهرهٔ بزرگسالی را می‌بینی که برایت آشنا نیست.|Imagine restoring all your cognitive information to age ten. Your body, the room and everyone around you belong to today. In the mirror you see an unfamiliar adult face.
+!از دید تو، به گذشته برگشته‌ای؟ یا کودکی هستی که ناگهان در بدن یک بزرگسال و در آینده قرار گرفته است؟|From your perspective, did you go back in time? Or are you a child who suddenly finds themselves in an adult body in the future?
+#دو معنای «بازگرداندن اطلاعات»|Two meanings of “restoring information”
+%اگر فقط این را تغییر بدهیم;چه چیزی باقی می‌ماند؟|If we change this;What remains?
+:محتوای خاطرات در دسترس;مغز رشد‌یافتهٔ امروز همچنان آن خاطرات را تفسیر می‌کند.|Accessible memories;Today’s mature brain still interprets those memories.
+:کل وضعیت کارکردی شناخت در ده‌سالگی;باید توضیح دهیم سازوکار پردازش کودک چگونه در بدن فعلی اجرا می‌شود.|Entire cognitive function at ten;We must explain how a child’s processing would operate in today’s body.
+در هر دو نسخه، محیط امروزی است. گزارش فرد از آخرین زمانی که به یاد می‌آورد، به‌تنهایی تاریخِ رویداد کنونی را تعیین نمی‌کند. [11] [32]|In both cases the surroundings belong to today. The last moment the person remembers cannot by itself date the present event. [11] [32]
+@see:development,H11
+::future-memory 9 ۳. اگر اطلاعات آینده را در گذشته بگذاریم چه می‌شود؟|3. What if future information were placed in the past?
+تصور کن جهان ده سال پیش را بازسازی کرده‌ایم. تنها استثنا، حافظهٔ امروز توست که در مغز آن روزت قرار می‌گیرد. اتفاقات ده سال بعد را به یاد داری. با این دانش، یک تصمیم قدیمی را عوض می‌کنی.|Imagine restoring the world of ten years ago with one exception. Your present memories are placed in your earlier brain. You remember the following decade and reconsider an old decision.
+~S₂ = (E₂, C₂)　　 S′ = (E₂, C₄)
+در مدل ساده، E محیط و C وضعیت شناختی است. اعداد ۲ و ۴ برچسب دو وضعیت‌اند. C₄ اینجا نمایندهٔ اطلاعات امروز است. امکان انتقال واقعی را صرفاً فرض کرده‌ایم.|In this model E denotes the environment and C the cognitive state. The indices 2 and 4 identify two snapshots. C₄ stands for the present cognitive information. Physical transfer is assumed for the thought experiment.
+@branch
+!آیا به گذشتهٔ خودت سفر کرده‌ای، یا جهانی را با محیطی شبیه گذشته و اطلاعاتی متفاوت بازسازی کرده‌ای؟|Did you travel into your own past, or did you reconstruct a world with familiar surroundings and different information?
+حتی قبل از نخستین تصمیم، تفاوت حافظه برای تفاوت دو وضعیت کافی است. یک انتخاب متفاوت می‌تواند مسیر را عوض کند. اینکه این مسیر حتماً تغییر می‌کند، یا جهانی فیزیکی به وجود می‌آید، از این مدل نتیجه نمی‌شود.|The memory difference already distinguishes the states before the first choice. A changed decision can redirect the path. Neither a different outcome nor a new physical universe is guaranteed.
+@see:H7,H12
+::distinctions 9 چهار معنای متفاوت «به عقب برگشتن»|Four meanings of going back
+یک ضبط صوت را وارونه پخش می‌کنی. نمونه‌ها از آخر به اول شنیده می‌شوند و هم‌زمان در تو خاطره‌ای تازه از شنیدن این اجرا شکل می‌گیرد. در این اتفاق، چه چیزی به عقب رفت؟|Play a recording backwards. Its samples arrive in reverse order while you form a new memory of hearing them. What went backwards?
+%مسئله;چه چیزی باید رخ دهد؟|Question;What would have to happen?
+:بازگشت به گذشته;به خودِ رویدادی در گذشته دسترسی علّی پیدا کنی. [20]|Travel to the past;You gain causal access to an earlier event itself. [20]
+:بازسازی گذشته;در رویدادی تازه، حالت قبلی یا نمونه‌ای مشابه آن را ایجاد کنی.|Reconstructing the past;A new event recreates a previous state or something resembling it.
+:معکوس کردن تحول سامانه;ترتیب تحول با تبدیل مناسب متغیرهایی مانند تکانه وارونه شود. [24]|Reversing a system’s evolution;The dynamics are retraced with suitable changes to variables such as momentum. [24]
+:معکوس شدن خود زمان;باید روشن کنی کدام ساختار زمانی، نسبت به چه مرجعی و با چه نشانهٔ سنجش‌پذیری وارونه شده است.|Reversing time itself;Specify the temporal structure that reverses, a reference and an observable consequence.
+در بحث قبلی مشاهدهٔ گذشته را هم جدا کردیم. دریافت یک پیام قدیمی فقط اطلاعاتی از گذشته را به اکنون می‌آورد. عوض کردن علامت متغیر t نیز به‌تنهایی عملیاتی فیزیکی روی جهان انجام نمی‌دهد.|The earlier comparison also isolated observation. Receiving an old signal brings information into the present. Changing the sign of a variable t alone performs no physical operation on the universe.
+@see:reverse,wave
+::research-note 9 اگر موج برگردد، زمان چه می‌شود؟|If a wave returns, what happens to time?
+#مستند پژوهشی زمان، اطلاعات و هویت|Research notes on time, information and identity
+این یادداشت فارسی از ارتعاش ریسمان و مسئلهٔ حرکت شروع می‌شود و از راه اسنپ‌شات‌ها، وارونگی موج و انقباض کیهان به حافظه و هویت می‌رسد. بخش‌های اصلی را مستقیم باز کن.|These Persian notes start with vibrating strings and motion. They follow snapshots, wave reversal and cosmic contraction into questions of memory and identity. Jump directly to a section below.
+@document
+این سند ۱۲ گزاره، ۳۶ منبع، پنج مسیر مطالعه و چهار طرح پژوهشی دارد. صورت‌بندی H9 در صفحهٔ فرضیه‌های سایت دقیق‌تر شده است. سه پیشنهاد H13 تا H15 جدا از فهرست اصلی‌اند.|The document contains 12 propositions, 36 sources, five reading paths and four research designs. The website refines the wording of H9. Proposals H13–H15 remain separate from the original list.
+@see:wave,hypotheses
+::wave 9 آیا وارونگی زمانی موج همان تغییر علامت است؟|Is reversing a wave the same as changing its sign?
+~y(t) = A sin(ωt + φ)　　 y(−t) = A sin(−ωt + φ)
+@wave
+در فاز صفر، سینوس تابعی فرد است و <bdi dir="ltr">y(−t) = −A sin(ωt)</bdi>. اما اگر فاز را به <bdi dir="ltr">π/۲</bdi> برسانیم، موج به کسینوس تبدیل می‌شود. در این حالت وارونگی زمانی شکل موج را حفظ می‌کند و تغییر علامت آن را وارونه می‌کند.|At zero phase the sine is odd, so <bdi dir="ltr">y(−t) = −A sin(ωt)</bdi>. Set the phase to π/2 and the wave becomes a cosine. Reversing time then preserves the wave while negating it flips the amplitude.
+@see:wave-method,acoustics,H9
+::wave-method 9 خطای ۰٫۶۳۲۵ از کجا می‌آید؟|Where does the error of 0.6325 come from?
+در آزمایش صفحهٔ ششم، دامنهٔ مؤلفهٔ اصلی یک و فاز آن صفر است. در طول یک دوره، ۱۰۲۴ نمونه با فاصلهٔ مساوی برمی‌داریم. نقطهٔ انتهایی تکراری را کنار می‌گذاریم.|In the experiment on page six, the fundamental has unit amplitude and zero phase. We sample one period at 1,024 equal intervals, excluding the duplicated endpoint.
+~y(u) = sin(2πu) + a sin(4πu + π/4)
+~u = k / N　　 N = 1024　　 r[k] = y[(−k) mod N]
+مبدأ زمان را ثابت نگه می‌داریم و نمونه‌های یک دوره را دوری می‌خوانیم. در این فرمول y با اندیس، آرایهٔ نمونه‌هاست. فاصلهٔ سیگنال وارونهٔ r تا منفی سیگنال اصلی را به اندازهٔ سیگنال اصلی تقسیم می‌کنیم.|Keep the origin fixed and read the periodic samples backwards. Indexed y denotes the sampled array. Divide the distance between the reversal r and the negated signal by the norm of the original.
+~E = ‖r + y‖₂ / ‖y‖₂ = |a| √(2 / (1 + a²))
+%سیگنال;دامنهٔ دوم;خطای نسبی|Signal;Second amplitude;Relative error
+:سینوس خالص با فاز صفر;۰;۰٫۰۰۰۰|Zero-phase sine;0;0.0000
+:دو هارمونیک با اختلاف فاز;۰٫۵;۰٫۶۳۲۵|Two harmonics with a phase offset;0.5;0.6325
+بخش فرد هنگام جمع حذف می‌شود. از هارمونیک دوم، جمله‌ای متناسب با کسینوس باقی می‌ماند. فرمول بستهٔ بالا برای همین فازهاست. نمودار تعاملی با تغییر فاز، خطا را از نمونه‌ها حساب می‌کند.|The odd part cancels in the sum. A cosine term survives from the second harmonic. The closed form applies to these phases. The interactive plot recomputes the error from samples as the phase changes.
+@see:wave,research-note
+::acoustics 9 آیا موج صوتی واقعاً به منبع برمی‌گردد؟|Can sound really return to its source?
+در آکوستیک وارونگی زمانی، مجموعه‌ای از مبدل‌ها موجی را که در محیط پخش شده دریافت می‌کند. هر مبدل آنچه را شنیده به ترتیب زمانی وارونه بازمی‌فرستد. در محیط مناسب، سهم مسیرهای مختلف نزدیک محل منبع اولیه دوباره متمرکز می‌شود. این سازوکار را «آینهٔ وارونگی زمانی» می‌نامند. [22]|In time-reversal acoustics an array of transducers records a spreading sound. Each retransmits its recording in reverse order. In a suitable medium the contributions from different paths refocus near the original source. The array acts as a time-reversal mirror. [22]
+%مرحله;چه چیزی رخ می‌دهد؟|Stage;What happens?
+:ضبط;هر گیرنده نسخه‌ای با تأخیرها و بازتاب‌های متفاوت ثبت می‌کند.|Record;Each receiver captures a different pattern of delays and reflections.
+:بازپخش;هر کانال سیگنال خودش را از انتها به ابتدا می‌فرستد.|Replay;Each channel retransmits its own signal in reverse.
+:تمرکز;با پایداری محیط و پوشش کافی، انرژی در نزدیکی منبع جمع می‌شود.|Refocus;With a stable medium and adequate coverage, energy concentrates near the source.
+برای شروع از پردازش سیگنال موسیقی، یک نت ضبط‌شده را با نسخه‌های وارونه و منفی آن مقایسه کن. جابه‌جایی حمله و افت صدا در طیف‌نگاره دیده می‌شود. بازپخش تک‌کاناله به‌تنهایی تمرکز فضایی یک آرایه را نشان نمی‌دهد.|As a music signal-processing exercise, compare a recorded note with its reversal and its negative. A spectrogram shows the attack and decay trading places. Single-channel replay alone cannot demonstrate an array’s spatial refocusing.
+!ساعت آزمایشگاه از لحظهٔ ضبط تا بازپخش و تمرکز، همچنان رو به جلو کار می‌کند.|The laboratory clock advances through recording, retransmission and refocusing.
+@see:wave,H9
+::arrows 9 چرا هاوکینگ نظرش را دربارهٔ انقباض جهان عوض کرد؟|Why did Hawking revise his view of cosmic contraction?
+پیکان کیهان‌شناختی را با افزایش مقیاس و پیکان ترمودینامیکی را با افزایش آنتروپی مشخص می‌کنیم. آیا در نقطهٔ بیشینهٔ انبساط، جهت هر دو عوض می‌شود؟|The cosmological arrow points towards increasing scale and the thermodynamic arrow towards increasing entropy. Must both change direction at maximum expansion?
+%پژوهش;نتیجه در چارچوب همان مدل|Study;Result within the model
+:هاوکینگ، ۱۹۸۵ [25];در پیشنهاد بی‌مرزی، همواری جهانِ کوچک را به کاهش بی‌نظمی در انقباض پیوند داد و وارونگی پیکان ترمودینامیکی را پیشنهاد کرد.|Hawking, 1985 [25];In the no-boundary proposal he linked small size to smoothness and proposed a reversal of the thermodynamic arrow during contraction.
+:هاوکینگ، لافلام و لایونز، ۱۹۹۳ [26];اختلال‌های چگالی در انتهای دیگر تاریخ جهان دوباره کوچک نشدند. پیکان ترمودینامیکی در این محاسبه جهتش را حفظ کرد.|Hawking, Laflamme & Lyons, 1993 [26];Density perturbations did not become small again at the other end of the history. The thermodynamic arrow kept its direction in this calculation.
+:کیفر و زه، ۱۹۹۴ [27];در چارچوب معادلهٔ ویلر–دویت و شرط مرزی مورد نظرشان، از وارونگی صوری پیکان در جهانی که دوباره منقبض می‌شود دفاع کردند.|Kiefer & Zeh, 1994 [27];With their boundary condition for the Wheeler–DeWitt equation, they argued for formal arrow reversal in a recollapsing quantum universe.
+#مهم‌ترین تغییر در استدلال|The key change in reasoning
+در محاسبهٔ ۱۹۹۳، اختلال‌های موج گرانشی تقریباً متقارن بودند اما اختلال‌های چگالی رشد کردند و غیرخطی شدند. کوچک شدن دوبارهٔ جهان، یکنواختی اولیه را بازنمی‌گرداند. این توضیح برای اصلاح استدلال ۱۹۸۵ مشخص‌تر است. مقایسه با نتیجهٔ ۱۹۹۴ به بررسی شرط مرزی و تعریف پیکان در دو مدل نیاز دارد. [26] [27]|In 1993, gravitational-wave perturbations were roughly symmetric, while density perturbations grew and became nonlinear. A smaller universe did not recover its initial smoothness. This directly addresses the earlier argument. Comparing it with the 1994 result requires examining each model’s boundary condition and definition of the arrow. [26] [27]
+>هیچ‌یک از این سه مطالعه مشاهدهٔ یک جهان منقبض‌شونده نیست. سازگاری H10 با یک مدل، حکمی دربارهٔ تمام کیهان‌های ممکن نمی‌دهد.|None of the studies observes a contracting universe. The compatibility of H10 with one model cannot settle all possible cosmologies.
+@see:contraction,H10
+::eternalism 9 وجود داشتن با هم‌زمان بودن چه فرقی دارد؟|Does existing together mean happening simultaneously?
+کتاب را ساعت ۹ باز می‌کنی و ساعت ۱۰ می‌بندی. در توصیف چهاربعدی، هر دو رویداد بخشی از یک تاریخ‌اند. ساعت تو همچنان بین آن‌ها یک ساعت فاصله ثبت می‌کند.|You open a book at nine and close it at ten. Both events belong to one four-dimensional history. Your clock still records an hour between them.
+%برداشت;چه ادعایی مطرح می‌کند؟|View;What does it claim?
+:ثبت اطلاعات;اکنون آثاری از رویدادهای قبلی داریم. از روی آن‌ها می‌توان بخشی از گذشته را استنباط کرد.|Records;Traces now allow partial inference about past events.
+:جهان بلوکی و ابدیت‌گرایی;در این خوانش، گذشته، حال و آینده در یک ساختار چهاربعدی واقعیت دارند و رویدادها می‌توانند مختصات زمانی متفاوتی داشته باشند. [28]|Block universe and eternalism;On this reading, past, present and future are real within a four-dimensional whole. Events can have distinct time coordinates. [28]
+:زمان رابطه‌ای;می‌پرسیم آیا می‌توان ترتیب و مدت را از روابط میان وضعیت‌ها و خوانش ساعت‌ها استخراج کرد. [29] [30]|Relational time;Can order and duration be recovered from relations between states and readings of clocks? [29] [30]
+!«همهٔ رویدادها در یک ساختار جا دارند» با «همهٔ رویدادها هم‌زمان رخ می‌دهند» فرق دارد. وجود ثبت‌ها میان این تفسیرها داوری نمی‌کند.|“Every event belongs to one structure” differs from “every event happens at the same time”. Records alone cannot decide between these interpretations.
+@see:models,simultaneity,H8
+::development 9 آیا خاطرات ده‌سالگی برای بازسازی ذهن کودک کافی‌اند؟|Can memories from age ten recreate a child’s mind?
+یک خاطرهٔ مدرسه را به یاد بیاور. شاید امروز اضطراب آن روز را با دانشی تفسیر کنی که ده‌ساله‌ها معمولاً ندارند. محتوای یادآوری و سازوکاری که آن را تفسیر می‌کند، دو متغیر جدا در آزمایش ما هستند.|Recall a day at school. You may now interpret the anxiety you felt using knowledge you lacked at ten. The remembered content and the process that interprets it are separate variables in our experiment.
+رشد مغز با شکل‌گیری، بازآرایی و حذف برخی ارتباطات سیناپسی همراه است. سازمان شبکه‌ها و بلوغ نواحی مختلف تغییر می‌کند. تنظیم هیجان، برنامه‌ریزی و ظرفیت‌های شناختی و ادراکی هم در طول رشد تحول می‌یابند. [32] [46]|Brain development involves forming, reorganising and pruning synaptic connections. Networks change as regions mature. Emotion regulation, planning and cognitive and perceptual abilities also develop. [32] [46]
+#صورت‌بندی رشدی هویت|A developmental account of identity
+~Identityₜ = f(Biologyₜ, Memoryₜ, Experienceₜ, Developmentₜ, Beliefsₜ, Decisionsₜ)
+این صورت‌بندی مفهومی در کنار مدل تصمیم‌گیری H6، نقش رشد را صریح می‌کند. برای آزمون آن می‌توان در یک عامل مصنوعی محتوای حافظه را ثابت نگه داشت و سازوکار پردازش را تغییر داد. تفاوت عملکرد، سرنخی دربارهٔ مدل است. چنین آزمایشی به‌تنهایی دربارهٔ تجربهٔ اول‌شخص داوری نمی‌کند.|This conceptual formulation makes development explicit alongside the decision model in H6. In an artificial agent, keep memory content constant while varying the processing mechanism. Behavioural differences would inform the model without settling first-person experience.
+@see:childhood,H6,H11
+::directions 10 سه پرسش برای ادامهٔ پژوهش|Three questions for further research
+@framework
+#۱ · از هم‌بستگی تا زمان|1 · From correlation to time
+آیا سازوکار پیج–ووترز و آزمایش موروا نشان می‌دهند که زمان می‌تواند از روابط میان سامانه‌ها پدیدار شود؟ برای پاسخ، تحول شرطی نسبت به ساعت داخلی را از ادعای منشأ زمان کل جهان جدا کن. [07] [29]|Do Page–Wootters and the Moreva experiment show that time can emerge from relations between systems? Separate conditional evolution relative to an internal clock from a claim about the origin of all physical time. [07] [29]
+@see:photons,H2
+#۲ · تغییر نظر هاوکینگ|2 · Hawking’s change of view
+چرا هاوکینگ نظرش را عوض کرد و کدام مدل پشتوانهٔ نظری قوی‌تری دارد؟ شرط مرزی، نوع اختلال، رفتار نزدیک بیشینهٔ انبساط و شاخص آنتروپی را برای هر مدل مقایسه کن. [25] [26] [27]|Why did Hawking revise his view, and which model has stronger theoretical support? Compare boundary conditions, perturbations, behaviour near maximum expansion and the entropy indicator. [25] [26] [27]
+@see:arrows,H10
+#۳ · کشف زمان در یک جهان شبیه‌سازی‌شده|3 · Discovering time in a simulated universe
+آیا یک عامل هوشمند بدون دسترسی به ساعت، خودش مفهوم زمان را کشف می‌کند؟ شمارهٔ گام و زمان‌مهر را از ورودی حذف کن. تخمین ترتیب رویدادها و مدت را با نوسانگر، حافظه یا هر دو بیازما. شمارنده فقط برای ارزیابی خارج از عامل باقی بماند.|Can an intelligent agent discover time without access to a clock? Hide step numbers and timestamps. Test event order and duration estimates using an oscillator, memory or both. Keep a counter outside the agent for scoring only.
+@see:clock,acsr,H14
+::hypotheses 10 فرضیه‌ها و گزاره‌های پژوهش|Hypotheses and research propositions
 @hyp
-::sources 9 منابع و یادداشت‌های پژوهش|Sources and research notes
+::sources 10 منابع و یادداشت‌های پژوهش|Sources and research notes
 @refs
 `;
-const hypotheses=[
- ['universes','زمان محصول انبساط جهان است.|Time is a product of cosmic expansion.','نیازمند بازنگری|Needs revision','جهان ایستای اینشتین برای ادعای ضرورت انبساط در نسبیت عام مثال نقض است. کاربرد ضریب مقیاس به‌عنوان ساعت روی یک شاخه را جدا بررسی کن. [10]|Einstein’s static universe counters the necessity claim in general relativity. Test the scale factor separately as a clock on a monotonic branch. [10]'],
- ['clock','زمان از روابط میان تغییرات پدیدار می‌شود.|Time emerges from relations among changes.','دارای پیشینهٔ علمی و فلسفی|Scientific and philosophical precedents','دو ساعت درونی انتخاب کن. بدون زمان‌گذاری از پیش، بررسی کن آیا ترتیب و نسبت مدت‌ها در بازهٔ مشترک سازگارند. بازسازی هم‌بستگی هنوز منشأ زمان را اثبات نمی‌کند. [29] [07]|Choose two internal clocks. Without preset timestamps, compare event order and duration ratios where both clocks work. Recovering correlations alone leaves emergence open. [29] [07]'],
- ['past','وضعیت فعلی جهان اطلاعاتی از گذشته را حمل می‌کند.|The present state of the universe carries information about the past.','در معنای محدود تأییدشده|Supported in a limited sense','از روی ردّ باقی‌مانده یک ویژگی رویداد را پیش‌بینی کن و با ثبت مستقلی بسنج. نور ستارگان و حافظه نمونه‌اند. کامل بودن ثبت نتیجه نمی‌شود. [41] [11]|Predict a feature of an event from its trace, then compare with an independent record. Starlight and memory are examples. Neither implies completeness. [41] [11]'],
- ['reverse','دسترسی به اطلاعات گذشته با سفر به گذشته متفاوت است.|Accessing past information differs from travelling to the past.','تمایز مفهومی معتبر|Valid conceptual distinction','دریافت پیام از گذشته را از امکان اثرگذاری علّی بر رویدادی در گذشته جدا کن. مسیر فوتون و منحنی زمان‌گونهٔ بسته را مقایسه کن. [20]|Distinguish receiving a signal from being able to influence a past event. Compare a photon’s path with a closed timelike curve. [20]'],
- ['graph','فضا از روابط بنیادی‌تر میان موجودیت‌ها پدیدار می‌شود.|Space emerges from more fundamental relations among entities.','فرضیهٔ پژوهشی باز|Open research hypothesis','بدون دادن مختصات، از یک شبکه فاصله استخراج کن. سپس بعد مؤثر و پایداری هندسه زیر تغییر نحوهٔ ترسیم را بسنج. بازیابی نسبیت گام جداگانه‌ای است. [06] [31]|Derive distances from a network without coordinates. Estimate effective dimension and test invariance under redrawing. Recovering relativity is a separate step. [06] [31]'],
- ['learning','هویت شناختی حاصل تعامل حافظه، تجربه و تصمیم‌گیری است.|Cognitive identity arises from interactions among memory, experience and decision-making.','قابل بررسی در علوم شناختی|Investigable in cognitive science','در ACSR دسترسی به حافظهٔ رویدادی و معنایی را جدا تغییر بده. ثبات ترجیح و انسجام خودگزارش را در شرایط یکسان مقایسه کن. این شاخص‌ها معادل این‌همانی شخص نیستند. [39]|In ACSR vary access to episodic and semantic memory separately. Compare preference stability and report consistency under matched conditions. These measures cannot establish numerical identity. [39]'],
- ['reset','بازگرداندن کامل وضعیت جهان مستلزم بازگرداندن حافظهٔ مشاهده‌گر نیز هست.|Restoring the entire universe requires restoring the observer’s memory as well.','نتیجهٔ منطقی تعریف بازگردانی کامل|Logical consequence of full restoration','حافظه را جزئی از وضعیت کل تعریف کن. تفاوت حتی یک ردّ تازهٔ حافظه با مقدار قبلی برای نقض برابری کامل کافی است. این استدلال امکان اجرای بازگردانی را نشان نمی‌دهد.|Include memory in the total state. Even one changed memory trace defeats exact equality. This argument leaves physical feasibility undecided.']
-];
