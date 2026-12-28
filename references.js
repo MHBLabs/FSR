@@ -1,0 +1,172 @@
+const references = {
+  "01": [
+    "Lectures on String Theory",
+    "David Tong · 2009",
+    "https://arxiv.org/abs/0908.0333"
+  ],
+  "04": [
+    "The Large N Limit of Superconformal Field Theories and Supergravity",
+    "Juan M. Maldacena · 1997",
+    "https://arxiv.org/abs/hep-th/9711200"
+  ],
+  "06": [
+    "Building up spacetime with quantum entanglement",
+    "Mark Van Raamsdonk · 2010",
+    "https://arxiv.org/abs/1005.3035"
+  ],
+  "07": [
+    "Time from quantum entanglement: an experimental illustration",
+    "Ekaterina Moreva et al. · 2013",
+    "https://arxiv.org/abs/1310.4691"
+  ],
+  "08": [
+    "Cool horizons for entangled black holes",
+    "Juan Maldacena & Leonard Susskind · 2013",
+    "https://arxiv.org/abs/1306.0533"
+  ],
+  "09": [
+    "Traversable Wormholes via a Double Trace Deformation",
+    "Ping Gao et al. · 2016",
+    "https://arxiv.org/abs/1608.05687"
+  ],
+  "10": [
+    "The Instabilities of Bianchi Type IX Einstein Static Universes",
+    "John D. Barrow & Kei Yamamoto · 2011",
+    "https://arxiv.org/abs/1108.3962"
+  ],
+  "11": [
+    "Memory engrams: Recalling the past and imagining the future",
+    "Sheena A. Josselyn & Susumu Tonegawa · 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/31896692/"
+  ],
+  "12": [
+    "The role of intrinsic excitability in the evolution of memory: Significance in memory allocation, consolidation, and updating",
+    "Lingxuan Chen et al. · 2020",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7429265/"
+  ],
+  "14": [
+    "FAQs — All Things Neutrino",
+    "Fermilab",
+    "https://neutrinos.fnal.gov/faqs/"
+  ],
+  "15": [
+    "The relativity of space and time",
+    "Einstein Online",
+    "https://www.einstein-online.info/en/relativity_space_time/"
+  ],
+  "16": [
+    "Wormhole",
+    "Einstein Online",
+    "https://www.einstein-online.info/en/explandict/Wormhole/"
+  ],
+  "17": [
+    "Quantum teleportation",
+    "IBM Quantum Learning",
+    "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/entanglement-in-action/quantum-teleportation"
+  ],
+  "19": [
+    "Thermodynamic Asymmetry in Time",
+    "Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/time-thermo/"
+  ],
+  "20": [
+    "Time Travel and Modern Physics",
+    "Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/archives/spr2024/entries/time-travel-phys/"
+  ],
+  "23": [
+    "Philosophy of Statistical Mechanics",
+    "Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/statphys-statmech/"
+  ],
+  "24": [
+    "Perturbation Independent Decay of the Loschmidt Echo in a Many-Body System",
+    "C. M. Sánchez et al. · 2020",
+    "https://pubmed.ncbi.nlm.nih.gov/32031824/"
+  ],
+  "26": [
+    "The Origin of Time Asymmetry",
+    "S. W. Hawking et al. · 1993",
+    "https://arxiv.org/abs/gr-qc/9301017"
+  ],
+  "28": [
+    "Time",
+    "Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/time/"
+  ],
+  "29": [
+    "Evolution without evolution: Dynamics described by stationary observables",
+    "Don N. Page & William K. Wootters · 1983",
+    "https://doi.org/10.1103/PhysRevD.27.2885"
+  ],
+  "30": [
+    "The Nature of Time",
+    "Julian Barbour · 2009",
+    "https://arxiv.org/abs/0903.3489"
+  ],
+  "31": [
+    "The causal set approach to quantum gravity",
+    "Sumati Surya · 2019",
+    "https://arxiv.org/abs/1903.11544"
+  ],
+  "33": [
+    "Personal Identity and Ethics",
+    "Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/identity-ethics/index.html"
+  ],
+  "35": [
+    "Webb Telescope & The Big Bang",
+    "NASA Science",
+    "https://science.nasa.gov/mission/webb/big-bang-q-and-a/"
+  ],
+  "36": [
+    "Cosmic time",
+    "Einstein Online",
+    "https://www.einstein-online.info/en/explandict/cosmic-time/"
+  ],
+  "37": [
+    "What’s so special about the Higgs boson?",
+    "CERN",
+    "https://home.cern/science/physics/higgs-boson/what"
+  ],
+  "38": [
+    "Understanding brain stem death",
+    "Great Ormond Street Hospital · NHS",
+    "https://www.gosh.nhs.uk/conditions-and-treatments/conditions-we-treat/understanding-brain-stem-death/"
+  ],
+  "39": [
+    "Time Regained: How the Human Brain Constructs Memory for Time",
+    "PubMed Central",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6345531/"
+  ],
+  "40": [
+    "From partons to hadrons",
+    "CERN",
+    "https://home.cern/partons-hadrons/"
+  ],
+  "41": [
+    "How Does Webb See Back in Time?",
+    "NASA",
+    "https://science.nasa.gov/mission/webb/science-overview/science-explainers/how-does-webb-see-back-in-time/"
+  ],
+  "42": [
+    "Planck time",
+    "NIST · CODATA",
+    "https://physics.nist.gov/cgi-bin/cuu/Value?plkt"
+  ],
+  "43": [
+    "Andromeda",
+    "NASA",
+    "https://science.nasa.gov/photojournal/andromeda/"
+  ],
+  "44": [
+    "Proxima Centauri",
+    "NASA",
+    "https://science.nasa.gov/asset/hubble/proxima-centauri/"
+  ],
+  "45": [
+    "Brane-World Gravity",
+    "Maartens & Koyama · 2010",
+    "https://arxiv.org/abs/1004.3962"
+  ]
+};
