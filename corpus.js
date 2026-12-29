@@ -13,7 +13,8 @@ const chapters = [
 'آزمایش‌های ذهنی و موج|Thought experiments and waves',
 'ارتعاش و فضازمان|Vibration and spacetime',
 'تحقیقات و شواهد|Research and evidence',
-'چارچوب پژوهش|Research framework'
+'چارچوب پژوهش|Research framework',
+'تاریخچه و سند مرجع|Timeline and research record'
 ];
 const questions = [
 ['walking','وقتی در فضا حرکت می‌کنیم، از میان چه چیزهایی عبور می‌کنیم؟|What do we pass through as we move through space?','فیزیک ذرات و نظریه میدان کوانتومی|Particle physics and quantum field theory'],
@@ -567,4 +568,8 @@ ${inquiry}
 @hyp
 ::sources 12 منابع و یادداشت‌های پژوهش|Sources and research notes
 @refs
+::timeline 13 خط زمانی ایده‌های FSR|Timeline of FSR ideas
+@timeline
+::source-of-truth 13 سند مرجع پژوهش FSR|FSR research source of truth
+@source-of-truth
 `;

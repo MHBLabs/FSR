@@ -17,6 +17,7 @@ const num=n=>fa?String(n).replace(/\d/g,a=>'۰۱۲۳۴۵۶۷۸۹'[a]):String(n);
 const pad=n=>num(String(n).padStart(2,'0'));
 const repo='https://github.com/MHBLabs/FSR';
 const icons={
+  history:'<path d="M3 11a9 9 0 1 1 2.5 7M3 5v6h6M12 7v5l3 2"/>',
   search:'<circle cx="10.6" cy="10.6" r="7.5"/><path d="m16 16 5 5"/>',
   moon:'<path d="M20.9 13A9 9 0 0 1 11 3a9 9 0 1 0 9.9 10Z"/>',
   sun:'<circle cx="12" cy="12" r="4.3"/><path d="M12 1V4M12 20v3M1 12h3M20 12h3M4.1 4.1l2.2 2.2M17.7 17.7l2.2 2.2M4.1 19.9l2.2-2.2M17.7 6.3l2.2-2.2"/>',
@@ -47,7 +48,8 @@ function cite(s){
 }
 function header(){
  const dark=root.dataset.mode==='dark';
- const top=`${link('all-questions',tr('پرسش‌ها|Questions'))}
+ const top=`${link('timeline',tr('خط زمانی|Timeline'))}
+ ${link('all-questions',tr('پرسش‌ها|Questions'))}
  <button data-action="topics" class="topics">${tr('موضوعات|Topics')} ${icon('down')}</button>
  ${link('snapshots',tr('اسنپ‌شات‌ها|Snapshots'))}
  ${link('wave',tr('آزمایش موج|Wave lab'))}
@@ -72,7 +74,8 @@ function home(){
  <div class="wrap"><div class="intro">
  <div class="kicker"><i></i><bdi dir="ltr">${tr('FUNDAMENTAL STRUCTURES OF REALITY|MHB LABS  /  RESEARCH PROJECT')}</bdi></div>
  <h1>${tr('ساختارهای بنیادی <em>واقعیت</em>|Fundamental Structures <em>of Reality</em>')}</h1>
- <p>${tr('از یک قدم ساده تا پرسش‌هایی دربارهٔ فضا، زمان و هویت انسان|From a single step to questions of space, time and human identity')}</p></div></div></div>
+ <p>${tr('از یک قدم ساده تا پرسش‌هایی دربارهٔ فضا، زمان و هویت انسان|From a single step to questions of space, time and human identity')}</p>
+ <div class="journal-launch">${link('timeline',icon('history')+tr('خط زمانی ایده‌ها|Timeline of ideas'))}${link('source-of-truth',icon('book')+tr('سند مرجع پژوهش|Research record'))}</div></div></div></div>
  <section class="wrap start"><div class="sectionbar"><h2>${tr('ده پرسش آغازین|Ten opening questions')}</h2><i></i>
  <div class="switch">${btn('grid','grid',tr('نمای شبکه‌ای|Grid view'),view==='grid'?'chosen':'')}${btn('list','list',tr('نمای فهرست|List view'),view==='list'?'chosen':'')}</div></div>
  <div class="questions ${view}">${cards()}</div>
@@ -121,6 +124,8 @@ function sourceLinks(i){
  return sourceGroups[i][1].split(' ').map(k=>ext(references[k][2],`<b>[${k}]</b><span>${references[k][0]}<small>${references[k][1]}</small></span>${icon('external')}`)).join('');
 }
 function special(key){
+ if(key==='timeline')return journalIntro();
+ if(key==='source-of-truth')return recordContent();
  if(key==='question-index')return questionIndex();
  if(key==='paper-guide')return readingGuide();
  if(key.startsWith('study-'))return studyHeading(+key.slice(6));
@@ -132,7 +137,7 @@ function special(key){
  if(key==='wave')return waveLab();
  if(key==='branch')return memoryExperiment();
  if(key==='framework')return framework();
- if(key==='refs')return `${relatedLinks('research,all-questions')}${link('research-note',tr(page('research-note').title)+' '+icon('arrow'),'jumplink')}${documentLinks()}
+ if(key==='refs')return `${relatedLinks('source-of-truth,timeline,research,all-questions')}${link('research-note',tr(page('research-note').title)+' '+icon('arrow'),'jumplink')}${documentLinks()}
  <p>${tr('شماره‌های ۱ تا ۳۶ به فهرست اولیهٔ پژوهش برمی‌گردند. در این صفحه فقط منابع استفاده‌شده و پیوندهای تکمیلی از شمارهٔ ۳۷ به بعد آمده‌اند.|Numbers 1–36 follow the original bibliography. This page lists the sources cited here and additional links starting at 37.')}</p>
  <div class="choices sources">${sourceGroups.map(([t],i)=>`<button data-group="${i}" aria-pressed="${i===0}">${tr(t)}</button>`).join('')}</div>
  <div class="refs" dir="ltr">${sourceLinks(0)}</div>`;
@@ -154,12 +159,12 @@ function article(){
  ${link(next?.id??'',`<span>${next?tr('بعدی|Next'):back}</span> ${icon('arrow')}`,'primary')}
  </div></div></div>`
 }
-function render(reset=true){
+function render(reset=true,carry){
  fa=(new URLSearchParams(location.search).get('lang')||read('lang')||'fa')!=='en';
  root.lang=lang(); root.dir=fa?'rtl':'ltr';
  const hash=location.hash.slice(1);
  const hyp=hash==='hypotheses'||isHypothesis(hash)||(!hash&&onRegistry());
- current=page(hyp?'hypotheses':hash);
+ current=page(hyp?'hypotheses':hash.split('/')[0]);
  // Canonicalise earlier bookmarks, including the original seven deep links.
  if(hyp&&!onRegistry()&&location.protocol!=='file:')history.replaceState(null,'',url(hash));
  if(!hyp&&onRegistry()&&location.protocol!=='file:')history.replaceState(null,'',url(hash));
@@ -171,6 +176,7 @@ function render(reset=true){
  if(current){
    const side=$('aside'), active=$('aside [aria-current]');
    if(active&&active.offsetTop>side.clientHeight-120)side.scrollTop=Math.max(0,active.offsetTop-side.clientHeight*.60);
+   mountRecord(carry);
    mountFigure();
    mountResearch();
    if(current.id==='all-questions')mountQuestionIndex();
@@ -192,20 +198,22 @@ function searchList(q){
    items.push(link(key,`<small dir="ltr">${key} · ${h.title}</small>${tr(h.claim)}`))
   }
  });
+ const recordTerms='سند مرجع پژوهش Research source of truth TRSI '+JSON.stringify(researchSections);
  const ranked=pages.map((p,i)=>{
-  const terms={models:'ابدیت گرایی جهان بلوکی Block Universe Eternalism',snapshots:'مکعب اسنپ شات snapshot',graph:'گراف graph',clock:'ساعت درونی internal clock',photons:'پیج ووترز Page Wootters quantum entanglement',reset:'حافظه memory',universes:'expansion hubble هابل ایستا',identity:'ACSR', 'two-pouyas':'teleportation پارفیت Parfit'};
+  const terms={timeline:'خط زمان گاه شمار تاریخچه chronology provenance', 'source-of-truth':recordTerms,models:'ابدیت گرایی جهان بلوکی Block Universe Eternalism',snapshots:'مکعب اسنپ شات snapshot',graph:'گراف graph',clock:'ساعت درونی internal clock',photons:'پیج ووترز Page Wootters quantum entanglement',reset:'حافظه memory',universes:'expansion hubble هابل ایستا',identity:'ACSR', 'two-pouyas':'teleportation پارفیت Parfit'};
   const extra=(p.id==='directions'?frameworkQuestion+frameworkCaption:p.id==='experiments'?JSON.stringify(thoughtCases):p.id==='research-note'?'Time-and-Identity Time-References 36 18 Zotero PDF BibTeX':'')+studyKeywords(p.id)+(terms[p.id]||'')+questions.filter(a=>a[0]===p.id).flat().join(' ')+(p.id==='question'?coreQuestion:'')+(p.id==='sources'?JSON.stringify(references):'');
   const priority=norm(p.title+p.id).includes(v)?2:norm(p.lines.join(' ')+chapters[p.group]+extra).includes(v)?1:0;
   return {p,i,priority}
  }).filter(r=>r.priority).sort((a,b)=>b.priority-a.priority);
  items.push(...ranked.map(({p,i})=>link(p.id,`<small>${pad(i+1)} · ${tr(chapters[p.group])}</small>${tr(p.title)}`)));
+ if(v){const matches=journalResults(v); if(/^t\d{2}$/.test(v))items.unshift(...matches);else items.push(...matches)}
  $('#results').innerHTML=items.join('')||'<p>'+tr('موضوعی با این عبارت پیدا نشد.|No matching topics.')+'</p>';
 }
 function show(type){
  modal=type;
  const search=type==='search';
  dialog.innerHTML=`<div class="dialogHead"><strong id="modalName">${search?tr('جست‌وجو در پژوهش|Search the research'):tr('فهرست موضوعات|Browse topics')}</strong>${btn('close','close',tr('بستن|Close'))}</div>
- ${search?`<label class="find">${icon('search')}<input type="search" dir="auto" autofocus aria-label="${tr('جست‌وجو|Search')}" placeholder="${tr('عبارت، موضوع یا شناسهٔ فرضیه…|Keywords, topics or hypothesis ID…')}"></label><div id="results"></div>`:`<div class="toc"><div class="fast">${[['','خانه|Home'],['all-questions','پرسش‌ها|Questions'],['vibration','ارتعاش|Vibration'],['spacetime','فضازمان|Spacetime'],['research','تحقیقات|Research'],['snapshots','اسنپ‌شات‌ها|Snapshots'],['models','مدل‌ها|Models'],['experiments','آزمایش‌ها|Experiments'],['wave','موج|Wave lab'],['directions','مسیر پژوهش|Directions'],['hypotheses','فرضیه‌ها|Hypotheses'],['sources','منابع|Sources']].map(([id,t])=>link(id,tr(t))).join('')}</div>${contents()}</div>`}`;
+ ${search?`<label class="find">${icon('search')}<input type="search" dir="auto" autofocus aria-label="${tr('جست‌وجو|Search')}" placeholder="${tr('عبارت، موضوع یا شناسهٔ فرضیه…|Keywords, topics or hypothesis ID…')}"></label><div id="results"></div>`:`<div class="toc"><div class="fast">${[['','خانه|Home'],['timeline','خط زمانی|Timeline'],['source-of-truth','سند مرجع|Research record'],['all-questions','پرسش‌ها|Questions'],['vibration','ارتعاش|Vibration'],['spacetime','فضازمان|Spacetime'],['research','تحقیقات|Research'],['snapshots','اسنپ‌شات‌ها|Snapshots'],['models','مدل‌ها|Models'],['experiments','آزمایش‌ها|Experiments'],['wave','موج|Wave lab'],['directions','مسیر پژوهش|Directions'],['hypotheses','فرضیه‌ها|Hypotheses'],['sources','منابع|Sources']].map(([id,t])=>link(id,tr(t))).join('')}</div>${contents()}</div>`}`;
  dialog.showModal();
  if(search){searchList(''); $('#dialog input').oninput=e=>searchList(e.target.value);$('#dialog input').focus()}
  else{const a=$('.toc [aria-current]');if(a)a.scrollIntoView({block:'center'})}
@@ -228,13 +236,14 @@ document.addEventListener('click',async e=>{
   root.dataset.mode=root.dataset.mode==='dark'?'light':'dark';save('theme',root.dataset.mode);header();if(!current)sky()
  }
  if(action==='lang'){
+   const carry=journalState();
    const l=fa?'en':'fa';
    const query=$('#filter-questions')?.value;
    const rangeValue=$('.sim input')?.value;
    const choice=$('.choices [aria-pressed=true]');
    const selected=choice?.dataset.n, group=choice?.dataset.group;
    const memoryChoice=$('[data-memory][aria-pressed=true]')?.dataset.memory;
-   save('lang',l);history.replaceState(null,'','?lang='+l+location.hash);render(false);
+   save('lang',l);history.replaceState(null,'','?lang='+l+location.hash);render(false,carry);
    if(query){$('#filter-questions').value=query;$('#filter-questions').oninput()}
    if(rangeValue!==undefined){$('.sim input').value=rangeValue;$('.sim input').oninput()}
    if(selected!==undefined)document.querySelector('[data-n="'+selected+'"]')?.click();
@@ -247,7 +256,7 @@ document.addEventListener('click',async e=>{
   document.querySelectorAll('.switch button').forEach(x=>x.classList.toggle('chosen',x===b))
  }
  if(action==='copy'){
-  const shareUrl=new URL(url(b.closest('.record')?.id||current.id),location.href).href;
+  const shareUrl=new URL(url(b.closest('.moment')?'timeline/'+b.closest('.moment').id:b.closest('.record')?.id||current.id),location.href).href;
   try{await navigator.clipboard.writeText(shareUrl);b.innerHTML=icon('tick');setTimeout(()=>b.innerHTML=icon('link'),1800)}
   catch{window.prompt(tr('پیوند صفحه|Page link'),shareUrl)}
  }

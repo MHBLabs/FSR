@@ -452,3 +452,104 @@ dialog::backdrop{background:#040916ab;backdrop-filter:blur(5px)}
 .sum-limits{display:inline-flex;flex-direction:column;vertical-align:middle;line-height:1.15;gap:2px}
 .sum-limits sub,.sum-limits sup{font-size:.6em}
 @media(max-width:390px){.sum-limits{font-size:15px}.index-head h2{font-size:17px}#browse-chapters{font-size:12px}}
+
+/* Research provenance */
+.journal-launch,.journal-launch a,.journal-intro,.journal-intro a,.record-files,.record-files a,
+.record-links,.chronicle-controls,.chronicle-controls div,.chronicle-info,.moment-end,.voice-dots,.contribution>div{
+ display:flex;align-items:center;gap:8px;flex-wrap:wrap
+}
+.journal-launch{margin-top:16px;gap:10px}
+.journal-launch a,.record-files a{border:1px solid var(--line);border-radius:8px;background:var(--surface);padding:6px 12px;font-size:14px;font-weight:550;line-height:1.75}
+.journal-launch a:first-child{color:var(--cyan);border-color:color-mix(in srgb,var(--cyan) 35%,transparent);background:color-mix(in srgb,var(--cyan) 8%,var(--bg))}
+.journal-launch a:hover,.record-files a:hover{border-color:var(--cyan)}
+.journal-launch svg,.record-files svg,.journal-intro svg{width:17px}
+.journal-intro,.chronicle-info,.moment-end{justify-content:space-between;font-size:14px;color:var(--faint);line-height:1.6}
+.journal-intro a,.chronicle-info button,.clear-events,.record-files a{color:var(--cyan)}
+.journal-intro a:hover,.chronicle-info button:hover,.clear-events:hover{text-decoration:underline}
+.chronicle-controls{position:sticky;top:var(--top);z-index:2;justify-content:space-between;padding:13px 0;background:var(--bg);margin-top:8px;border-block-end:1px solid var(--line)}
+.chronicle-controls div{gap:4px}
+.chronicle-controls button,.chronicle-controls select{font:500 14px/1.6 Vazirmatn,Arial,sans-serif;min-height:36px;border-radius:8px;padding:5px 11px;background:var(--surface);border:1px solid var(--line);color:var(--copy);cursor:pointer}
+.chronicle-controls select{color:var(--text);padding-inline-end:6px}
+[data-voice=all],[data-voice=p]{--voice:var(--cyan)}
+[data-voice=a]{--voice:var(--violet)}
+[data-voice=r]{--voice:var(--blue)}
+.chronicle-controls button[aria-pressed=true],.chronicle-controls button:hover{color:var(--voice);border-color:var(--voice);background:color-mix(in srgb,var(--voice) 10%,var(--surface))}
+.voice-dots i,.chronicle-controls button:not([data-voice=all]):before{content:'';background:var(--voice);width:7px;height:7px;border-radius:50%}
+.chronicle-info{margin-top:10px}
+#events section{position:relative;padding-inline-start:25px}
+#events section:before{content:'';position:absolute;inset-inline-start:6px;inset-block:21px -34px;width:1px;background:var(--line)}
+#events section:last-child:before{inset-block-end:18px}
+#events h2{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;font-size:18px;margin:17px 0 8px;position:relative}
+#events h2:before,.moment:before{position:absolute;content:'';background:var(--bg);width:9px;height:9px;border:2px solid var(--cyan);border-radius:50%;inset-inline-start:-25px;top:11px}
+#events h2 span{font-size:14px;font-weight:450;color:var(--faint)}
+.moment,.record-section,.scope{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin:8px 0;position:relative}
+.moment{scroll-margin-block-start:81px}
+.moment:before{width:5px;height:5px;inset-inline-start:-24px;top:21px;border-color:var(--line);background:var(--line)}
+.moment[open]:before{background:var(--cyan);border-color:var(--cyan)}
+.moment[open],.record-section[open]{border-color:color-mix(in srgb,var(--cyan) 30%,var(--line))}
+.moment summary,.record-section summary,.scope summary{padding:13px 17px;font-size:16px}
+.moment summary bdi,.record-section summary b{color:var(--faint);font:500 13px ui-monospace,monospace}
+.voice-dots{flex-wrap:nowrap;margin-inline-start:auto;gap:4px}
+.moment summary .icon{margin-inline-start:0}
+.moment-body,.record-section>div,.scope>p{padding:0 18px}
+.contribution,.claim-row{border-block-start:1px solid var(--line);padding:14px 0}
+.contribution>div{color:var(--voice);line-height:1.55;font-size:14px}
+.contribution time{color:var(--faint);font-size:13px;font-variant-numeric:tabular-nums}
+.contribution p,.claim-row p,.record-lede,.scope p{font-size:16px;margin:6px 0 0}
+.moment-end{padding:8px 0;border-top:1px solid var(--line)}
+.moment-end small{font-size:13px}
+.record-links{margin-block:2px 14px;gap:6px}
+.record-links a{font-size:13px;line-height:1.6;background:var(--sub);border:1px solid var(--line);border-radius:7px;padding:5px 9px;color:var(--blue)}
+.record-links a:hover{border-color:var(--blue)}
+.record-links .icon{width:13px;height:13px}
+.record-links .thread-ref,.claim-row strong a{color:var(--cyan)}
+.scope{margin-top:22px;padding-bottom:0}
+.scope[open]{padding-bottom:18px}
+.record-lede{margin:18px 0}
+.record-files{margin:14px 0 20px}
+.record-section h3{color:var(--violet);font-size:17px;margin:10px 0}
+.claim-row strong{color:var(--text)}
+.claim-row .record-links{margin:10px 0 0}
+.record-kind{font-size:14px;color:var(--violet)}
+@media(min-width:866px){nav{gap:clamp(10px,1.52vw,20px)}.top{gap:12px}}
+@media(min-width:866px) and (max-width:1075px){nav{gap:11px;font-size:13px}.top{gap:7px}nav a[href$="#snapshots"]{display:none}}
+@media(max-width:719px){
+ .journal-launch{justify-content:center;gap:6px;margin-top:12px}
+ .journal-launch a,.record-files a{padding:6px 9px;gap:6px;font-size:13px}
+ .journal-intro,.chronicle-info{font-size:13px}
+ .chronicle-controls{padding:9px 0;gap:6px}
+ .chronicle-controls button,.chronicle-controls select{font-size:13px;padding:4px 8px;gap:5px}
+ .chronicle-controls select{padding-inline:3px}
+ #events section{padding-inline-start:17px}
+ #events section:before{inset-inline-start:4px}
+ #events h2:before{inset-inline-start:-19px}
+ #events h2{font-size:16px;gap:7px}
+ #events h2 span{font-size:13px}
+ .moment:before{inset-inline-start:-18px}
+ .moment summary,.record-section summary,.scope summary{font-size:14px;gap:8px;padding:13px 11px}
+ .moment summary bdi,.record-section summary b{font-size:12px}
+ .moment-body,.record-section>div,.scope>p{padding-inline:12px}
+ .contribution p,.claim-row p,.scope p,.record-lede{font-size:15px}
+ .moment{scroll-margin-block-start:106px}
+ .voice-dots{gap:3px}
+ .voice-dots i{width:5px;height:5px}
+}
+@media(max-width:525px){
+ .chronicle-controls{display:grid;grid-template-columns:1fr auto}
+ .chronicle-controls div{gap:3px;flex-wrap:nowrap}
+ .chronicle-controls button{flex:auto;padding-inline:4px}
+ .chronicle-controls button:not([data-voice=all]):before{display:none}
+}
+@media(max-width:365px){
+ .chronicle-controls{display:flex}.chronicle-controls div{width:100%}
+ .chronicle-controls select{width:100%;min-height:30px}
+ .journal-launch a{font-size:12px;padding:6px}
+ .journal-launch .icon{display:none}
+}
+
+
+.moment summary bdi,.record-section summary b{white-space:nowrap;flex-shrink:0}
+.entry-day{margin-inline-start:auto;font-size:12px;color:var(--faint)}
+.crumb span{white-space:nowrap}
+.chronicle-info button[hidden]{display:none}
+@media(min-width:366px) and (max-width:525px){.chronicle-controls button{font-size:12px}}

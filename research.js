@@ -119,7 +119,11 @@ function hypothesisDetail(id,open){
  <p>${cite(tr(h.body))}</p>
  ${h.equation?`<div class="eq" dir="ltr">${h.equation}</div>`:''}${terms}
  <h3>${tr('راه بررسی و محدودیت‌ها|How to assess it')}</h3>
- <p>${cite(tr(h.test))}</p>${link(h.related,tr(page(h.related).title)+' '+icon('arrow'),'jumplink')}</div></details>`;
+ <p>${cite(tr(h.test))}</p>
+ <h3>${tr('منشأ ایده در گفت‌وگو|Origin in the discussion')}</h3>
+ <p>${tr(researchOrigin[id][1])}</p>
+ ${recordLinks([...researchOrigin[id][0].split(' '),'source-of-truth'])}
+ ${link(h.related,tr(page(h.related).title)+' '+icon('arrow'),'jumplink')}</div></details>`;
 }
 function registry(){
  const requested=location.hash.slice(1);
