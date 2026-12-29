@@ -14,7 +14,8 @@ const chapters = [
 'ارتعاش و فضازمان|Vibration and spacetime',
 'تحقیقات و شواهد|Research and evidence',
 'چارچوب پژوهش|Research framework',
-'تاریخچه و سند مرجع|Timeline and research record'
+'تاریخچه و سند مرجع|Timeline and research record',
+'وارونگی و هویت زمانی|Reversal and temporal identity'
 ];
 const questions = [
 ['walking','وقتی در فضا حرکت می‌کنیم، از میان چه چیزهایی عبور می‌کنیم؟|What do we pass through as we move through space?','فیزیک ذرات و نظریه میدان کوانتومی|Particle physics and quantum field theory'],
@@ -26,7 +27,8 @@ const questions = [
 ['portal','تفاوت تله‌پورت و پورتال چیست؟|How does teleportation differ from a portal?','انتقال اطلاعات و هندسه فضازمان|Information transfer and spacetime geometry'],
 ['er-epr','ارتباط کرم‌چاله با نظریه ریسمان چیست؟|How are wormholes connected to string theory?','گرانش کوانتومی و هولوگرافی|Quantum gravity and holography'],
 ['vibration','آیا همه‌چیز در اطراف ما در حال ارتعاش است؟|Is everything around us vibrating?','حرکت، نوسان و فرکانس|Motion, oscillation and frequency'],
-['spacetime','فضازمان و درهم‌تنیدگی چه تفاوتی دارند؟|How do spacetime and entanglement differ?','نسبیت، ساعت‌ها و هندسهٔ کوانتومی|Relativity, clocks and quantum geometry']
+['spacetime','فضازمان و درهم‌تنیدگی چه تفاوتی دارند؟|How do spacetime and entanglement differ?','نسبیت، ساعت‌ها و هندسهٔ کوانتومی|Relativity, clocks and quantum geometry'],
+['reversing',reverseOpening,'سینوس، بازپیمایی مسیر و بازیابی حالت|Sine curve, retracing and restoration']
 ];
 const coreQuestion='آیا جهان مجموعه‌ای از موجودیت‌هایی است که در فضا و زمان حرکت می‌کنند، یا ممکن است خود فضا و زمان از روابط و تغییرات میان موجودیت‌ها به وجود آمده باشند؟|Is the universe a collection of entities moving through space and time, or could space and time themselves arise from relationships and changes among those entities?';
 const frameworkQuestion='آیا می‌توان چارچوبی محاسباتی و ریاضی ایجاد کرد که در آن موجودیت‌ها، اطلاعات و روابط بنیادی باشند و مفاهیمی مانند فضا، زمان، حرکت، علیت و در سطوح پیچیده‌تر، حافظه، ادراک و هویت، از تحول این روابط پدیدار شوند؟|Can we build a computational and mathematical framework in which entities, information and relations are fundamental, and from their evolution emerge space, time, motion and causality and, at higher levels of complexity, memory, perception and identity?';
@@ -341,6 +343,7 @@ const manuscript = `
 
 @see:eternalism
 ::reverse 7 چگونه می‌توان زمان را به عقب برگرداند؟|What would it mean to turn time back?
+@see:reversing,trsi,event-identity
 %معنا;چه اتفاقی می‌افتد؟;مثال|Meaning;What happens?;Example
 :مشاهدهٔ گذشته;اطلاعات قدیمی دریافت می‌کنیم.;دیدن نور یک ستاره|Observing the past;Old information arrives.;Seeing starlight
 :بازسازی گذشته;وضعیت مشابهی از نو می‌سازیم.;تعمیر یک لیوان|Reconstructing the past;A similar state is recreated.;Repairing a glass
@@ -572,4 +575,5 @@ ${inquiry}
 @timeline
 ::source-of-truth 13 سند مرجع پژوهش FSR|FSR research source of truth
 @source-of-truth
+${reversalText}
 `;

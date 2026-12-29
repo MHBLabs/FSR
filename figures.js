@@ -12,7 +12,8 @@ function symbol(i){
  '<ellipse cx="10" cy="22" rx="6" ry="16"/><ellipse cx="34" cy="22" rx="6" ry="16"/><path d="M8 14q-4 8 0 16m28-16q4 8 0 16M11 22h22m-5-5 5 5-5 5"/>',
  Array.from({length:7},(_,i)=>`<path d="M3 ${6+i*5.2}C18 ${34-i*4} 26 ${34-i*4} 41 ${6+i*5.2}"/>`).join('')+'<ellipse cx="6" cy="22" rx="3.3" ry="16"/><ellipse cx="38" cy="22" rx="3.3" ry="16"/>',
  '<path d="M3 22h38" stroke-dasharray="2 4"/><path d="M3 22C9 -1 16 -1 22 22S35 45 41 22"/>'+dot(22,22,2.4)+dot(12.5,5,2)+dot(31.5,39,2),
- '<path d="M5 38 22 22 39 38M5 6l17 16L39 6M22 2v40M3 22h38"/><ellipse cx="22" cy="6" rx="17" ry="4"/><ellipse cx="22" cy="38" rx="17" ry="4"/>'+dot(22,22,2.7)
+ '<path d="M5 38 22 22 39 38M5 6l17 16L39 6M22 2v40M3 22h38"/><ellipse cx="22" cy="6" rx="17" ry="4"/><ellipse cx="22" cy="38" rx="17" ry="4"/>'+dot(22,22,2.7),
+ '<path d="M3 24C9 3 16 3 22 24S35 45 41 24M35 10H20l5-5m-5 5 5 5"/>'+dot(12.5,8,2.4)+dot(31.5,40,2.4)
  ];
  return `<svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${shapes[i]}</svg>`
 }

@@ -11,7 +11,7 @@ const recordVoices = {p:'پویا|Pouya',a:'دستیار (ChatGPT)|Assistant (Ch
 const recordSources = {
  note:['یادداشت اولیه، ۱۸ صفحه|Original 18-page note','Time-and-Identity.pdf'],
  bib:['کتاب‌نامهٔ اولیه|Original bibliography','Time-References.bib'],
- trsi:['گزارش محاسباتی TRSI|TRSI computational report','https://github.com/MHBLabs/TRSI/blob/738c46102e7548ee2529c1795ce8931036b5ec8f2436a1bd02eba2df59bfe1c8/PROJECT_STATUS.md'],
+ trsiStatus:['گزارش محاسباتی TRSI|TRSI computational report','https://github.com/MHBLabs/TRSI/blob/738c46102e7548ee2529c1795ce8931036b5ec8f2436a1bd02eba2df59bfe1c8/PROJECT_STATUS.md'],
  matrix:['جدول شواهد TRSI|TRSI evidence matrix','https://github.com/MHBLabs/TRSI/blob/v1.0.0/research/EVIDENCE_MATRIX.csv'],
  summary:['نتایج و محدودیت‌های TRSI|TRSI results and limits','https://github.com/MHBLabs/TRSI/blob/v1.0.0/reports/final/EXECUTIVE_SUMMARY.md'],
  trsiWeb:['فهرست مستقل TRSI|TRSI register','https://mhblabs.github.io/TRSI/'],
@@ -105,7 +105,7 @@ episode('T17',tests,'از سؤال پویا تا طرح محاسباتی TRSI|Fr
 ],'snapshots reset source-of-truth','trsiWeb');
 episode('T18',tests,'آزمون‌ها چه چیزی را نشان دادند؟|What did the computations show?',[
  ['r','05:50','گزارش مرحلهٔ ۹ از ۸۷ مورد محاسباتی و یک ممیزی خبر می‌دهد. در نمونهٔ نوسانگر، مسیر مکان به‌خوبی بازسازی شد ولی تکانه معمولاً جهت مخالف داشت. در آزمون دو حالت هم‌احتمال و بدون ردّ متمایزکننده، دقت ناظر ۵۰٪ بود. پنج پروتکل فیزیکی هنوز دادهٔ اندازه‌گیری نداشتند.|The phase 9 report covers 87 computational cases and one audit. In the oscillator example, positions retraced closely while momentum generally had the opposite sign. With two equally probable alternatives and no distinguishing record, observer accuracy was 50%. Five physical protocols still lacked measurements.']
-],'reset wave-method','trsi0 trsi matrix summary');
+],'reset wave-method','trsi0 trsiStatus matrix summary');
 episode('T19',tests,'بازگشت داستان TRSI به مکعب جهان|Restoring the cube to the TRSI introduction',[
  ['p','17:57','پویا خواست توضیح TRSI مسیر شکل‌گیری ایده را با تمایز تکرار، بازگشت و وارونگی، دو تفسیر A و B، فرضیه‌های اولیه و معیارهای آزمایش نشان دهد.|Pouya asked for an account of the original idea, including repetition, recurrence and reversal, readings A and B, the initial hypotheses and the experimental metrics.'],
  ['a','17:57','دستیار پیشنهاد کرد ابتدا مسئلهٔ بازگشت به گذشته بیاید و سپس مثال عددی موج. طرح آزمایش‌ها هم جدا از اجراهای گزارش‌شده معرفی شود.|The assistant suggested leading with the return to the past and then the numerical wave example, keeping proposed tests separate from reported runs.'],
@@ -135,3 +135,11 @@ episode('T24',launch,'دو پرسش تازه و فهرست شواهد|Two new st
 episode('T25',launch,'درخواست ثبت منشأ ایده‌ها و سند مرجع|A request to document provenance',[
  ['p','','پویا خواست گفت‌وگوهای مرتبط به ترتیب زمانی مرور شوند، ایده‌های او از پیشنهادهای دستیار تفکیک شوند و یک سند مرجع برای FSR تهیه شود.|Pouya requested a chronological review of related discussions, separate attribution of his ideas and the assistant’s proposals, and a research source of truth for FSR.']
 ],'source-of-truth');
+
+recordSources.trsiReview=['ارزیابی شواهد ۲۴ پرسش|Evidence review of 24 questions','https://github.com/MHBLabs/TRSI/blob/main/research/QUESTION_AUDIT.csv'];
+recordSources.trsiLineage=['تاریخچهٔ فرضیه‌های TRSI|TRSI hypothesis lineage','https://github.com/MHBLabs/TRSI/blob/main/research/LINEAGE.md'];
+episode('T26',launch,'بازخوانی وارونگی و هویت رخداد|Revisiting reversal and event identity',[
+ ['p','','پویا خواست مثال حرکت روی سینوس، پرسش اصلی TRSI و تحول چهار فرض اولیه در FSR کنار هم خوانده شوند. او خواست برابری حالت از هویت وقوع و خطای آزمایش از فرض فلسفی تفکیک شود.|Pouya asked to connect the sine walk, the founding TRSI question and the four original hypotheses, separating state equality from occurrence identity and experimental error from philosophical assumptions.'],
+ ['a','','دستیار صورت دقیق‌تر را در H9 نگه داشت و میان پرسش‌های مادر و آزمون‌های TRSI پیوند برقرار کرد.|The assistant retained the refined parent proposition under H9 and cross-linked the TRSI tests.'],
+ ['r','','بازاجرای نوسانگر و آزمون‌های تکمیلی ناظر، ساعت و ورود دوباره در مخزن TRSI ثبت شده‌اند. مسئلهٔ هویت رخداد باز مانده است.|The TRSI repository records oscillator replication and new observer, clock and reentry controls. Event identity remains open.']
+],'reversing trsi event-identity trsi-audit H9','trsiLineage trsiReview');

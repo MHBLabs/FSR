@@ -76,13 +76,14 @@ function home(){
  <h1>${tr('ساختارهای بنیادی <em>واقعیت</em>|Fundamental Structures <em>of Reality</em>')}</h1>
  <p>${tr('از یک قدم ساده تا پرسش‌هایی دربارهٔ فضا، زمان و هویت انسان|From a single step to questions of space, time and human identity')}</p>
  <div class="journal-launch">${link('timeline',icon('history')+tr('خط زمانی ایده‌ها|Timeline of ideas'))}${link('source-of-truth',icon('book')+tr('سند مرجع پژوهش|Research record'))}</div></div></div></div>
- <section class="wrap start"><div class="sectionbar"><h2>${tr('ده پرسش آغازین|Ten opening questions')}</h2><i></i>
+ <section class="wrap start"><div class="sectionbar"><h2>${tr('یازده پرسش آغازین|Eleven opening questions')}</h2><i></i>
  <div class="switch">${btn('grid','grid',tr('نمای شبکه‌ای|Grid view'),view==='grid'?'chosen':'')}${btn('list','list',tr('نمای فهرست|List view'),view==='list'?'chosen':'')}</div></div>
  <div class="questions ${view}">${cards()}</div>
  <div class="sectionbar inquiry-bar"><h2>${tr('پرسش‌های بنیادی|Fundamental questions')}</h2><i></i>${link('all-questions',tr('همهٔ پرسش‌ها|All questions')+' '+icon('arrow'),'index-link')}</div>
  ${link('question',`<div><small>${tr('فضا و رابطه‌ها|Space and relations')}</small><p>${tr(coreQuestion)}</p></div><b>${tr('شروع مطالعه|Start reading')} ${icon('arrow')}</b>`,'fundamental')}
  ${link('priority',`<div><small>${tr('زمان و ارتعاش|Time and vibration')}</small><p>${tr(inquiryQuestions.vibration)}</p></div><b>${tr('زمان و تغییر|Time and change')} ${icon('arrow')}</b>`,'fundamental')}
  ${link('research',`<div><small>${tr('سؤال محوری پیشنهادی|Proposed central question')}</small><p>${tr(inquiryQuestions.central)}</p></div><b>${tr('بررسی شش مقاله|Explore six papers')} ${icon('arrow')}</b>`,'fundamental')}
+ ${reversalHome()}
  ${newHome()}
  </section><footer class="wrap"><span dir="ltr">FSR &nbsp; / &nbsp; MHBLabs</span>${ext(repo,'GitHub '+icon('external'))}</footer>`
 }
@@ -118,6 +119,7 @@ const sourceGroups=[
  ['ذهن و هویت|Mind & identity','11 12 32 33 38 39 46'],
  ['ارتعاش و فضازمان|Vibration & spacetime','47 48 49 01 50 51 15'],
  ['شش مقاله|Six papers','29 07 52 06 53 54'],
+ ['وارونگی و هویت|Reversal and identity','55 56 57 58 07 54'],
  ['همه|All',Object.keys(references).sort().join(' ')]
 ];
 function sourceLinks(i){
@@ -126,6 +128,10 @@ function sourceLinks(i){
 function special(key){
  if(key==='timeline')return journalIntro();
  if(key==='source-of-truth')return recordContent();
+ if(key==='reversal-lab')return reversalLab();
+ if(key==='lineage')return lineageTable();
+ if(key==='trsi-origin'||key==='audit-links')return trsiLinks(key);
+ if(key.endsWith('-flow')&&Object.hasOwn(reversalFlows,key))return reversalFlow(key);
  if(key==='question-index')return questionIndex();
  if(key==='paper-guide')return readingGuide();
  if(key.startsWith('study-'))return studyHeading(+key.slice(6));
@@ -160,6 +166,7 @@ function article(){
  </div></div></div>`
 }
 function render(reset=true,carry){
+ stopTraversal();
  fa=(new URLSearchParams(location.search).get('lang')||read('lang')||'fa')!=='en';
  root.lang=lang(); root.dir=fa?'rtl':'ltr';
  const hash=location.hash.slice(1);
@@ -179,6 +186,7 @@ function render(reset=true,carry){
    mountRecord(carry);
    mountFigure();
    mountResearch();
+   if(current.id==='reversing')mountTraversal();
    if(current.id==='all-questions')mountQuestionIndex();
  }else sky()
 }
@@ -200,7 +208,7 @@ function searchList(q){
  });
  const recordTerms='سند مرجع پژوهش Research source of truth TRSI '+JSON.stringify(researchSections);
  const ranked=pages.map((p,i)=>{
-  const terms={timeline:'خط زمان گاه شمار تاریخچه chronology provenance', 'source-of-truth':recordTerms,models:'ابدیت گرایی جهان بلوکی Block Universe Eternalism',snapshots:'مکعب اسنپ شات snapshot',graph:'گراف graph',clock:'ساعت درونی internal clock',photons:'پیج ووترز Page Wootters quantum entanglement',reset:'حافظه memory',universes:'expansion hubble هابل ایستا',identity:'ACSR', 'two-pouyas':'teleportation پارفیت Parfit'};
+  const terms={trsi:'TRSI H01 H02 H03 H04 H05 H06 H07 H08 H15 RQ04 RQ05 RQ10 '+JSON.stringify(reversalLineage),timeline:'خط زمان گاه شمار تاریخچه chronology provenance', 'source-of-truth':recordTerms,models:'ابدیت گرایی جهان بلوکی Block Universe Eternalism',snapshots:'مکعب اسنپ شات snapshot',graph:'گراف graph',clock:'ساعت درونی internal clock',photons:'پیج ووترز Page Wootters quantum entanglement',reset:'حافظه memory',universes:'expansion hubble هابل ایستا',identity:'ACSR', 'two-pouyas':'teleportation پارفیت Parfit'};
   const extra=(p.id==='directions'?frameworkQuestion+frameworkCaption:p.id==='experiments'?JSON.stringify(thoughtCases):p.id==='research-note'?'Time-and-Identity Time-References 36 18 Zotero PDF BibTeX':'')+studyKeywords(p.id)+(terms[p.id]||'')+questions.filter(a=>a[0]===p.id).flat().join(' ')+(p.id==='question'?coreQuestion:'')+(p.id==='sources'?JSON.stringify(references):'');
   const priority=norm(p.title+p.id).includes(v)?2:norm(p.lines.join(' ')+chapters[p.group]+extra).includes(v)?1:0;
   return {p,i,priority}
@@ -213,7 +221,7 @@ function show(type){
  modal=type;
  const search=type==='search';
  dialog.innerHTML=`<div class="dialogHead"><strong id="modalName">${search?tr('جست‌وجو در پژوهش|Search the research'):tr('فهرست موضوعات|Browse topics')}</strong>${btn('close','close',tr('بستن|Close'))}</div>
- ${search?`<label class="find">${icon('search')}<input type="search" dir="auto" autofocus aria-label="${tr('جست‌وجو|Search')}" placeholder="${tr('عبارت، موضوع یا شناسهٔ فرضیه…|Keywords, topics or hypothesis ID…')}"></label><div id="results"></div>`:`<div class="toc"><div class="fast">${[['','خانه|Home'],['timeline','خط زمانی|Timeline'],['source-of-truth','سند مرجع|Research record'],['all-questions','پرسش‌ها|Questions'],['vibration','ارتعاش|Vibration'],['spacetime','فضازمان|Spacetime'],['research','تحقیقات|Research'],['snapshots','اسنپ‌شات‌ها|Snapshots'],['models','مدل‌ها|Models'],['experiments','آزمایش‌ها|Experiments'],['wave','موج|Wave lab'],['directions','مسیر پژوهش|Directions'],['hypotheses','فرضیه‌ها|Hypotheses'],['sources','منابع|Sources']].map(([id,t])=>link(id,tr(t))).join('')}</div>${contents()}</div>`}`;
+ ${search?`<label class="find">${icon('search')}<input type="search" dir="auto" autofocus aria-label="${tr('جست‌وجو|Search')}" placeholder="${tr('عبارت، موضوع یا شناسهٔ فرضیه…|Keywords, topics or hypothesis ID…')}"></label><div id="results"></div>`:`<div class="toc"><div class="fast">${[['','خانه|Home'],['timeline','خط زمانی|Timeline'],['source-of-truth','سند مرجع|Research record'],['all-questions','پرسش‌ها|Questions'],['vibration','ارتعاش|Vibration'],['spacetime','فضازمان|Spacetime'],['research','تحقیقات|Research'],['snapshots','اسنپ‌شات‌ها|Snapshots'],['models','مدل‌ها|Models'],['experiments','آزمایش‌ها|Experiments'],['reversing','وارونگی|Reversing'],['trsi','پژوهش TRSI|TRSI study'],['wave','موج|Wave lab'],['directions','مسیر پژوهش|Directions'],['hypotheses','فرضیه‌ها|Hypotheses'],['sources','منابع|Sources']].map(([id,t])=>link(id,tr(t))).join('')}</div>${contents()}</div>`}`;
  dialog.showModal();
  if(search){searchList(''); $('#dialog input').oninput=e=>searchList(e.target.value);$('#dialog input').focus()}
  else{const a=$('.toc [aria-current]');if(a)a.scrollIntoView({block:'center'})}

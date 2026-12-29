@@ -79,13 +79,13 @@ const hypotheses = {
   related:'eternalism'
  },
  H9:{
-  title:'Reversed Evolution and Alternative Histories',
-  claim:'معکوس کردن تحول فیزیکی یک سامانه ممکن است تاریخچه‌ای متفاوت ایجاد کند.|Reversing the physical evolution of a system may produce a different history.',
-  kind:'مسئلهٔ پژوهشی|Research problem',tone:'purple',status:'نیازمند صورت‌بندی دقیق ریاضی و فیزیکی|Needs a precise mathematical and physical formulation',
-  body:'اگر روی موج سینوسی در جهت معکوس پیش برویم، آیا به همان رویداد رسیده‌ایم یا فرایند تازه‌ای با ترتیب معکوس ساخته‌ایم؟ آیا تعمیم آن به کل جهان معنا دارد؟|If we trace a sinusoid backwards, do we return to the same event or produce a new process in reverse order? Would extending this idea to the universe make sense?',
-  equation:'y(t) = A sin(ωt + φ) <br> y(−t) = A sin(−ωt + φ)',
-  test:'در یک مدل برگشت‌پذیر با وارونگی دقیق ممکن است مسیر بازپیموده شود. اثر یک خطای کوچک یا حافظهٔ حفظ‌شده را جدا بسنج. این روابط پیدایش جهانی تازه را نشان نمی‌دهند. [22] [24]|Exact reversal in a reversible model may retrace a path. Test the effect of a small error or a retained memory separately. These equations do not establish the creation of a new universe. [22] [24]',
-  related:'wave'
+  title:'State Reversibility and Temporal Identity',
+  claim:'بازپیمایی مسیر می‌تواند آرایش‌های گذشته را بازتولید کند. حتی بازیابی کامل حالت به‌تنهایی بازگشت به همان رخداد گذشته را اثبات نمی‌کند.|Retracing can reproduce earlier configurations. Even full restoration alone does not establish a return to the same past event.',
+  kind:'فرضیهٔ پیونددهندهٔ FSR و TRSI|Joint FSR and TRSI proposition',tone:'purple',status:'بازپیمایی مشروط، هویت رخداد باز|Conditional retracing, event identity open',
+  body:'این مدخل ادامهٔ پرسش «وارونگی و تاریخچه‌های بدیل» است. با تکانهٔ ناصفر، مسیر وارونه حالت متفاوتی دارد. با برابری همهٔ مؤلفه‌ها فقط در صورتی دو وقوع می‌شماریم که تاریخ را هم در تعریف رخداد وارد کنیم.|This refines Reversed Evolution and Alternative Histories. A reversed nonzero momentum changes the state. When all components agree, a history-based event definition can still distinguish occurrences.',
+  equation:'R(q,p) = (q,−p) <br> Uₐ = Uᵦ ⇏ Eventₐ = Eventᵦ',
+  test:'خطاهای مکان، تکانهٔ مستقیم و تکانهٔ معکوس را جدا بسنج. در TRSI، فرضیه‌های H02 تا H05 و H15 نقش‌های متفاوت این گزاره را بررسی می‌کنند. فرض تاریخ مستقل به آزمون جدا نیاز دارد. [55] [56]|Measure position, direct momentum and reversed momentum error separately. TRSI H02–H05 and H15 address different parts. Independent history requires its own test. [55] [56]',
+  related:'trsi'
  },
  H10:{
   title:'Forward Time in a Contracting Universe',

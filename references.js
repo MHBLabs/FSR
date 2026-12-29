@@ -233,5 +233,9 @@ const references = {
     "Relational Dynamics with Periodic Clocks",
     "Leonardo Chataignier, Philipp A. Höhn, Maximilian P. E. Lock & Fabio M. Mele · 2024 / v3, 2026",
     "https://arxiv.org/abs/2409.06479v3"
-  ]
+  ],
+  "55": ["Time Reversal", "Physics 221A · UC Berkeley", "https://bohr.physics.berkeley.edu/classes/221/1112/notes/timerev.pdf#page=1"],
+  "56": ["Identity", "Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/identity/"],
+  "57": ["Experimental verification of Landauer’s principle linking information and thermodynamics", "Antoine Bérut et al. · Nature 483 (2012)", "https://www.nature.com/articles/nature10872"],
+  "58": ["Poincaré recurrence · Theorem 1.95", "University of Houston · Ergodic theory", "https://www.math.uh.edu/~climenha/doc/ethd-v0.1.pdf#page=82"]
 };

@@ -2,7 +2,7 @@
 
 **Fundamental Structures of Reality · Research Source of Truth**
 
-نسخهٔ 1.0 · تاریخ مبنا 2026-12-29 · زمان‌ها به وقت تهران (UTC+03:30)
+نسخهٔ 1.1 · تاریخ مبنا 2026-12-29 · زمان‌ها به وقت تهران (UTC+03:30)
 
 [سند مرجع پژوهش FSR](https://mhblabs.github.io/FSR/?lang=fa#source-of-truth) · [خط زمانی ایده‌های FSR](https://mhblabs.github.io/FSR/?lang=fa#timeline) · [فرضیه‌ها و گزاره‌های پژوهش](https://mhblabs.github.io/FSR/?lang=fa#hypotheses) · [English edition](https://mhblabs.github.io/FSR/?lang=en#source-of-truth)
 
@@ -19,7 +19,7 @@
 - [تعریف‌های لازم برای مقایسهٔ دو وضعیت](https://mhblabs.github.io/FSR/?lang=fa#source-of-truth/2)
 - [دوازده گزارهٔ اصلی در پنج گروه](https://mhblabs.github.io/FSR/?lang=fa#source-of-truth/3)
 - [سه پیشنهاد دستیار، خارج از فهرست اصلی](https://mhblabs.github.io/FSR/?lang=fa#source-of-truth/4)
-- [شناسه‌های محلی و تطبیق پیشنهادی TRSI](https://mhblabs.github.io/FSR/?lang=fa#source-of-truth/5)
+- [شناسه‌های محلی و تاریخچهٔ تطبیق TRSI](https://mhblabs.github.io/FSR/?lang=fa#source-of-truth/5)
 - [نتایج، محدودیت‌ها و آزمون‌های بعدی](https://mhblabs.github.io/FSR/?lang=fa#source-of-truth/6)
 - [منشأ، اصلاحات و نگهداری سند](https://mhblabs.github.io/FSR/?lang=fa#source-of-truth/7)
 - [نمایهٔ زمانی و منشأ ایده‌ها](#provenance)
@@ -43,7 +43,7 @@
 
 اگر همهٔ تحول‌های یک سیستم را وارونه کنیم، به همان وضعیت قبلی می‌رسیم؟ اگر وضعیت‌ها دقیقاً یکسان باشند، چه چیزی مشخص می‌کند که با همان رویداد روبه‌رو هستیم؟ پویا مسئله را با اسنپ‌شات و سپس موج مطرح کرد. دستیار تمایز حالت و رویداد را صورت‌بندی کرد.
 
-[T06](https://mhblabs.github.io/FSR/?lang=fa#timeline/T06) · [T16](https://mhblabs.github.io/FSR/?lang=fa#timeline/T16) · [T17](https://mhblabs.github.io/FSR/?lang=fa#timeline/T17)
+[از وارونگی مسیر تا هویت زمانی](https://mhblabs.github.io/FSR/?lang=fa#trsi) · [T06](https://mhblabs.github.io/FSR/?lang=fa#timeline/T06) · [T16](https://mhblabs.github.io/FSR/?lang=fa#timeline/T16) · [T17](https://mhblabs.github.io/FSR/?lang=fa#timeline/T17) · [T26](https://mhblabs.github.io/FSR/?lang=fa#timeline/T26)
 
 ### صورت‌بندی پیشنهادی پس از مرور شش مطالعه
 
@@ -153,13 +153,13 @@ FSR پرسش‌های بنیادی را کنار هم نگه می‌دارد. TR
 
 **معیار بررسی**　حافظه را جزئی از حالت کل بگیر. تفاوت حتی یک ردّ تازه، برابری کامل را نقض می‌کند. این استدلال امکان اجرای فیزیکی بازگردانی را نشان نمی‌دهد. · [پارادوکس بازگرداندن جهان به ده سال پیش](https://mhblabs.github.io/FSR/?lang=fa#reset)
 
-#### [H9](https://mhblabs.github.io/FSR/hypotheses.html?lang=fa#H9) · معکوس کردن تحول فیزیکی یک سامانه ممکن است تاریخچه‌ای متفاوت ایجاد کند.
+#### [H9](https://mhblabs.github.io/FSR/hypotheses.html?lang=fa#H9) · بازپیمایی مسیر می‌تواند آرایش‌های گذشته را بازتولید کند. حتی بازیابی کامل حالت به‌تنهایی بازگشت به همان رخداد گذشته را اثبات نمی‌کند.
 
-**وضعیت**　مسئلهٔ پژوهشی · نیازمند صورت‌بندی دقیق ریاضی و فیزیکی
+**وضعیت**　فرضیهٔ پیونددهندهٔ FSR و TRSI · بازپیمایی مشروط، هویت رخداد باز
 
-**منشأ**　مثال موج از پویا و صورت‌بندی دو خوانش از دستیار · [T09](https://mhblabs.github.io/FSR/?lang=fa#timeline/T09) · [T16](https://mhblabs.github.io/FSR/?lang=fa#timeline/T16)
+**منشأ**　مثال موج از پویا و صورت‌بندی دو خوانش از دستیار · [T09](https://mhblabs.github.io/FSR/?lang=fa#timeline/T09) · [T16](https://mhblabs.github.io/FSR/?lang=fa#timeline/T16) · [T26](https://mhblabs.github.io/FSR/?lang=fa#timeline/T26)
 
-**معیار بررسی**　در یک مدل برگشت‌پذیر با وارونگی دقیق ممکن است مسیر بازپیموده شود. اثر یک خطای کوچک یا حافظهٔ حفظ‌شده را جدا بسنج. این روابط پیدایش جهانی تازه را نشان نمی‌دهند. [منبع 22](https://physicstoday.aip.org/features/time-reversed-acoustics) [منبع 24](https://pubmed.ncbi.nlm.nih.gov/32031824/) · [آیا وارونگی زمانی موج همان تغییر علامت است؟](https://mhblabs.github.io/FSR/?lang=fa#wave)
+**معیار بررسی**　خطاهای مکان، تکانهٔ مستقیم و تکانهٔ معکوس را جدا بسنج. در TRSI، فرضیه‌های H02 تا H05 و H15 نقش‌های متفاوت این گزاره را بررسی می‌کنند. فرض تاریخ مستقل به آزمون جدا نیاز دارد. [منبع 55](https://bohr.physics.berkeley.edu/classes/221/1112/notes/timerev.pdf#page=1) [منبع 56](https://plato.stanford.edu/entries/identity/) · [از وارونگی مسیر تا هویت زمانی](https://mhblabs.github.io/FSR/?lang=fa#trsi)
 
 #### [H12](https://mhblabs.github.io/FSR/hypotheses.html?lang=fa#H12) · حفظ اطلاعات آینده هنگام بازسازی گذشته، شرایط اولیهٔ متفاوتی ایجاد می‌کند.
 
@@ -225,7 +225,7 @@ FSR پرسش‌های بنیادی را کنار هم نگه می‌دارد. TR
 
 **معیار بررسی**　یک مسیر پیوسته را با ایجاد دو کپی دارای خاطرات یکسان مقایسه کن. پیش از هر نتیجه‌گیری، شباهت کارکردی و این‌همانی عددی را تعریف کن. [منبع 33](https://plato.stanford.edu/entries/identity-ethics/index.html) · [انتقال، کپی و تداوم شخص](https://mhblabs.github.io/FSR/?lang=fa#continuity)
 
-## 5 · شناسه‌های محلی و تطبیق پیشنهادی TRSI
+## 5 · شناسه‌های محلی و تاریخچهٔ تطبیق TRSI
 
 ### چرا شماره به‌تنهایی کافی نیست؟
 
@@ -241,9 +241,9 @@ V-H1 تا V-H4 به‌ترتیب تقدم زمان، تقدم تغییر، وا�
 
 ### چهار فرض اولیهٔ TRSI و شانزده گزارهٔ محاسباتی
 
-تطبیق زیر پیشنهاد دستیار است و هنوز تأیید صریح پویا برای آن ثبت نشده است. رابطه‌ها بر اساس مضمون‌اند. جهت ادعا و شروط هر آزمون باید جدا خوانده شوند. در طرح اولیه، بازگشت واقعی و رخدادی تازه با وضعیت یکسان دو تفسیر رقیب بودند.
+این تطبیق موضوعی در بازخوانی گفت‌وگوها شکل گرفت و در دفتر TRSI ثبت شد. چهار شناسهٔ آغازین، برچسب تاریخی‌اند. پرسش مادر ثابت است و ارزیابی‌های مستقل با پیشوند TRSI خوانده می‌شوند.
 
-[T16](https://mhblabs.github.io/FSR/?lang=fa#timeline/T16) · [T17](https://mhblabs.github.io/FSR/?lang=fa#timeline/T17) · [T20](https://mhblabs.github.io/FSR/?lang=fa#timeline/T20) · [فهرست مستقل TRSI](https://mhblabs.github.io/TRSI/) · [جدول شواهد TRSI](https://github.com/MHBLabs/TRSI/blob/v1.0.0/research/EVIDENCE_MATRIX.csv)
+[T16](https://mhblabs.github.io/FSR/?lang=fa#timeline/T16) · [T17](https://mhblabs.github.io/FSR/?lang=fa#timeline/T17) · [T20](https://mhblabs.github.io/FSR/?lang=fa#timeline/T20) · [T26](https://mhblabs.github.io/FSR/?lang=fa#timeline/T26) · [از وارونگی مسیر تا هویت زمانی](https://mhblabs.github.io/FSR/?lang=fa#trsi) · [تاریخچهٔ فرضیه‌های TRSI](https://github.com/MHBLabs/TRSI/blob/main/research/LINEAGE.md)
 
 ### دو تفسیر رقیب برای یک جفت حالت
 
@@ -285,9 +285,15 @@ V-H1 تا V-H4 به‌ترتیب تقدم زمان، تقدم تغییر، وا�
 
 ### گزارش TRSI در نسخهٔ ۱
 
-در اجرای STANDARD، گزارش از ۸۷ مورد محاسباتی، یک ممیزی و ۳۳ پیوند شواهد خبر می‌دهد. نتیجهٔ ۵۰٪ در EXP-04-004 مربوط به دو حالت هم‌احتمال با اطلاعات در دسترس یکسان است. پنج پروتکل فیزیکی داده ندارند. اینجا به گزارش ارجاع می‌دهیم و بازاجرای مستقل TRSI انجام نشده است.
+در اجرای STANDARD، گزارش از ۸۷ مورد محاسباتی، یک ممیزی و ۳۳ پیوند شواهد خبر می‌دهد. نتیجهٔ ۵۰٪ در EXP-04-004 مربوط به دو حالت هم‌احتمال با اطلاعات در دسترس یکسان است. پنج پروتکل فیزیکی داده ندارند. نتایج بازاجرای منتخب جداگانه آمده‌اند.
 
 [T18](https://mhblabs.github.io/FSR/?lang=fa#timeline/T18) · [گزارش محاسباتی TRSI](https://github.com/MHBLabs/TRSI/blob/738c46102e7548ee2529c1795ce8931036b5ec8f2436a1bd02eba2df59bfe1c8/PROJECT_STATUS.md) · [جدول شواهد TRSI](https://github.com/MHBLabs/TRSI/blob/v1.0.0/research/EVIDENCE_MATRIX.csv) · [نتایج و محدودیت‌های TRSI](https://github.com/MHBLabs/TRSI/blob/v1.0.0/reports/final/EXECUTIVE_SUMMARY.md)
+
+### آزمون‌های تکمیلی
+
+خطای مکان نوسانگر با ریزتر شدن شبکه کاهش یافت. در مدل ناظر، دور طبیعی هشدار کاذب ساخت. در هفت جفت از هشت آزمایش فنری فقط شاخهٔ وارونه در پنجرهٔ مشاهده به خانه‌های اولیه برگشت. هیچ‌یک هویت عددی رویداد را تعیین نمی‌کنند. [منبع 55](https://bohr.physics.berkeley.edu/classes/221/1112/notes/timerev.pdf#page=1) [منبع 56](https://plato.stanford.edu/entries/identity/)
+
+[ارزیابی علمی TRSI](https://mhblabs.github.io/FSR/?lang=fa#trsi-audit) · [از نمودار سینوسی تا جرم و فنر](https://mhblabs.github.io/FSR/?lang=fa#reversal-tests) · [ناظر، حافظه و جهت زمان](https://mhblabs.github.io/FSR/?lang=fa#direction-records) · [خروج، بازگشت و پایداری مسیر](https://mhblabs.github.io/FSR/?lang=fa#return-tests) · [چه کسی گام‌ها را می‌شمارد؟](https://mhblabs.github.io/FSR/?lang=fa#time-order) · [ارزیابی شواهد ۲۴ پرسش](https://github.com/MHBLabs/TRSI/blob/main/research/QUESTION_AUDIT.csv)
 
 ### شواهد بیرونی و دامنهٔ آن‌ها
 
@@ -335,7 +341,7 @@ V-H1 تا V-H4 به‌ترتیب تقدم زمان، تقدم تغییر، وا�
 
 ### مبنای نسخهٔ ۱٫۰
 
-در ۲۹ دسامبر ۲۰۲۶، بر اساس درخواست پویا، دستیار این مرور را از گفت‌وگوها، یادداشت و نسخه‌های ثبت‌شده تنظیم کرد. تطبیق TRSI و سه پیشنهاد تکمیلی همچنان باز هستند.
+در ۲۹ دسامبر ۲۰۲۶، بر اساس درخواست پویا، دستیار این مرور را از گفت‌وگوها، یادداشت و نسخه‌های ثبت‌شده تنظیم کرد. در آن نسخه تطبیق TRSI پیشنهادی بود. در نسخهٔ ۱٫۱ سابقهٔ تطبیق ثبت شد و سه پیشنهاد همچنان جدا مانده‌اند.
 
 [FSR · 46a633ca](https://github.com/MHBLabs/FSR/commit/46a633cafe172ae8c768e55aab6bbe1346e3b9c5) · [FSR · d56ee781](https://github.com/MHBLabs/FSR/commit/d56ee7811d76f7c638ea7b8cd1f46fe6ccd34256) · [FSR · 22f4be8f](https://github.com/MHBLabs/FSR/commit/22f4be8f0ce99d641b33c584ec2b9bc7c0a6cfe8) · [FSR · bc195b8d](https://github.com/MHBLabs/FSR/commit/bc195b8d301118141f8f2b38eff9e02ccd7032c1) · [TRSI · e11b40ad](https://github.com/MHBLabs/TRSI/commit/e11b40ad53916e1c56109e1b103766ad2bc8a68b35a7fef56b0c19bee7186d7f)
 
@@ -372,6 +378,7 @@ V-H1 تا V-H4 به‌ترتیب تقدم زمان، تقدم تغییر، وا�
 | [T23](https://mhblabs.github.io/FSR/?lang=fa#timeline/T23) | 2026-12-29 | انتشار دفتر فرضیه‌ها و آزمایش موج | پویا، سند و مخزن | [فرضیه‌ها و گزاره‌های پژوهش](https://mhblabs.github.io/FSR/?lang=fa#hypotheses) · [آیا وارونگی زمانی موج همان تغییر علامت است؟](https://mhblabs.github.io/FSR/?lang=fa#wave) |
 | [T24](https://mhblabs.github.io/FSR/?lang=fa#timeline/T24) | 2026-12-29 | دو پرسش تازه و فهرست شواهد | پویا، دستیار (ChatGPT)، سند و مخزن | [فهرست پرسش‌های FSR](https://mhblabs.github.io/FSR/?lang=fa#all-questions) · [زمان و ارتعاش، اول مرغ بود یا تخم‌مرغ؟](https://mhblabs.github.io/FSR/?lang=fa#priority) |
 | [T25](https://mhblabs.github.io/FSR/?lang=fa#timeline/T25) | 2026-12-29 | درخواست ثبت منشأ ایده‌ها و سند مرجع | پویا | [سند مرجع پژوهش FSR](https://mhblabs.github.io/FSR/?lang=fa#source-of-truth) |
+| [T26](https://mhblabs.github.io/FSR/?lang=fa#timeline/T26) | 2026-12-29 | بازخوانی وارونگی و هویت رخداد | پویا، دستیار (ChatGPT)، سند و مخزن | [Reversing به چه معناست؟](https://mhblabs.github.io/FSR/?lang=fa#reversing) · [از وارونگی مسیر تا هویت زمانی](https://mhblabs.github.io/FSR/?lang=fa#trsi) |
 
 <a id="references"></a>
 
@@ -386,7 +393,6 @@ V-H1 تا V-H4 به‌ترتیب تقدم زمان، تقدم تغییر، وا�
 - 15 · [The relativity of space and time](https://www.einstein-online.info/en/relativity_space_time/) · Einstein Online
 - 20 · [Time Travel and Modern Physics](https://plato.stanford.edu/archives/spr2024/entries/time-travel-phys/) · Stanford Encyclopedia of Philosophy
 - 22 · [Time Reversed Acoustics](https://physicstoday.aip.org/features/time-reversed-acoustics) · Mathias Fink · Physics Today · 1997
-- 24 · [Perturbation Independent Decay of the Loschmidt Echo in a Many-Body System](https://pubmed.ncbi.nlm.nih.gov/32031824/) · C. M. Sánchez et al. · 2020
 - 25 · [Arrow of time in cosmology](https://journals.aps.org/prd/abstract/10.1103/PhysRevD.32.2489) · S. W. Hawking · 1985
 - 26 · [The Origin of Time Asymmetry](https://arxiv.org/abs/gr-qc/9301017) · S. W. Hawking et al. · 1993
 - 27 · [Arrow of time in a recollapsing quantum universe](https://arxiv.org/abs/gr-qc/9402036) · C. Kiefer & H. D. Zeh · 1994 preprint
@@ -401,7 +407,9 @@ V-H1 تا V-H4 به‌ترتیب تقدم زمان، تقدم تغییر، وا�
 - 52 · [Robustness of the Page-Wootters construction across different pictures, states of the universe and system-clock interactions](https://arxiv.org/abs/2204.11740) · Simone Rijavec · 2023
 - 53 · [The causal set approach to quantum gravity](https://arxiv.org/abs/1903.11544) · Sumati Surya · 2019
 - 54 · [Relational Dynamics with Periodic Clocks](https://arxiv.org/abs/2409.06479v3) · Leonardo Chataignier, Philipp A. Höhn, Maximilian P. E. Lock & Fabio M. Mele · 2024 / v3, 2026
+- 55 · [Time Reversal](https://bohr.physics.berkeley.edu/classes/221/1112/notes/timerev.pdf#page=1) · Physics 221A · UC Berkeley
+- 56 · [Identity](https://plato.stanford.edu/entries/identity/) · Stanford Encyclopedia of Philosophy
 
 ## بازتولید سند
 
-متن و پیوندها از داده‌های مشترک سایت در [record.js](record.js)، [history.js](history.js)، [hypotheses.js](hypotheses.js)، [corpus.js](corpus.js)، [inquiry.js](inquiry.js) و [references.js](references.js) می‌آیند. برای به‌روزرسانی، داده‌ها را در مخزن ویرایش کنید و دستور `node tools/build-reference.cjs` را اجرا کنید. دستور `node tools/build-reference.cjs --check` همسانی سند و داده‌ها را بررسی می‌کند.
+متن و پیوندها از داده‌های مشترک سایت در [record.js](record.js)، [history.js](history.js)، [hypotheses.js](hypotheses.js)، [corpus.js](corpus.js)، [reversal.js](reversal.js)، [inquiry.js](inquiry.js) و [references.js](references.js) می‌آیند. برای به‌روزرسانی، داده‌ها را در مخزن ویرایش کنید و دستور `node tools/build-reference.cjs` را اجرا کنید. دستور `node tools/build-reference.cjs --check` همسانی سند و داده‌ها را بررسی می‌کند.

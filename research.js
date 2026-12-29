@@ -140,6 +140,7 @@ function registry(){
  <button data-action="search">${icon('search')}${tr('جست‌وجو در پژوهش|Search research')}</button></div>
  <p class="regIntro">${tr('۱۲ گزاره در پنج دسته قرار دارند. رنگ و توضیح کنار هر گزاره، وضعیت آن را نشان می‌دهند. سه پیشنهاد پایانی برای بررسی مستقل مطرح شده‌اند.|The 12 core entries fall into five categories. Each entry states its current status. Three further proposals await independent review.')}</p>
  <div class="related">${link('priority',tr('چهار فرضیهٔ زمان و ارتعاش|Four time and vibration hypotheses')+' · V-H')}${link('assessment',tr('ارزیابی جداگانهٔ فضازمان|Separate spacetime assessment')+' · ST-H')}</div>
+ <details class="register-origin"><summary>${tr('از چهار فرض آغازین تا فهرست TRSI|From four founding claims to the TRSI register')}${icon('down')}</summary>${lineageTable()}${relatedLinks('H9,trsi,trsi-audit')}</details>
  <div class="idbar" dir="ltr">${quick}</div>
  <div class="regLayout">
  <div class="groupNav">${picker}</div>

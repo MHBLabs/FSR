@@ -1,0 +1,54 @@
+.questions.grid .qcard:last-child:nth-child(odd){grid-column:1/-1}
+.s10{color:var(--violet)}
+.reversal-list{padding:0 20px;border:1px solid var(--line);border-radius:16px;background:var(--surface);margin-block:14px 28px}
+.reversal-list a:first-child{border:0}
+.reversal-flow{padding:18px 10px}
+.reversal-flow span{max-width:100%}
+.reversal-flow small{color:var(--faint);margin:8px}
+.register-origin,.walklab{border:1px solid var(--line);border-radius:16px;background:var(--surface);padding:16px 20px;margin-block:18px}
+.register-origin>summary{display:flex;justify-content:space-between;color:var(--cyan);gap:10px}
+.register-origin[open]>summary .icon{transform:rotate(180deg)}
+.lineage h2,.register-origin .lineage p{margin-block:12px}
+.lineage h2{font-size:19px}
+.lineage td:first-child{width:12%}
+.lineage td:nth-child(2){width:44%}
+.lineage .table,.walklab{overflow-wrap:anywhere}
+.lineage .related{flex-wrap:wrap}
+.lineage .inline-link{font-weight:550}
+.lineage .inline-link bdi{white-space:nowrap}
+.walk-head,.walklab label,.walk-controls,.walk-save{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.walk-head,.walklab label{justify-content:space-between}
+.walk-head h2{margin:0;font-size:18px}
+.walk-head bdi{font-size:14px;color:var(--cyan)}
+.walklab svg{display:block;width:100%;margin-block:12px}
+.walklab text{direction:ltr;unicode-bidi:isolate;fill:var(--faint);text-anchor:middle;font-size:13px}
+.walklab button,.walklab select{font:inherit;background:var(--sub);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:7px 12px;min-height:42px}
+.walklab button:hover:enabled,.walklab select:hover{border-color:var(--cyan)}
+.walklab button[data-walk="turn"],.walklab button[data-walk="load"]{color:var(--bg);background:var(--cyan);font-weight:650}
+.walklab button:disabled{opacity:.48;cursor:default}
+.walklab label,.walklab button,.walklab select,.walklab .walk-tip{font-size:14px}
+.walklab select{max-width:100%;min-width:0}
+.walklab small,.walklab .walk-tip{color:var(--faint);line-height:1.9}
+.walklab small{font-size:13px;display:block}
+.walk-save{border-block:1px solid var(--line);padding-block:14px;margin-block:14px}
+.walk-save .walk-controls{flex-basis:100%}
+#walk-table{margin-block:12px;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+#walk-table table{table-layout:fixed;font-size:14px}
+#walk-table th,#walk-table td{padding:6px 5px;text-align:center;line-height:1.6}
+#walk-table th:first-child,#walk-table th:last-child{width:12%}
+#walk-table thead th:nth-child(2){color:var(--violet)}
+#walk-table thead th:nth-child(3),#walk-result{color:var(--cyan)}
+#walk-table .walk-diff{color:var(--violet);font-weight:bold}
+#walk-result{font-size:15px;margin-bottom:8px}
+.reading:has(.reversal-flow,.walklab,.lineage) .table,.reading:has(.reversal-flow,.walklab,.lineage) .eq{overflow-x:auto}
+@media(max-width:640px){
+ .walklab,.register-origin,.reversal-list{padding:12px}
+ .walklab button,.walklab select{padding:7px 9px}
+ .walklab label{width:100%}
+ .walklab select{flex-grow:1}
+ .walklab text{font-size:15px}
+ .lineage td,.lineage th{padding:8px 5px;font-size:13px}
+ .lineage td:first-child{width:15%}
+ .lineage td:nth-child(2){width:41%}
+ .lineage .inline-link bdi{white-space:normal}
+}

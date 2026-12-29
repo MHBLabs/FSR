@@ -4,7 +4,7 @@
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
 const assert=require('node:assert/strict');
 const file=f=>path.join(__dirname,'..',f);
-const data=['inquiry','corpus','references','hypotheses','history','record'].map(n=>fs.readFileSync(file(n+'.js'),'utf8')).join('\n');
+const data=['inquiry','reversal','corpus','references','hypotheses','history','record'].map(n=>fs.readFileSync(file(n+'.js'),'utf8')).join('\n');
 const {recordDate,recordVersion,researchSections,researchOrigin,recordSources,historyEntries,recordVoices,coverage,groups,hypotheses,references,manuscript}=vm.runInNewContext(data+
  '\n;({recordDate,recordVersion,researchSections,researchOrigin,recordSources,historyEntries,recordVoices,coverage,groups,hypotheses,references,manuscript})');
 const directory=new Map([...manuscript.matchAll(/^::([\w-]+) \d+ (.+)$/gm)].map(([,k,t])=>[k,t]));
@@ -96,7 +96,7 @@ emit([...refsUsed].sort().map(n=>{
  return '- '+n+' · '+markdown(name,url)+' · '+authors
 }).join('\n'));
 emit('## بازتولید سند');
-emit('متن و پیوندها از داده‌های مشترک سایت در [record.js](record.js)، [history.js](history.js)، [hypotheses.js](hypotheses.js)، [corpus.js](corpus.js)، [inquiry.js](inquiry.js) و [references.js](references.js) می‌آیند. برای به‌روزرسانی، داده‌ها را در مخزن ویرایش کنید و دستور `node tools/build-reference.cjs` را اجرا کنید. دستور `node tools/build-reference.cjs --check` همسانی سند و داده‌ها را بررسی می‌کند.');
+emit('متن و پیوندها از داده‌های مشترک سایت در [record.js](record.js)، [history.js](history.js)، [hypotheses.js](hypotheses.js)، [corpus.js](corpus.js)، [reversal.js](reversal.js)، [inquiry.js](inquiry.js) و [references.js](references.js) می‌آیند. برای به‌روزرسانی، داده‌ها را در مخزن ویرایش کنید و دستور `node tools/build-reference.cjs` را اجرا کنید. دستور `node tools/build-reference.cjs --check` همسانی سند و داده‌ها را بررسی می‌کند.');
 const target=file('RESEARCH_SOURCE_OF_TRUTH.md');
 const output=out.join('\n');
 if(process.argv.includes('--check'))assert(fs.readFileSync(target,'utf8')===output,'Regenerate the Markdown reference');

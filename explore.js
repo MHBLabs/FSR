@@ -26,7 +26,7 @@ function fundamentalQuestions(){
  return [['question',coreQuestion],['priority',q.vibration],['spacetime',q.priority],
   ['spacetime',q.space],['snapshot-frames',q.slice],['quantum-links',q.origin],
   ['spacetime-models',q.reality],['distinction',q.distinction],['cycle-memory',q.recurrence],
-  ['directions',frameworkQuestion],['research',q.central]];
+  ['directions',frameworkQuestion],['research',q.central],...reversalCore];
 }
 // Read the active language, including table cells and questions embedded in prose.
 // Index only manuscript text, never controls or generated links.
@@ -40,12 +40,12 @@ function questionGroups(){
   for(const sentence of text.split(/;|(?<=[.!?؟])\s+/)){
    const q=sentence.trim().replace(/^[\d۰-۹]+\.\s*/,'');
    const key=norm(q);
-   if(!/[?؟]/.test(q)||seen.has(id+':'+key)||seen.has(key))continue;
-   seen.add(id+':'+key);
+   if(!/[?؟]/.test(q)||seen.has(key))continue;
+   seen.add(key);
    groupsByChapter[p.group].push([id,q,title]);
   }
  }
- for(const [id,q] of [...questions,...thoughtCases])add(id,q);
+ for(const [id,q] of [...questions,...thoughtCases,...reversalResearch])add(id,q);
  for(const p of pages){
   add(p.id,p.title);
   for(const line of p.lines){
