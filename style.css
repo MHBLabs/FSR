@@ -409,3 +409,46 @@ dialog::backdrop{background:#040916ab;backdrop-filter:blur(5px)}
 #trajectory text{unicode-bidi:plaintext}
 .record[open]{scroll-margin-top:36px}
 @media(max-width:719px){#plot text{font-size:17px}.axisCaption{font-size:11px}.labControls{gap:4px}.waveLab .choices{margin-top:13px}.labTitle{gap:5px}.labTitle strong{font-size:15px}.labTitle #metric{font-size:20px}.metricBox{padding:5px 8px}.termTitle,.record summary{overflow-wrap:anywhere}.compactGroups select{max-width:100%}}
+
+/* Vibration, spacetime, and the linked question index */
+.inquiry-bar{padding:30px 0 0}
+.index-link,.study-title,.question-row{display:flex;align-items:center;gap:12px}
+.index-link,.inline-link,.study-title,.question-row b,.question-row:hover{color:var(--cyan)}
+.inline-link{text-decoration:underline;text-underline-offset:4px}
+.index-link{font-size:15px}
+.s8{color:var(--blue)}.s9{color:var(--green)}
+.study{border-top:1px solid var(--line);padding-top:18px}
+.study-title{justify-content:space-between;font-size:17px;font-weight:600;line-height:1.55;margin-top:8px}
+.study-title small,.question-row small,#question-total{display:block;color:var(--faint);font-size:13px;font-weight:400;margin-top:3px}
+.index-find{margin:8px 0}
+.indexed h2{margin:24px 0 8px}
+.question-row{padding:13px 5px;border-top:1px solid var(--line);line-height:1.8;font-size:16px}
+.question-row[hidden]{display:none}
+.question-row .icon{margin-inline-start:auto;color:var(--faint)}
+.question-row b{font-size:14px;min-width:25px}
+.question-group{margin:12px 0;border:1px solid var(--line);border-radius:14px;padding:2px 12px;background:var(--surface)}
+.question-group summary{padding-inline:5px;font-size:16px}
+.question-group .question-row{font-size:15px}
+.bit-row,.geo-path{display:flex;align-items:center;justify-content:center;gap:10px}
+.bit-row{font-size:24px;line-height:1.8;padding:10px}
+.bit-row b{width:42px;text-align:center;border-radius:8px;color:var(--faint);border:1px solid var(--line)}
+.bit-row .bit-1{color:var(--bg);background:var(--cyan)}
+.geo-path{flex-direction:column;gap:4px}
+.geo-path span{background:var(--sub);padding:6px 12px;border:1px solid var(--line);border-radius:10px;min-width:min(270px,100%);text-align:center}
+.geo-path span:last-child{border-color:var(--cyan);color:var(--cyan)}
+.geo-path .arrow{transform:rotate(90deg);color:var(--faint)}
+.table:has(.inline-link) td:first-child{min-width:4em}
+@media(min-width:866px){nav{gap:clamp(13px,2.1vw,30px);white-space:nowrap}}
+@media(min-width:866px) and (max-width:980px){nav{gap:11px;font-size:13px}.top{gap:7px}.tools{gap:2px}}
+@media(max-width:719px){
+ .inquiry-bar{padding:23px 0 0;gap:6px}.index-link{font-size:13px;gap:4px}
+ .question-group{padding-inline:8px}.question-row{font-size:15px;gap:8px}
+ .meters span{font-size:13px}.study-title{font-size:16px}
+ .sim label{gap:10px}
+}
+.index-head{display:flex;align-items:baseline;justify-content:space-between;gap:6px;flex-wrap:wrap}
+#browse-chapters{color:var(--cyan);font-size:14px}
+#browse-chapters[hidden]{display:none}
+.sum-limits{display:inline-flex;flex-direction:column;vertical-align:middle;line-height:1.15;gap:2px}
+.sum-limits sub,.sum-limits sup{font-size:.6em}
+@media(max-width:390px){.sum-limits{font-size:15px}.index-head h2{font-size:17px}#browse-chapters{font-size:12px}}

@@ -11,6 +11,8 @@ const chapters = [
 'بازگشت زمان|Reversing time',
 'حافظه و هویت|Memory and identity',
 'آزمایش‌های ذهنی و موج|Thought experiments and waves',
+'ارتعاش و فضازمان|Vibration and spacetime',
+'تحقیقات و شواهد|Research and evidence',
 'چارچوب پژوهش|Research framework'
 ];
 const questions = [
@@ -21,7 +23,9 @@ const questions = [
 ['death','پس از مرگ، زمان و انرژی انسان چه می‌شوند؟|What happens to our time and energy after death?','ترمودینامیک، زیست‌شناسی و آگاهی|Thermodynamics, biology and consciousness'],
 ['transport','آیا می‌توان ماده را تجزیه، منتقل و بازسازی کرد؟|Can matter be taken apart, transported and rebuilt?','فیزیک کوانتومی و نظریه اطلاعات|Quantum physics and information theory'],
 ['portal','تفاوت تله‌پورت و پورتال چیست؟|How does teleportation differ from a portal?','انتقال اطلاعات و هندسه فضازمان|Information transfer and spacetime geometry'],
-['er-epr','ارتباط کرم‌چاله با نظریه ریسمان چیست؟|How are wormholes connected to string theory?','گرانش کوانتومی و هولوگرافی|Quantum gravity and holography']
+['er-epr','ارتباط کرم‌چاله با نظریه ریسمان چیست؟|How are wormholes connected to string theory?','گرانش کوانتومی و هولوگرافی|Quantum gravity and holography'],
+['vibration','آیا همه‌چیز در اطراف ما در حال ارتعاش است؟|Is everything around us vibrating?','حرکت، نوسان و فرکانس|Motion, oscillation and frequency'],
+['spacetime','فضازمان و درهم‌تنیدگی چه تفاوتی دارند؟|How do spacetime and entanglement differ?','نسبیت، ساعت‌ها و هندسهٔ کوانتومی|Relativity, clocks and quantum geometry']
 ];
 const coreQuestion='آیا جهان مجموعه‌ای از موجودیت‌هایی است که در فضا و زمان حرکت می‌کنند، یا ممکن است خود فضا و زمان از روابط و تغییرات میان موجودیت‌ها به وجود آمده باشند؟|Is the universe a collection of entities moving through space and time, or could space and time themselves arise from relationships and changes among those entities?';
 const frameworkQuestion='آیا می‌توان چارچوبی محاسباتی و ریاضی ایجاد کرد که در آن موجودیت‌ها، اطلاعات و روابط بنیادی باشند و مفاهیمی مانند فضا، زمان، حرکت، علیت و در سطوح پیچیده‌تر، حافظه، ادراک و هویت، از تحول این روابط پدیدار شوند؟|Can we build a computational and mathematical framework in which entities, information and relations are fundamental, and from their evolution emerge space, time, motion and causality and, at higher levels of complexity, memory, perception and identity?';
@@ -29,9 +33,10 @@ const frameworkCaption='این پرسش فیزیک نظری، نظریهٔ اط�
 const manuscript = `
 ::question 0 پرسش بنیادی|The fundamental question
 @core
+@see:all-questions,vibration,research
 دو تصویر را در نظر بگیر. در اولی، روی نقشه‌ای از پیش موجود حرکت می‌کنی. در دومی، فقط می‌دانی فاصله‌ات تا خانه بیشتر و تا ایستگاه کمتر شده است. آیا می‌شود خود نقشه را از همین رابطه‌ها ساخت؟|Imagine walking across a map. Now set the map aside. All you know is that home is getting farther away and the station is getting closer. Could the map itself be reconstructed from such relations?
 #ایدهٔ پژوهش|The research idea
-با یک قدم شروع می‌کنیم. بعد می‌پرسیم یک تصویر از جهان چه چیزی را ثبت می‌کند، مقایسهٔ دو تصویر چه چیزی دربارهٔ زمان می‌گوید و حافظه چگونه گذشته را در اکنون نگه می‌دارد.|We start with a single step. What would one image of the universe capture? What could comparing two images tell us about time? How does memory keep the past in the present?
+با یک قدم شروع می‌کنیم. یک تصویر از جهان چه چیزی را ثبت می‌کند؟ مقایسهٔ دو تصویر چه چیزی دربارهٔ زمان می‌گوید؟ حافظه چگونه گذشته را در اکنون نگه می‌دارد؟|We start with a single step. What would one image of the universe capture? What could comparing two images tell us about time? How does memory keep the past in the present?
 >در طول مسیر، هر جا از مدل فرضی به فیزیک آزموده‌شده می‌رسیم، باید بپرسیم چه چیزی واقعاً قابل اندازه‌گیری است.|At each step we can ask which part of the picture has a measurable consequence.
 @see:directions
 ::walking 1 وقتی یک انسان راه می‌رود، واقعاً چه اتفاقی می‌افتد؟|What actually happens when a person walks?
@@ -41,7 +46,7 @@ const manuscript = `
 >پیکان‌های پایانی نشان می‌دهند ذرات را با میدان‌ها توصیف می‌کنیم. خط‌چین انتهای نمودار یک احتمال پژوهشی است. [37]|The last arrows indicate a field description of particles. The dashed line marks a more speculative step. [37]
 ::surroundings 1 در فضای اطراف ما چه می‌گذرد؟|What surrounds us?
 همین حالا که می‌خوانی، بسیاری از چیزهایی که از کنارت یا از درون بدنت می‌گذرند با چشم دیده نمی‌شوند. حضور بعضی از آن‌ها به محیط بستگی دارد.|As you read, many things passing near you or through you are invisible to the naked eye. Some depend on the surroundings.
-%موجودیت;رؤیت مستقیم با چشم|Entity;Visible to the naked eye?
+%موجودیت;با چشم دیده می‌شود؟|Entity;Visible to the naked eye?
 :مولکول‌های نیتروژن و اکسیژن;خیر|Nitrogen and oxygen molecules;No
 :بخار آب;معمولاً خیر|Water vapour;Usually no
 :امواج رادیویی;خیر|Radio waves;No
@@ -99,6 +104,7 @@ const manuscript = `
 :v;تندی مسافر در همین چارچوب|v;Speed of the traveller in that frame
 :c;سرعت نور در خلأ|c;Speed of light in vacuum
 در سرعت ثابت ۰٫۶ برابر سرعت نور، به ازای ۱۰ ثانیه در چارچوب مرجع، ساعت مسافر ۸ ثانیه ثبت می‌کند. مسافر در کنار ساعت خودش کندی غیرعادی حس نمی‌کند.|At a constant speed of 0.6 times the speed of light, 10 seconds in the reference frame correspond to 8 seconds on the traveller’s clock. The traveller notices nothing unusual about their own clock.
+@see:travelling-clocks
 ::snapshots 2 اسنپ‌شات‌های جهان|Snapshots of the universe
 جهان را درون یک مکعب تصور کن. مکعب فقط ابزار مدل‌سازی است. انسان‌ها، ذرات، میدان‌ها، سیاره‌ها و ستاره‌ها، توزیع انرژی، روابط، برهم‌کنش‌ها و هندسهٔ فضا همگی در توصیف هر وضعیت سهم دارند.|Picture the universe inside a cube. The cube is a modelling device. A state would describe people, particles, fields, planets and stars, energy distribution, interactions, relations and spatial geometry.
 @cube
@@ -135,6 +141,7 @@ const manuscript = `
 :G;هندسهٔ فضا و داده‌های گرانشی|G;Spatial geometry and gravitational data
 :n;شناسهٔ وضعیت|n;State label
 دو عکس یکسان لزوماً دو حالت فیزیکی کامل یکسان نیستند. حتی بازگشت کامل حالت یک نوسانگر، تعداد دوره‌های طی‌شده را به‌تنهایی آشکار نمی‌کند. در مکانیک کوانتومی هم نمی‌توان برای همهٔ ذرات مکان و تکانهٔ دقیق هم‌زمان ثبت کرد.|Identical photographs need not represent identical physical states. Even exact recurrence of an oscillator’s state alone cannot count completed cycles. Quantum mechanics also rules out assigning simultaneous sharp positions and momenta to all particles.
+@see:periodic-clocks,cycle-memory
 ::clock 2 چالش تعریف دوری و ساعت درونی|Circular definitions and an internal clock
 !اگر هر ثانیه یک اسنپ‌شات بگیریم، برای تعریف زمان از خود زمان استفاده کرده‌ایم. انتخاب یک میلیاردم ثانیه هم مشکل را حل نمی‌کند.|Taking one snapshot per second assumes the very time we set out to define. Using a billionth of a second leaves the problem intact.
 در نسخهٔ نخست هیچ فاصلهٔ زمانی از پیش تعیین نکن. وضعیت‌ها و روابط را مشخص کن و زیرسامانه‌ای را به‌عنوان ساعت انتخاب کن. حالا تغییر یک پدیده را در برابر خوانش آن ساعت گزارش کن.|Start without a preset interval. Specify states and relations and select a subsystem as a clock. Report how another phenomenon changes with its readings.
@@ -144,6 +151,7 @@ const manuscript = `
 :زمین;دوران نسبت به یک مرجع نجومی|Earth;Rotation relative to an astronomical reference
 :سامانهٔ کوانتومی;هم‌بستگی خوانش ساعت با وضعیت بخش دیگر|Quantum system;Correlations between a clock reading and the other subsystem
 >موقعیت عقربه هر دور تکرار می‌شود. برای تشخیص دور اول از دور دهم، به شمارنده یا ردّ دیگری نیاز داریم. خودِ برچسب n هم هنوز منشأ ترتیب را توضیح نمی‌دهد. [29]|A hand returns to the same position each revolution. Distinguishing the first turn from the tenth takes a counter or another record. The index n still leaves the origin of order unexplained. [29]
+@see:priority,cycle-memory
 ::planck 2 آیا زمان پلانک فاصلهٔ بین فریم‌هاست؟|Is Planck time the gap between frames?
 با ترکیب ثابت کاهیدهٔ پلانک، ثابت گرانش و سرعت نور، یک مقیاس طبیعی با بُعد زمان به دست می‌آید. [42]|Combining the reduced Planck constant, gravitational constant and speed of light gives a natural scale with dimensions of time. [42]
 ~t<sub>P</sub> = √(ℏG / c⁵) ≈ 5.39 × 10<sup>−44</sup> s
@@ -154,6 +162,7 @@ const manuscript = `
 #برش‌بندی فضازمان|Foliation
 در شرایط مناسب می‌توان فضازمان را به برش‌های فضایی سه‌بعدی تقسیم کرد. انتخاب برش‌ها عموماً یکتا نیست. زمان کیهانی در مدل‌های همگن نمونه‌ای مفید از یک انتخاب مبتنی بر تقارن است. [36]|Under suitable conditions, spacetime can be sliced into three-dimensional spatial surfaces. Such a foliation is generally nonunique. Cosmic time in homogeneous models is a useful symmetry-based choice. [36]
 >برای بازسازی تاریخ، بپرس کدام رویداد می‌تواند بر کدام رویداد دیگر اثر بگذارد. برای دو رویداد با جدایی فضاگونه، تقدم زمانیِ مشترک برای همهٔ چارچوب‌های لخت لازم نیست. [31]|For a history, ask which events can influence which others. Spacelike-separated events need not share one temporal order across inertial frames. [31]
+@see:spacetime,snapshot-frames
 ::approaches 2 هفت رویکرد به زمان و ساختار جهان|Seven approaches to time and structure
 میزان نزدیکی در این جدول شباهت به ایدهٔ اسنپ‌شات‌ها را نشان می‌دهد. اعتبار تجربی رویکردها را جداگانه باید سنجید.|Closeness here measures resemblance to the snapshot idea. Empirical support is a separate question.
 %رویکرد;ایدهٔ اصلی;نزدیکی|Approach;Central idea;Closeness
@@ -172,6 +181,7 @@ const manuscript = `
 :از درون سامانه;با انتخاب قطبش یک فوتون به‌عنوان ساعت، وضعیت شرطی فوتون دیگر به خوانش ساعت وابسته است.|Internal perspective;Using one photon’s polarisation as a clock, the other photon’s conditional state depends on the reading.
 !این آزمایش نشان می‌دهد چگونه هم‌بستگی می‌تواند در یک سامانهٔ مشخص نقش تحول زمانی را بازی کند. منشأ زمان کل جهان همچنان پرسشی باز است.|The experiment illustrates how correlations can encode evolution in a particular system. The origin of time in our universe remains open.
 
+@see:photon-study,relational-time,quantum-links
 ::death 3 وقتی انسان می‌میرد، برای زمان او چه اتفاقی می‌افتد؟|What happens to a person’s time after death?
 %نوع زمان;معنا;پس از مرگ|Kind of time;Meaning;After death
 :فیزیکی;مدت قابل اندازه‌گیری با ساعت;فرایندهای فیزیکی ماده ادامه دارند.|Physical;Duration measured with clocks;Physical processes in the material continue.
@@ -217,7 +227,7 @@ const manuscript = `
 :تداوم روان‌شناختی;هر دو نفر خاطرات و قصدهای پیشین را گزارش می‌کنند.|Psychological continuity;Both report the earlier memories and intentions.
 :این‌همانی عددی;اگر دو نفر اکنون متمایزند، هر دو نمی‌توانند به معنای دقیق همان یک فرد باشند.|Numerical identity;Two distinct people cannot both be strictly identical to one earlier person.
 این «پارادوکس تله‌پورت» با آثار درک پارفیت پیوند دارد. فرض آزمایش، بازسازی کارکردی است و به کپی کامل حالت کوانتومی بدن احتیاج ندارد. [33]|This teletransportation paradox is associated with Derek Parfit. It assumes adequate functional reconstruction without requiring an exact quantum copy of the body. [33]
-::portal 4 تفاوت تله‌پورت و پورتال چیست؟|How does a portal differ from teleportation?
+::portal 4 تفاوت تله‌پورت و پورتال چیست؟|How does teleportation differ from a portal?
 %ویژگی;تله‌پورت بازسازی‌محور;پورتال فرضی|Feature;Reconstruction-based teleportation;Hypothetical portal
 :سازوکار;ارسال اطلاعات و بازسازی;اتصال هندسی دو ناحیه|Mechanism;Information and reconstruction;Geometric link between regions
 :تجزیهٔ جسم;ممکن است لازم باشد;ضرورتی ندارد|Disassembly;May be required;May be unnecessary
@@ -238,6 +248,7 @@ const manuscript = `
 یکی از مسیرها دوگانگی هولوگرافیک AdS/CFT است که در نظریهٔ ریسمان توسعه یافت. در نمونه‌های مشخص، یک توصیف گرانشی در حجم و یک نظریهٔ کوانتومی روی مرز با هم متناظرند. این چارچوب امکان مطالعهٔ هندسه از راه هم‌بستگی مرزی را می‌دهد. [04] [06]|One route is the holographic AdS/CFT duality developed in string theory. In specific examples, a gravitational bulk has a corresponding quantum theory on its boundary. This lets researchers study geometry through boundary correlations. [04] [06]
 در ۲۰۱۳ مالداسنا و ساسکیند ارتباط بنیادی میان درهم‌تنیدگی و پل هندسی را حدس زدند. از این حدس نمی‌توان تونلی عبورپذیر میان هر جفت ذره نتیجه گرفت. [08]|In 2013 Maldacena and Susskind conjectured a deep connection between entanglement and geometric bridges. This implies no traversable tunnel between arbitrary entangled particles. [08]
 در پیش‌چاپ ۲۰۱۶، گائو، جفریس و وال نشان دادند یک برهم‌کنش ویژه میان دو مرز در مدلی نظری می‌تواند پل را عبورپذیر کند. آن‌ها ارتباط با تله‌پورت کوانتومی را نیز بررسی کردند. این نتیجه به شرایط همان مدل وابسته است. [09]|In a 2016 preprint, Gao, Jafferis and Wall showed how coupling two boundaries in a particular theoretical model could make a bridge traversable. They also discussed a link to quantum teleportation. The result depends on the model’s special conditions. [09]
+@see:geometry,vibration
 ::graph 5 اگر خود مکعب هم بنیادی نباشد چه؟|What if the cube itself is not fundamental?
 مختصات x و y و z را فعلاً کنار بگذار. موجودیت‌ها و روابط آن‌ها را به شکل یک گراف در نظر بگیر. در این آزمایش، تنها اتصالات اهمیت دارند.|Set the x, y and z coordinates aside. Represent entities and their relations as a graph. In this experiment only connectivity matters.
 ~V = {v₁, v₂, …, vₙ}　　 E = {eᵢⱼ}　　 G = (V, E)
@@ -363,7 +374,7 @@ const manuscript = `
 @reset
 برای تشخیص آگاهانهٔ بازگشت از راه خاطره، باید اطلاعاتی از فاصلهٔ حذف‌شده باقی بماند. همان اطلاعات، بازگردانی را از حالت دقیق اولیه متمایز می‌کند.|Recognising the reset through memory requires retaining information from the erased interval. That information would distinguish the result from the exact earlier state.
 !حتی اگر همان وضعیت را بی‌کم‌وکاست بسازیم، آیا به همان رویداد گذشته رسیده‌ایم یا وضعیت یکسانی را دوباره ایجاد کرده‌ایم؟|Even if we reproduce every detail of a state, have we reached the same event or created another occurrence of that state?
-@see:future-memory,H12
+@see:future-memory,H12,cycle-memory
 ::ctc 7 سفر واقعی به گذشته|Travel into one’s own past
 در بعضی جواب‌های معادلات نسبیت عام، مسیر زمان‌گونه‌ای می‌تواند بسته باشد. چنین مسیری را منحنی زمان‌گونهٔ بسته یا CTC می‌نامند. [20]|Some solutions of Einstein’s field equations admit a closed timelike curve, or CTC. [20]
 %دیدگاه;آنچه رخ می‌دهد|Perspective;What happens
@@ -494,7 +505,7 @@ A نسبت به B دورتر و نسبت به C نزدیک‌تر شده است.
 ~y(t) = A sin(ωt + φ)　　 y(−t) = A sin(−ωt + φ)
 @wave
 در فاز صفر، سینوس تابعی فرد است و <bdi dir="ltr">y(−t) = −A sin(ωt)</bdi>. اما اگر فاز را به <bdi dir="ltr">π/۲</bdi> برسانیم، موج به کسینوس تبدیل می‌شود. در این حالت وارونگی زمانی شکل موج را حفظ می‌کند و تغییر علامت آن را وارونه می‌کند.|At zero phase the sine is odd, so <bdi dir="ltr">y(−t) = −A sin(ωt)</bdi>. Set the phase to π/2 and the wave becomes a cosine. Reversing time then preserves the wave while negating it flips the amplitude.
-@see:wave-method,acoustics,H9
+@see:wave-method,acoustics,H9,snapshot-frames,periodic-clocks
 ::wave-method 9 خطای ۰٫۶۳۲۵ از کجا می‌آید؟|Where does the error of 0.6325 come from?
 در آزمایش صفحهٔ ششم، دامنهٔ مؤلفهٔ اصلی یک و فاز آن صفر است. در طول یک دوره، ۱۰۲۴ نمونه با فاصلهٔ مساوی برمی‌داریم. نقطهٔ انتهایی تکراری را کنار می‌گذاریم.|In the experiment on page six, the fundamental has unit amplitude and zero phase. We sample one period at 1,024 equal intervals, excluding the duplicated endpoint.
 ~y(u) = sin(2πu) + a sin(4πu + π/4)
@@ -530,7 +541,7 @@ A نسبت به B دورتر و نسبت به C نزدیک‌تر شده است.
 %برداشت;چه ادعایی مطرح می‌کند؟|View;What does it claim?
 :ثبت اطلاعات;اکنون آثاری از رویدادهای قبلی داریم. از روی آن‌ها می‌توان بخشی از گذشته را استنباط کرد.|Records;Traces now allow partial inference about past events.
 :جهان بلوکی و ابدیت‌گرایی;در این خوانش، گذشته، حال و آینده در یک ساختار چهاربعدی واقعیت دارند و رویدادها می‌توانند مختصات زمانی متفاوتی داشته باشند. [28]|Block universe and eternalism;On this reading, past, present and future are real within a four-dimensional whole. Events can have distinct time coordinates. [28]
-:زمان رابطه‌ای;می‌پرسیم آیا می‌توان ترتیب و مدت را از روابط میان وضعیت‌ها و خوانش ساعت‌ها استخراج کرد. [29] [30]|Relational time;Can order and duration be recovered from relations between states and readings of clocks? [29] [30]
+:زمان رابطه‌ای;آیا می‌توان ترتیب و مدت را از روابط میان وضعیت‌ها و خوانش ساعت‌ها استخراج کرد؟ [29] [30]|Relational time;Can order and duration be recovered from relations between states and readings of clocks? [29] [30]
 !«همهٔ رویدادها در یک ساختار جا دارند» با «همهٔ رویدادها هم‌زمان رخ می‌دهند» فرق دارد. وجود ثبت‌ها میان این تفسیرها داوری نمی‌کند.|“Every event belongs to one structure” differs from “every event happens at the same time”. Records alone cannot decide between these interpretations.
 @see:models,simultaneity,H8
 ::development 9 آیا خاطرات ده‌سالگی برای بازسازی ذهن کودک کافی‌اند؟|Can memories from age ten recreate a child’s mind?
@@ -540,19 +551,20 @@ A نسبت به B دورتر و نسبت به C نزدیک‌تر شده است.
 ~Identityₜ = f(Biologyₜ, Memoryₜ, Experienceₜ, Developmentₜ, Beliefsₜ, Decisionsₜ)
 این صورت‌بندی مفهومی در کنار مدل تصمیم‌گیری H6، نقش رشد را صریح می‌کند. برای آزمون آن می‌توان در یک عامل مصنوعی محتوای حافظه را ثابت نگه داشت و سازوکار پردازش را تغییر داد. تفاوت عملکرد، سرنخی دربارهٔ مدل است. چنین آزمایشی به‌تنهایی دربارهٔ تجربهٔ اول‌شخص داوری نمی‌کند.|This conceptual formulation makes development explicit alongside the decision model in H6. In an artificial agent, keep memory content constant while varying the processing mechanism. Behavioural differences would inform the model without settling first-person experience.
 @see:childhood,H6,H11
-::directions 10 سه پرسش برای ادامهٔ پژوهش|Three questions for further research
+${inquiry}
+::directions 12 سه پرسش برای ادامهٔ پژوهش|Three questions for further research
 @framework
 #۱ · از هم‌بستگی تا زمان|1 · From correlation to time
 آیا سازوکار پیج–ووترز و آزمایش موروا نشان می‌دهند که زمان می‌تواند از روابط میان سامانه‌ها پدیدار شود؟ برای پاسخ، تحول شرطی نسبت به ساعت داخلی را از ادعای منشأ زمان کل جهان جدا کن. [07] [29]|Do Page–Wootters and the Moreva experiment show that time can emerge from relations between systems? Separate conditional evolution relative to an internal clock from a claim about the origin of all physical time. [07] [29]
-@see:photons,H2
+@see:photons,H2,relational-time
 #۲ · تغییر نظر هاوکینگ|2 · Hawking’s change of view
 چرا هاوکینگ نظرش را عوض کرد و کدام مدل پشتوانهٔ نظری قوی‌تری دارد؟ شرط مرزی، نوع اختلال، رفتار نزدیک بیشینهٔ انبساط و شاخص آنتروپی را برای هر مدل مقایسه کن. [25] [26] [27]|Why did Hawking revise his view, and which model has stronger theoretical support? Compare boundary conditions, perturbations, behaviour near maximum expansion and the entropy indicator. [25] [26] [27]
 @see:arrows,H10
 #۳ · کشف زمان در یک جهان شبیه‌سازی‌شده|3 · Discovering time in a simulated universe
 آیا یک عامل هوشمند بدون دسترسی به ساعت، خودش مفهوم زمان را کشف می‌کند؟ شمارهٔ گام و زمان‌مهر را از ورودی حذف کن. تخمین ترتیب رویدادها و مدت را با نوسانگر، حافظه یا هر دو بیازما. شمارنده فقط برای ارزیابی خارج از عامل باقی بماند.|Can an intelligent agent discover time without access to a clock? Hide step numbers and timestamps. Test event order and duration estimates using an oscillator, memory or both. Keep a counter outside the agent for scoring only.
-@see:clock,acsr,H14
-::hypotheses 10 فرضیه‌ها و گزاره‌های پژوهش|Hypotheses and research propositions
+@see:clock,acsr,H14,cycle-memory,research,assessment
+::hypotheses 12 فرضیه‌ها و گزاره‌های پژوهش|Hypotheses and research propositions
 @hyp
-::sources 10 منابع و یادداشت‌های پژوهش|Sources and research notes
+::sources 12 منابع و یادداشت‌های پژوهش|Sources and research notes
 @refs
 `;

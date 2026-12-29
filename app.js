@@ -43,15 +43,16 @@ function url(id){
 const link=(id,text,cls='')=>`<a href="${url(id)}" data-route class="${cls}" ${(current?.id??'')===id?'aria-current="page"':''}>${text}</a>`;
 const ext=(href,text,cls='')=>`<a href="${href}" class="${cls}" target="_blank" rel="noopener noreferrer">${text}</a>`;
 function cite(s){
- return s.replace(/\[(\d+)\]/g,(_,n)=>ext(references[n][2],`<bdi dir="ltr">[${num(n)}]</bdi>`,'ref').replace('class="ref"',`class="ref" title="${references[n][0]}" aria-label="${references[n][0]}"`))
+ return s.replace(/\[\[([\w-]+)\/([^\]]+)\]\]/g,(_,id,title)=>link(id,title,'inline-link')).replace(/\[(\d+)\]/g,(_,n)=>ext(references[n][2],`<bdi dir="ltr">[${num(n)}]</bdi>`,'ref').replace('class="ref"',`class="ref" title="${references[n][0]}" aria-label="${references[n][0]}"`))
 }
 function header(){
  const dark=root.dataset.mode==='dark';
- const top=`${link('',tr('پرسش‌ها|Questions'))}
+ const top=`${link('all-questions',tr('پرسش‌ها|Questions'))}
  <button data-action="topics" class="topics">${tr('موضوعات|Topics')} ${icon('down')}</button>
  ${link('snapshots',tr('اسنپ‌شات‌ها|Snapshots'))}
  ${link('wave',tr('آزمایش موج|Wave lab'))}
  ${link('hypotheses',tr('فرضیه‌ها|Hypotheses'))}
+ ${link('research',tr('تحقیقات|Research'))}
  ${link('sources',tr('منابع|Sources'))}`;
  $('#bar').innerHTML=`<div class="wrap top">
  <a class="brand" dir="ltr" data-route href="${url('')}" aria-label="FSR"><img src="mark.svg" alt="" width="39" height="39">FSR</a>
@@ -72,10 +73,13 @@ function home(){
  <div class="kicker"><i></i><bdi dir="ltr">${tr('FUNDAMENTAL STRUCTURES OF REALITY|MHB LABS  /  RESEARCH PROJECT')}</bdi></div>
  <h1>${tr('ساختارهای بنیادی <em>واقعیت</em>|Fundamental Structures <em>of Reality</em>')}</h1>
  <p>${tr('از یک قدم ساده تا پرسش‌هایی دربارهٔ فضا، زمان و هویت انسان|From a single step to questions of space, time and human identity')}</p></div></div></div>
- <section class="wrap start"><div class="sectionbar"><h2>${tr('هشت پرسش آغازین|Eight opening questions')}</h2><i></i>
+ <section class="wrap start"><div class="sectionbar"><h2>${tr('ده پرسش آغازین|Ten opening questions')}</h2><i></i>
  <div class="switch">${btn('grid','grid',tr('نمای شبکه‌ای|Grid view'),view==='grid'?'chosen':'')}${btn('list','list',tr('نمای فهرست|List view'),view==='list'?'chosen':'')}</div></div>
  <div class="questions ${view}">${cards()}</div>
- ${link('question',`<div><small>${tr('پرسش بنیادی|The fundamental question')}</small><p>${tr(coreQuestion)}</p></div><b>${tr('شروع مطالعه|Start reading')} ${icon('arrow')}</b>`,'fundamental')}
+ <div class="sectionbar inquiry-bar"><h2>${tr('پرسش‌های بنیادی|Fundamental questions')}</h2><i></i>${link('all-questions',tr('همهٔ پرسش‌ها|All questions')+' '+icon('arrow'),'index-link')}</div>
+ ${link('question',`<div><small>${tr('فضا و رابطه‌ها|Space and relations')}</small><p>${tr(coreQuestion)}</p></div><b>${tr('شروع مطالعه|Start reading')} ${icon('arrow')}</b>`,'fundamental')}
+ ${link('priority',`<div><small>${tr('زمان و ارتعاش|Time and vibration')}</small><p>${tr(inquiryQuestions.vibration)}</p></div><b>${tr('زمان و تغییر|Time and change')} ${icon('arrow')}</b>`,'fundamental')}
+ ${link('research',`<div><small>${tr('سؤال محوری پیشنهادی|Proposed central question')}</small><p>${tr(inquiryQuestions.central)}</p></div><b>${tr('بررسی شش مقاله|Explore six papers')} ${icon('arrow')}</b>`,'fundamental')}
  ${newHome()}
  </section><footer class="wrap"><span dir="ltr">FSR &nbsp; / &nbsp; MHBLabs</span>${ext(repo,'GitHub '+icon('external'))}</footer>`
 }
@@ -109,12 +113,17 @@ const sourceGroups=[
  ['کیهان|Cosmos','10 25 26 27 35 36 41 43 44'],
  ['کوانتوم و هندسه|Quantum & geometry','01 04 06 08 09 16 17 31'],
  ['ذهن و هویت|Mind & identity','11 12 32 33 38 39 46'],
+ ['ارتعاش و فضازمان|Vibration & spacetime','47 48 49 01 50 51 15'],
+ ['شش مقاله|Six papers','29 07 52 06 53 54'],
  ['همه|All',Object.keys(references).sort().join(' ')]
 ];
 function sourceLinks(i){
  return sourceGroups[i][1].split(' ').map(k=>ext(references[k][2],`<b>[${k}]</b><span>${references[k][0]}<small>${references[k][1]}</small></span>${icon('external')}`)).join('');
 }
 function special(key){
+ if(key==='question-index')return questionIndex();
+ if(key==='paper-guide')return readingGuide();
+ if(key.startsWith('study-'))return studyHeading(+key.slice(6));
  if(key==='model-link')return link('models',tr('مقایسهٔ سه مدل اسنپ‌شات|Compare three snapshot models')+' '+icon('arrow'),'jumplink');
  if(key==='core')return `<blockquote class="big">${tr(coreQuestion)}</blockquote>`;
  if(key.startsWith('see:'))return relatedLinks(key.slice(4));
@@ -123,7 +132,7 @@ function special(key){
  if(key==='wave')return waveLab();
  if(key==='branch')return memoryExperiment();
  if(key==='framework')return framework();
- if(key==='refs')return `${link('research-note',tr(page('research-note').title)+' '+icon('arrow'),'jumplink')}${documentLinks()}
+ if(key==='refs')return `${relatedLinks('research,all-questions')}${link('research-note',tr(page('research-note').title)+' '+icon('arrow'),'jumplink')}${documentLinks()}
  <p>${tr('شماره‌های ۱ تا ۳۶ به فهرست اولیهٔ پژوهش برمی‌گردند. در این صفحه فقط منابع استفاده‌شده و پیوندهای تکمیلی از شمارهٔ ۳۷ به بعد آمده‌اند.|Numbers 1–36 follow the original bibliography. This page lists the sources cited here and additional links starting at 37.')}</p>
  <div class="choices sources">${sourceGroups.map(([t],i)=>`<button data-group="${i}" aria-pressed="${i===0}">${tr(t)}</button>`).join('')}</div>
  <div class="refs" dir="ltr">${sourceLinks(0)}</div>`;
@@ -132,7 +141,7 @@ function special(key){
 }
 function article(){
  const i=pages.indexOf(current), next=pages[i+1], prev=pages[i-1];
- const back=tr('پرسش‌ها|Questions');
+ const back=tr('خانه|Home');
  return `<div class="wrap reader"><aside>
  <div class="toclabel">${icon('list')}${tr('فهرست موضوعات|Contents')}</div>${contents()}</aside>
  <div class="reading"><article>
@@ -164,6 +173,7 @@ function render(reset=true){
    if(active&&active.offsetTop>side.clientHeight-120)side.scrollTop=Math.max(0,active.offsetTop-side.clientHeight*.60);
    mountFigure();
    mountResearch();
+   if(current.id==='all-questions')mountQuestionIndex();
  }else sky()
 }
 function navigate(href){
@@ -184,7 +194,7 @@ function searchList(q){
  });
  const ranked=pages.map((p,i)=>{
   const terms={models:'ابدیت گرایی جهان بلوکی Block Universe Eternalism',snapshots:'مکعب اسنپ شات snapshot',graph:'گراف graph',clock:'ساعت درونی internal clock',photons:'پیج ووترز Page Wootters quantum entanglement',reset:'حافظه memory',universes:'expansion hubble هابل ایستا',identity:'ACSR', 'two-pouyas':'teleportation پارفیت Parfit'};
-  const extra=(p.id==='directions'?frameworkQuestion+frameworkCaption:p.id==='experiments'?JSON.stringify(thoughtCases):p.id==='research-note'?'Time-and-Identity Time-References 36 18 Zotero PDF BibTeX':'')+(terms[p.id]||'')+questions.filter(a=>a[0]===p.id).flat().join(' ')+(p.id==='question'?coreQuestion:'')+(p.id==='sources'?JSON.stringify(references):'');
+  const extra=(p.id==='directions'?frameworkQuestion+frameworkCaption:p.id==='experiments'?JSON.stringify(thoughtCases):p.id==='research-note'?'Time-and-Identity Time-References 36 18 Zotero PDF BibTeX':'')+studyKeywords(p.id)+(terms[p.id]||'')+questions.filter(a=>a[0]===p.id).flat().join(' ')+(p.id==='question'?coreQuestion:'')+(p.id==='sources'?JSON.stringify(references):'');
   const priority=norm(p.title+p.id).includes(v)?2:norm(p.lines.join(' ')+chapters[p.group]+extra).includes(v)?1:0;
   return {p,i,priority}
  }).filter(r=>r.priority).sort((a,b)=>b.priority-a.priority);
@@ -195,7 +205,7 @@ function show(type){
  modal=type;
  const search=type==='search';
  dialog.innerHTML=`<div class="dialogHead"><strong id="modalName">${search?tr('جست‌وجو در پژوهش|Search the research'):tr('فهرست موضوعات|Browse topics')}</strong>${btn('close','close',tr('بستن|Close'))}</div>
- ${search?`<label class="find">${icon('search')}<input type="search" dir="auto" autofocus aria-label="${tr('جست‌وجو|Search')}" placeholder="${tr('عبارت، موضوع یا شناسهٔ فرضیه…|Keywords, topics or hypothesis ID…')}"></label><div id="results"></div>`:`<div class="toc"><div class="fast">${[['','پرسش‌ها|Questions'],['snapshots','اسنپ‌شات‌ها|Snapshots'],['models','مدل‌ها|Models'],['experiments','آزمایش‌ها|Experiments'],['wave','موج|Wave lab'],['directions','مسیر پژوهش|Directions'],['hypotheses','فرضیه‌ها|Hypotheses'],['sources','منابع|Sources']].map(([id,t])=>link(id,tr(t))).join('')}</div>${contents()}</div>`}`;
+ ${search?`<label class="find">${icon('search')}<input type="search" dir="auto" autofocus aria-label="${tr('جست‌وجو|Search')}" placeholder="${tr('عبارت، موضوع یا شناسهٔ فرضیه…|Keywords, topics or hypothesis ID…')}"></label><div id="results"></div>`:`<div class="toc"><div class="fast">${[['','خانه|Home'],['all-questions','پرسش‌ها|Questions'],['vibration','ارتعاش|Vibration'],['spacetime','فضازمان|Spacetime'],['research','تحقیقات|Research'],['snapshots','اسنپ‌شات‌ها|Snapshots'],['models','مدل‌ها|Models'],['experiments','آزمایش‌ها|Experiments'],['wave','موج|Wave lab'],['directions','مسیر پژوهش|Directions'],['hypotheses','فرضیه‌ها|Hypotheses'],['sources','منابع|Sources']].map(([id,t])=>link(id,tr(t))).join('')}</div>${contents()}</div>`}`;
  dialog.showModal();
  if(search){searchList(''); $('#dialog input').oninput=e=>searchList(e.target.value);$('#dialog input').focus()}
  else{const a=$('.toc [aria-current]');if(a)a.scrollIntoView({block:'center'})}
@@ -219,11 +229,13 @@ document.addEventListener('click',async e=>{
  }
  if(action==='lang'){
    const l=fa?'en':'fa';
+   const query=$('#filter-questions')?.value;
    const rangeValue=$('.sim input')?.value;
    const choice=$('.choices [aria-pressed=true]');
    const selected=choice?.dataset.n, group=choice?.dataset.group;
    const memoryChoice=$('[data-memory][aria-pressed=true]')?.dataset.memory;
    save('lang',l);history.replaceState(null,'','?lang='+l+location.hash);render(false);
+   if(query){$('#filter-questions').value=query;$('#filter-questions').oninput()}
    if(rangeValue!==undefined){$('.sim input').value=rangeValue;$('.sim input').oninput()}
    if(selected!==undefined)document.querySelector('[data-n="'+selected+'"]')?.click();
    if(group!==undefined)document.querySelector('[data-group="'+group+'"]')?.click();

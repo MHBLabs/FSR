@@ -1,4 +1,4 @@
-// Static line drawings for the eight opening disciplines.
+// Static line drawings for the opening disciplines.
 function symbol(i){
  const orbit=(r,rx,ry)=>`<ellipse cx="22" cy="22" rx="${rx}" ry="${ry}" transform="rotate(${r} 22 22)"/>`;
  const dot=(x,y,r=2)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="currentColor" stroke="none"/>`;
@@ -10,7 +10,9 @@ function symbol(i){
  '<path d="M20 9C19 2 10 5 11 11 5 11 5 17 7 19 1 22 5 30 9 30 7 36 16 41 20 35ZM24 9c1-7 10-4 9 2 6 0 6 6 4 8 6 3 2 11-2 11 2 6-7 11-11 5ZM11 11q6 1 4 6M9 30q6 0 6-6m18-13q-6 1-4 6m6 13q-6 0-6-6M15 27l5 3m9-3-5 3M7 19l4 2m26-2-4 2"/>',
  '<path d="m3 14 8-5 8 5v10l-8 5-8-5Zm0 0 8 5 8-5m-8 5v10m14-9 8-5 8 5v10l-8 5-8-5Zm0 0 8 5 8-5m-8 5v10M21 7h8l-3-3M23 37h-8l3 3"/>'+dot(22,16,1.3)+dot(22,27,1.3),
  '<ellipse cx="10" cy="22" rx="6" ry="16"/><ellipse cx="34" cy="22" rx="6" ry="16"/><path d="M8 14q-4 8 0 16m28-16q4 8 0 16M11 22h22m-5-5 5 5-5 5"/>',
- Array.from({length:7},(_,i)=>`<path d="M3 ${6+i*5.2}C18 ${34-i*4} 26 ${34-i*4} 41 ${6+i*5.2}"/>`).join('')+'<ellipse cx="6" cy="22" rx="3.3" ry="16"/><ellipse cx="38" cy="22" rx="3.3" ry="16"/>'
+ Array.from({length:7},(_,i)=>`<path d="M3 ${6+i*5.2}C18 ${34-i*4} 26 ${34-i*4} 41 ${6+i*5.2}"/>`).join('')+'<ellipse cx="6" cy="22" rx="3.3" ry="16"/><ellipse cx="38" cy="22" rx="3.3" ry="16"/>',
+ '<path d="M3 22h38" stroke-dasharray="2 4"/><path d="M3 22C9 -1 16 -1 22 22S35 45 41 22"/>'+dot(22,22,2.4)+dot(12.5,5,2)+dot(31.5,39,2),
+ '<path d="M5 38 22 22 39 38M5 6l17 16L39 6M22 2v40M3 22h38"/><ellipse cx="22" cy="6" rx="17" ry="4"/><ellipse cx="22" cy="38" rx="17" ry="4"/>'+dot(22,22,2.7)
  ];
  return `<svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${shapes[i]}</svg>`
 }
@@ -78,6 +80,10 @@ function options(key,labels){
  return `<div class="choices" data-choice="${key}">${labels.map((t,i)=>`<button aria-pressed="${i===0}" data-n="${i}">${tr(t)}</button>`).join('')}</div><div class="demo" aria-live="polite"></div>`
 }
 const flowData={
+ 'causal-diagram':[
+  ['E₁','E₂','E₃','E₄','E₅','E₆'],
+  [[1,0],[0,1],[2,1],[0,2],[2,2],[1,3]],
+  [[0,1],[0,2],[1,3],[2,3],[2,4],[3,5],[4,5]], {0:'blue',5:'violet'}],
  body:[
   ['انسان|Human','اندام‌ها و بافت‌ها|Organs & tissues','سلول‌ها|Cells','مولکول‌ها|Molecules','اتم‌ها|Atoms','الکترون‌ها|Electrons','هستهٔ اتم|Atomic nucleus','پروتون و نوترون|Protons & neutrons','کوارک‌ها و گلوئون‌ها|Quarks & gluons','میدان‌های کوانتومی|Quantum fields','ساختار بنیادی‌تر احتمالی|Possible deeper structure'],
   [[0,0],[1,0],[2,0],[2,1],[1,1],[0,1],[1,2],[2,2],[2,3],[0,3],[0,4]],
@@ -128,6 +134,10 @@ function figure(key){
   case 'matrix':return '<div class="eq" dir="ltr">Δr⃗ = <span class="matrix">x₂ − x₁<br>y₂ − y₁<br>z₂ − z₁</span></div>';
   case 'views':return `<div class="pair"><div><strong>${tr('زمان بنیادی است|Fundamental time')}</strong><bdi dir="ltr">Time → Change</bdi>${tr('زمان را مفروض می‌گیریم و جهان در طول آن تغییر می‌کند.|Take time as given. The world changes in it.')}</div><div><strong>${tr('زمان رابطه‌ای یا پدیدارشونده است|Relational or emergent time')}</strong><bdi dir="ltr">Change + Relations → Time</bdi>${tr('می‌پرسیم کدام روابط میان تغییرات معنای زمانی می‌سازند.|Ask which relations among changes yield temporal meaning.')}</div></div>`;
   case 'world':return `<figure><svg viewBox="0 0 450 173" dir="ltr" aria-label="${tr('خط جهان ساکن و متحرک|Rest and motion worldlines')}" role="img"><path d="M55 115H310L394 157H141Z" class="plane"/><path class="axis" d="M55 115V16m-4 7 4-7 4 7M55 115H315l-6-4m6 4-6 4M55 115l90 45-6-1"/><path d="M134 134V25" class="lineA"/><path d="M182 134C256 106 224 54 333 25" class="lineB"/><g fill="currentColor" font-size="12"><text x="39" y="20">T</text><text x="324" y="118">X</text><text x="153" y="165">Y</text><text x="134" y="17" text-anchor="middle">${tr('ساکن|At rest')}</text><text x="330" y="17" text-anchor="middle">${tr('متحرک|In motion')}</text></g></svg></figure>`;
+  case 'clock-counts':return range(key,'تندی مسافر|Traveller speed',99,80);
+  case 'counter':return range(key,'چرخهٔ بیرونی|External cycle',16,4);
+  case 'sine-states':return range(key,'اسنپ‌شات|Snapshot',4,0);
+  case 'geometry-path':return geometryPath();
   case 'speed':return range(key,'تندی|Speed',99,60);
   case 'cube':return range(key,'وضعیت|State',4,0);
   case 'distance':return range(key,'وضعیت|State',4,0);
@@ -149,6 +159,9 @@ function simulate(key,n){
  const s='S'+'₀₁₂₃₄'[n];
  if(output)output.textContent=key==='speed'?(n/100).toFixed(2)+' c':s;
  switch(key){
+  case 'clock-counts':return clockCounts(demo,output,n);
+  case 'counter':return cycleCounter(demo,output,n);
+  case 'sine-states':return sineStates(demo,n);
   case 'speed':{
     const t=10*Math.sqrt(1-(n/100)**2);
     demo.innerHTML=`<div class="meters"><div>${tr('چارچوب مرجع|Reference frame')}<b dir="ltr">10.00 s</b></div><i></i><div>${tr('ساعت مسافر|Traveller’s clock')}<b dir="ltr">${t.toFixed(2)} s</b></div><i style="width:${t*10}%"></i></div>`;break

@@ -16,7 +16,7 @@ const references = {
   ],
   "07": [
     "Time from quantum entanglement: an experimental illustration",
-    "Ekaterina Moreva et al. · 2013",
+    "Ekaterina Moreva et al. · 2013 (preprint) / 2014 (Physical Review A)",
     "https://arxiv.org/abs/1310.4691"
   ],
   "08": [
@@ -193,5 +193,45 @@ const references = {
     "Brain Development During Adolescence: Neuroscientific Insights Into This Developmental Period",
     "PubMed Central",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC3705203/"
+  ],
+  "47": [
+    "Kinetic Particle Theory",
+    "FIS · p. 6",
+    "https://www.fis.edu.sg/wp-content/uploads/2019/06/fischem1-Kinetic-Particle-Theory.pdf#page=6"
+  ],
+  "48": [
+    "Simple Harmonic Oscillator",
+    "Richard Fitzpatrick · Physics LibreTexts",
+    "https://phys.libretexts.org/Bookshelves/Quantum_Mechanics/Introductory_Quantum_Mechanics_%28Fitzpatrick%29/04%3A_One-Dimensional_Potentials/4.07%3A_Simple_Harmonic_Oscillator"
+  ],
+  "49": [
+    "Timekeeping and clocks FAQs",
+    "NIST",
+    "https://www.nist.gov/pml/time-and-frequency-division/timekeeping-and-clocks-faqs"
+  ],
+  "50": [
+    "Special relativity / Elementary Tour part 5: Spacetime",
+    "Einstein Online",
+    "https://www.einstein-online.info/en/spacetime/"
+  ],
+  "51": [
+    "The case of the travelling twins",
+    "Einstein Online",
+    "https://www.einstein-online.info/en/spotlight/twins/"
+  ],
+  "52": [
+    "Robustness of the Page-Wootters construction across different pictures, states of the universe and system-clock interactions",
+    "Simone Rijavec · 2023",
+    "https://arxiv.org/abs/2204.11740"
+  ],
+  "53": [
+    "The causal set approach to quantum gravity",
+    "Sumati Surya · 2019",
+    "https://arxiv.org/abs/1903.11544"
+  ],
+  "54": [
+    "Relational Dynamics with Periodic Clocks",
+    "Leonardo Chataignier, Philipp A. Höhn, Maximilian P. E. Lock & Fabio M. Mele · 2024 / v3, 2026",
+    "https://arxiv.org/abs/2409.06479v3"
   ]
 };
