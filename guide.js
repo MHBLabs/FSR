@@ -15,14 +15,16 @@ const guideCore=[
  ['stillness','آیا چیزی که ما به‌عنوان سکون یا ثبات مشاهده می‌کنیم، می‌تواند حاصل ترکیب فرایندهای پویای بنیادی با جهت‌های تحول مخالف باشد؟|Can apparent rest or constancy arise from combining underlying processes evolving in opposite directions?'],
  ['stability','آیا ثبات مشاهده‌پذیر ماده می‌تواند از روابط پایدار میان فرایندهای نوسانی بنیادی حاصل شود؟|Can the observed stability of matter arise from stable relations among underlying oscillations?'],
  ['three-clocks','اگر تمام اجزای جهان، از جمله خود ناظر، حافظهٔ ناظر و ابزار اندازه‌گیری زمان، به‌صورت هماهنگ معکوس شوند، چه چیزی در داخل جهان باقی می‌ماند که بتواند وقوع این معکوس‌شدن را تشخیص دهد؟|If the whole universe reverses together, including observers, memories and clocks, what inside it could detect that reversal?'],
- ['charge','اگر انرژی و شکل فضایی یکسان بمانند، آیا تفاوت جهت تحول داخلی می‌تواند منشأ تمایز ماده و پادماده باشد؟|At equal energy and spatial profile, could the direction of internal evolution distinguish matter from antimatter?']
+ ['matter-result','اگر دو ساختار از نظر انرژی، جرم، دامنه، اندازهٔ فرکانس و توزیع فضایی کاملاً یکسان باشند و تنها تفاوت آن‌ها جهت تحول داخلی‌شان باشد، آیا همین تفاوت می‌تواند منشأ تمایز ماده و پادماده باشد؟|If two structures have identical energy, mass, amplitude, frequency magnitude and spatial distribution, could their internal direction of evolution alone distinguish matter from antimatter?'],
+ ['matter','چرا الکترون، الکترون است و فوتون، فوتون و چه چیزی این دو گونه را از هم متمایز می‌کند؟|What makes an electron an electron, a photon a photon, and the two species distinct?'],
+ ['identity-tests','آیا بعضی ویژگی‌هایی که در فیزیک ذرات به‌عنوان بار یا اعداد کوانتومی می‌شناسیم، می‌توانند از جهت‌گیری دینامیکی درجات آزادی بنیادی‌تر ناشی شوند؟|Could charges or other quantum numbers arise from the orientation of more fundamental internal dynamics?']
 ];
 const vibrationStudy=[
  ['ساعت درونی|An internal clock','آیا جهت تحول فاز می‌تواند معیاری برای تعریف زمان داخلی یک سیستم باشد؟|Can the direction of phase evolution define an internal clock?',
  'در یک بازهٔ یکنواخت، فازِ بازشده را به زمان تبدیل کن. با یک ساعت مرجع، خطای تخمین مدت را پیش و پس از دور اول بسنج. فازِ تنها دو لحظه به فاصلهٔ یک دوره را یکی نشان می‌دهد. [54]|Convert unwrapped phase to time on a monotonic interval. Compare duration error against a reference before and after one turn. Phase alone identifies instants a period apart. [54]',
  'τ = (θ − θ₀) / ω','periodic-clocks,cycle-memory,emergence'],
  ['بازسازی تاریخچه|Retracing a history','آیا معکوس‌کردن تحول فاز تمام اجزای یک سیستم برای بازسازی تاریخچهٔ آن کافی است؟|Is reversing every phase evolution sufficient to reconstruct a system’s history?',
- 'در حالت کلی خیر. در نوسانگر بی‌اتلاف تکانه را برگردان. سپس همان آزمایش را با اصطکاک تکرار کن. فاصله از مسیر مرجع را در همهٔ گام‌ها بسنج. در پژواک لوشمیت، هم‌پوشانی نهایی نزدیک یک از بازیابی حالت اولیه خبر می‌دهد و به‌تنهایی مسیر میانی را تعیین نمی‌کند. H و H′ مولد رفت و مولد مفروض برای بازگشت‌اند. [69]|In general, no. Reverse momentum first without damping and then with friction. Compare every step to the reference. In a Loschmidt echo, a final overlap near one indicates recovery of the initial state but does not specify the intermediate path. H and H′ generate the forward and attempted reverse evolutions. [69]',
+ 'در حالت کلی خیر. برهم‌کنش‌ها، اتلاف، هم‌بستگی با محیط و حساسیت به خطا هم تعیین‌کننده‌اند. در نوسانگر بی‌اتلاف تکانه را برگردان. سپس همان آزمایش را با اصطکاک تکرار کن. فاصله از مسیر مرجع را در همهٔ گام‌ها بسنج. در پژواک لوشمیت، هم‌پوشانی نهایی نزدیک یک از بازیابی حالت اولیه خبر می‌دهد و به‌تنهایی مسیر میانی را تعیین نمی‌کند. H و H′ مولد رفت و مولد مفروض برای بازگشت‌اند. [69]|In general, no. Interactions, losses, environmental correlations and error sensitivity also matter. Reverse momentum first without damping and then with friction. Compare every step to the reference. In a Loschmidt echo, a final overlap near one indicates recovery of the initial state but does not specify the intermediate path. H and H′ generate the forward and attempted reverse evolutions. [69]',
  'M(t) = |⟨ψ₀| exp(iH′t/ℏ) exp(−iHt/ℏ) |ψ₀⟩|²','reversal-tests,reverse-state,return-tests'],
  ['ثبات مشاهده‌پذیر|Observable constancy','آیا ثبات مشاهده‌پذیر می‌تواند حاصل تعامل نوسان‌های دارای جهت مخالف باشد؟|Can interactions of oppositely rotating oscillations produce observable constancy?',
  'برای حاصل‌ضرب مختلط با دامنهٔ ثابت بله. اختلاف کوچکی میان اندازهٔ دو بسامد ایجاد کن. بخش حقیقی حاصل‌ضرب اکنون با بسامد اختلاف تغییر می‌کند، هرچند اندازهٔ آن هنوز ثابت است. نوع آشکارساز را در گزارش ثبت کن.|Yes for a complex product of fixed amplitudes. Detune the two rates slightly. The real part now varies at the difference frequency while the magnitude stays constant. Report which detector is used.',
@@ -66,12 +68,19 @@ const guideText=`
 @see:basics,lab
 ::matter 16 ماهیت بنیادی ماده|The nature of matter
 !${guideCore[0][1]}
+@atlas-result
+#هویت گونه و وضعیت یک نمونه|Species versus the state of one particle
+!${guideCore[7][1]}
+بار، جرم سکون و عدد اسپین به تشخیص گونه کمک می‌کنند. موقعیت، تکانه، انرژی جنبشی و تصویر اسپین روی یک محور می‌توانند برای دو الکترون فرق کنند. اندازه‌گیری اسپین در یک جهت، نوع ذره را تعیین نمی‌کند. [61] [74] [75]|Charge, rest mass and spin quantum number help distinguish species. Two electrons can differ in position, momentum, kinetic energy and spin projection. Measuring a single spin projection does not identify a species. [61] [74] [75]
 با تغییر طول موج نور، رنگ و انرژی هر فوتون تغییر می‌کند. آزمایش تبدیل فرکانس، نورِ تک‌فوتونی ۹۸۰ نانومتری را با کمک پمپ به ۶۰۰ نانومتر تبدیل کرده است. خروجی باز هم فوتون است. برای ادعای تغییر نوع ذره باید ویژگی دیگری را هم اندازه گرفت. [65]|Changing wavelength changes a photon’s energy and colour. In a frequency conversion experiment a pump converted a 980 nm single-photon input to 600 nm light. The output was still photons. A species change needs another diagnostic. [65]
 %ویژگی;الکترون;پوزیترون;فوتون|Property;Electron;Positron;Photon
 :جرم سکون;mₑ;mₑ;صفر|Rest mass;mₑ;mₑ;Zero
 :بار الکتریکی;−e;+e;صفر|Electric charge;−e;+e;Zero
 :عدد اسپین;½;½;۱|Spin number;½;½;1
+:آمار کوانتومی;فرمیونی;فرمیونی;بوزونی|Quantum statistics;Fermionic;Fermionic;Bosonic
 :پادذره;پوزیترون;الکترون;خودش|Antiparticle;Positron;Electron;Itself
+:میدان;دیراکِ الکترون;دیراکِ الکترون;الکترومغناطیسی|Field;Electron Dirac field;Electron Dirac field;Electromagnetic field
+دو فرمیون یکسان نمی‌توانند در یک حالت تک‌ذره‌ای یکسان قرار بگیرند. بوزون‌ها می‌توانند یک مُد را به اشتراک بگذارند. میدان الکترون هم برانگیختگی الکترونی و هم پوزیترونی دارد. [61] [71]|Identical fermions cannot share the very same one-particle state. Bosons can occupy the same mode. The electron field supports both electron and positron excitations. [61] [71]
 #چه چیزی را تغییر می‌دهیم؟|What is being changed?
 برای طراحی آزمایش چهار سطح را جدا می‌کنیم. این تقسیم‌بندی ابزار پژوهش FSR است. نوع ذره را با هویت فلسفی یک نمونهٔ منفرد یکی نمی‌گیریم.|FSR uses four working distinctions for experimental design. Species labels do not settle the philosophical identity of an individual excitation.
 %سطح;نمونه;معیار|Level;Example;Readout
@@ -79,19 +88,61 @@ const guideText=`
 :حالت درونی;چرخاندن اسپین;تصویر اسپین روی یک محور|Internal state;Spin rotation;Spin projection
 :طعم;نوسان نوترینو;نوع برهم‌کنش در آشکارساز|Flavour;Neutrino oscillation;Detection channel
 :محتوای ذره‌ای;نابودی الکترون و پوزیترون;فوتون‌های خروجی|Particle content;Electron–positron annihilation;Outgoing photons
+پرسش اصلی پویا به دو ردیف پایانی برمی‌گردد. در ردیف سوم برچسب آشکارسازی را می‌سنجیم. در چهارم، ذرات ورودی و خروجی را جدا می‌شماریم.|Pouya’s question concerns the last two rows. In the third we measure a detection label. In the fourth we count the incoming and outgoing particles separately.
 @atlas-matter
-@see:V-RQ7,reverse-state,basics
+@see:V-RQ7,identity-tests,particle-mixing,reverse-state,basics
+::matter-result 16 انرژی یکسان، بار مخالف|Same energy, opposite charge
+!${guideCore[6][1]}
+در یک مدل مشخص از میدان مختلط، جهت چرخش فاز علامت بار را تعیین می‌کند. دو میدان می‌توانند در هر نقطه اندازه و چگالی انرژی یکسان داشته باشند، اما بارهایشان مخالف باشد. این نتیجه دربارهٔ دو پاسخِ یک معادله است. [61] [76]|In a particular complex-field model, phase rotation sets the sign of charge. Two fields can share the same magnitude and energy density at every point and have opposite charges. This compares two solutions of one equation. [61] [76]
+@atlas-invariants
+#چرا فقط بار علامت عوض می‌کند؟|Why does only charge change sign here?
+یک تودهٔ ساکن با نمایهٔ حقیقی ϕ را در میدان اسکالر مختلط با تقارن سراسری U(1) در نظر بگیر. سرعت چرخش در انرژی به توان دو و در بار به توان یک ظاهر می‌شود. دو جواب مزدوج از نظر توزیع اندازه و انرژی برابرند. در چارچوب سکون، برابری انرژی کل به معنای برابری جرم سکون هم هست. [76]|Consider a lump at rest with real profile ϕ in a complex scalar field with global U(1) symmetry. Rotation rate appears squared in the energy and linearly in the charge. Conjugate solutions share their magnitude and energy profiles. In their rest frame equal total energies also mean equal rest masses. [76]
+~Φ<sub>±</sub> = ϕ(x)e<sup>±iωt</sup>　　 |Φ<sub>±</sub>|² = ϕ²(x)
+~ℰ<sub>±</sub> = ω²ϕ² + (∂ϕ/∂x)² + V(ϕ)
+~ρ<sub>Q,±</sub> = ±2ωϕ²　　 E = ∫ℰ dx　　 Q = ∫ρ<sub>Q</sub> dx
+برای نمونه در [[field-lab/آزمایش میدان]] به منحنی انرژی و دو منحنی بار نگاه کن. سپس اندازهٔ فرکانس را تغییر بده. برابری انرژی در هر جفت برقرار می‌ماند، ولی انرژی بین جفت‌های متفاوت می‌تواند تغییر کند.|Compare the energy and charge traces in the [[field-lab/field lab]]. Then vary the frequency magnitude. Energy stays equal within each pair, though it may differ across pairs.
+#از مدل تا ذرهٔ واقعی|From a model to a physical particle
+%ادعا;پشتوانه;محدودیت|Claim;Support;Limit
+:دوران مخالف و بار مخالف;پاسخ تحلیلی میدان اسکالر [76];بار مدل لزوماً الکتریکی نیست.|Opposite rotation and charge;Analytic scalar solution [76];The model charge need not be electric.
+:جابه‌جایی بار محلی;شبیه‌سازی ساختار مرکب [62];تغییر بار کل را نشان نمی‌دهد.|Local charge swapping;Numerical composite [62];No change of total charge follows.
+:اختلاط ذره و پادذره;اندازه‌گیری مزون‌های خنثی [67] [73];مزون ساختاری مرکب دارد.|Particle–antiparticle mixing;Neutral meson data [67] [73];Mesons are composite.
+:تبدیل الکترون به پوزیترون تنها با برگرداندن فاز;شواهدی از این مثال‌ها به دست نمی‌آید.;بار کل باید پایسته بماند. [64]|Electron to positron by phase reversal alone;Not supported by these examples.;Total charge must be conserved. [64]
+>نتیجهٔ قابل دفاع این است که اندازه و انرژی برای شناسایی علامت بار کافی نیستند. برای تعمیم به فرمیون‌ها باید سازوکار، پیش‌بینی متمایز و آزمون مستقل ارائه شود.|The defensible conclusion is that magnitude and energy alone cannot identify the charge sign. Extending the idea to fermions requires a mechanism, a distinguishing prediction and an independent test.
+@see:field-lab,charge,identity-tests,V-RQ7,v-proposals,reading-path
+::identity-tests 16 آزمون‌های هویت ذره|Testing particle identity
+!${guideCore[8][1]}
+چهار پرسش زیر اجزای V-RQ7 هستند. در هر مورد باید یک کمیت مستقل از متغیری که دست‌کاری می‌کنیم اندازه بگیریم.|The four questions below unpack V-RQ7. Each calls for measuring a quantity independently of the variable being changed.
+#V-RQ7.a · آیا تغییر جهت نوسان به‌تنهایی کافی است؟|V-RQ7.a · Is reversing the oscillation alone sufficient?
+برای دو جواب میدان مختلط، دامنه و اندازهٔ بسامد را ثابت بگیر. علامت بار مدل تغییر می‌کند. وارونگی تکانهٔ الکترون در مقابل، بار آن را حفظ می‌کند. نوع تبدیل را پیش از مقایسه ثبت کن. [64] [76]|Hold amplitude and frequency magnitude fixed across two complex field solutions. Their model charges differ in sign. Reversing an electron’s momentum preserves its electric charge. Specify the operation before comparing. [64] [76]
+#V-RQ7.b · آیا تغییر فاز می‌تواند نوع ذره را تغییر دهد؟|V-RQ7.b · Can a phase change alter the particle type?
+افزودن فاز ثابت به کل حالت با تغییر فاز نسبی بین دو مؤلفه متفاوت است. اولی احتمالات یک حالت منفرد را تغییر نمی‌دهد. دومی در نوسان نوترینو احتمال طعم آشکارشده را عوض می‌کند. [77]|A constant overall phase preserves an isolated state’s probabilities. A relative phase can change a neutrino’s detected flavour probabilities. [77]
+#V-RQ7.c · آیا مُد ارتعاشی باید به‌طور کامل تغییر کند؟|V-RQ7.c · Must the entire mode change?
+«تغییر کامل» را با اعداد اشغال مُدها، قطبش و اعداد کوانتومی دقیق کن. در یک مدل ریسمان ممکن است چند حالت در یک تراز انرژی وجود داشته باشند. بسامد به تنهایی برچسب کافی نیست. [01]|Specify “complete change” through occupation numbers, polarisation and quantum numbers. In a string model several states may share a level. Frequency alone is insufficient. [01]
+#V-RQ7.d · آیا چنین تغییری را می‌توان کنترل کرد؟|V-RQ7.d · Can this change be controlled?
+تغییر بسامد نور یا جهت اسپین کنترل‌پذیر است. برای ادعای تبدیل گونه، کانال برهم‌کنش، ذرات ورودی و خروجی و تراز بار کل را ثبت کن. بدون این اطلاعات، دو جواب با برچسب متفاوت شاهد اجرای تبدیل نیستند. [65] [75]|Light frequency and spin direction are controllable. A species conversion needs a specified interaction channel, initial and final particles, and charge accounting. Two differently labelled solutions do not demonstrate such a process. [65] [75]
+#شواهد را چگونه بخوانیم؟|How should we read the evidence?
+%سامانه;کمیت متغیر;وضعیت شواهد|System;Changing quantity;Evidence
+:فوتون;بسامد و انرژی;تبدیل بسامد آزمایشگاهی [65]|Photon;Frequency and energy;Laboratory conversion [65]
+:الکترون;حالت اسپین;کنترل آزمایشگاهی [75]|Electron;Spin state;Laboratory control [75]
+:نوترینو;احتمال طعم;مشاهدهٔ تجربی [66]|Neutrino;Flavour probability;Observation [66]
+:مزون خنثی;برچسب ذره یا پادذره;مشاهدهٔ تجربی [67]|Neutral meson;Particle or antiparticle label;Observation [67]
+:میدان مختلط;علامت بار;مدل تحلیلی [76]|Complex field;Charge sign;Analytic model [76]
+:ریسمان;حالت مجاز;چارچوب نظری [01]|String;Allowed state;Theoretical framework [01]
+@see:matter-result,particle-modes,particle-mixing,phase-lab,flavour-lab,v-proposals
 ::particle-modes 16 ارتعاش و هویت ذرات، از میدان تا ریسمان|Oscillation and particle identity, from fields to strings
 #مُدهای یک میدان|Modes of a field
+فوتون یک کوانتوم میدان الکترومغناطیسی است و بوزون هیگز برانگیختگی میدان هیگز است. حتی وقتی یک مُد آزاد را با نوسانگر توصیف می‌کنیم، اطلاعاتی مانند نوع میدان و محدودیت‌های کوانتومی آن را هم لازم داریم. [37] [59] [74]|A photon is a quantum of the electromagnetic field and a Higgs boson is an excitation of the Higgs field. Even an oscillator description of a free mode needs the field type and its quantum constraints. [37] [59] [74]
 در نظریهٔ میدان کوانتومی، ذرات برانگیختگی میدان‌ها هستند. برای یک کوانتوم آزاد با بسامد مثبت، انرژی به تکانه و جرم هم بستگی دارد. با قرار دادن p = ℏk در رابطهٔ نسبیتی به سطر دوم می‌رسیم. [59] [61]|In quantum field theory particles are field excitations. For a free quantum of positive frequency the energy also depends on momentum and mass. Substituting p = ℏk in the relativistic relation gives the second line. [59] [61]
 ~E = ℏω　　 E² = p²c² + m²c⁴
 ~ω² = c²k² + m²c⁴/ℏ²
 پس یک بسامدِ معلوم به‌تنهایی جرم را مشخص نمی‌کند. برای فوتون در خلأ جرم سکون صفر است و تغییر بسامد تکانه را تغییر می‌دهد.|Frequency alone does not determine mass. For a photon in vacuum the rest mass is zero and changing frequency changes momentum.
 #مُدهای ریسمان|String modes
 در مدل ریسمان، الگوی برانگیختگی، قطبش و شرایط مرزی در تعیین حالت‌های مجاز نقش دارند. تغییر مُد می‌تواند حالت ذره‌ای دیگری بسازد. تغییر علامت یک ضریب لزوماً تغییر مُد نیست. توصیف طبیعت با ریسمان‌های بنیادی هنوز تأیید تجربی قطعی ندارد. [01]|In string models the excitation pattern, polarisation and boundary conditions help determine allowed states. Exciting another mode can give a different particle state. Changing the sign of a coefficient need not change the mode. Fundamental strings remain experimentally unconfirmed. [01]
-@see:vibration,charge,particle-mixing
+@atlas-string
+در این نمودار مسیرها عوامل مؤثر را نشان می‌دهند. برای تغییر مُد در یک مدل باید حالت آغازین، برهم‌کنش و حالت پایانی مجاز را تعیین کرد. [01]|The diagram shows which ingredients matter. To change a mode in a model, specify the initial state, interaction and allowed final state. [01]
+@see:identity-tests,vibration,charge,particle-mixing
 ::charge 16 بار و پادماده در میدان مختلط|Charge and antimatter in a complex field
-!${guideCore[6][1]}
+اگر اندازه و انرژی دو میدان برابر باشد، علامت بارشان را از کدام مشاهده می‌توان خواند؟ برای مقایسهٔ ذره و پادذره به [[matter-result/نتیجهٔ اصلی]] برو.|How can we read the charge sign of two fields with equal magnitude and energy? See the [[matter-result/main conclusion]] for the particle–antiparticle question.
 #جهت در کدام فضا؟|Direction in which space?
 دو مؤلفهٔ حقیقی میدان را روی دو محور رسم کن. چرخش در این صفحهٔ داخلی با چرخیدن جسم در اتاق فرق دارد. در مدل اسکالر مختلط با تقارن سراسری U(1)، چرخش یکسان فاز در تمام نقاط، قوانین مدل را ثابت نگه می‌دارد. قضیهٔ نوتر به این تقارن یک بار پایسته نسبت می‌دهد. [61] [62]|Draw the two real field components along two axes. Rotation in this internal plane differs from rotation in a room. In a complex scalar model with global U(1) symmetry a uniform phase shift preserves the laws. Noether’s theorem associates a conserved charge with this symmetry. [61] [62]
 ~Φ<sub>±</sub>(r,t) = ϕ(r)e<sup>±iωt</sup>
@@ -103,6 +154,8 @@ const guideText=`
 :−ω;ϕ(r);E;−Q
 >دو پاسخ مجاز با دو بار مخالف، دستور تبدیل یکی به دیگری نیستند. تغییر بار از +Q به −Q مستلزم جبران ۲Q در جای دیگر است. بار این مدل را هم نباید خودبه‌خود بار الکتریکی دانست.|Two allowed opposite-charge solutions give no conversion protocol. Changing +Q into −Q requires compensation of 2Q elsewhere. The model charge need not be electric.
 #تبدیل‌های بنیادی|Discrete transformations
+در این نمونه با نمایهٔ حقیقی، تبدیل بار را می‌توان با مزدوج‌گیری میدان نمایش داد. در نسخهٔ کوانتومی، عملگرهای ایجاد ذره و پادذره دو نوع برانگیختگی با بار مخالف می‌سازند. هر دو می‌توانند انرژی مثبت داشته باشند. [61] [64]|For this real profile charge conjugation can be represented by conjugating the field. In the quantised theory separate creation operators produce particle and antiparticle excitations of opposite charge. Both can have positive energy. [61] [64]
+~C : Φ → Φ*　　 (ϕe<sup>iωt</sup>)* = ϕe<sup>−iωt</sup>
 %تبدیل;اثر|Operation;Effect
 :C;مزدوج‌سازی بار، ذره و پادذره را مبادله می‌کند.|C;Charge conjugation exchanges particle and antiparticle.
 :P;وارونگی مختصات فضایی|P;Spatial inversion
@@ -110,16 +163,21 @@ const guideText=`
 :CPT;ترکیب هر سه، تحت فروض متعارف نظریهٔ میدان موضعی نسبیتی تقارن است. [64]|CPT;Their combination is a symmetry under standard local relativistic field theory assumptions. [64]
 #Q-ball و جابه‌جایی بار|Q-balls and charge swapping
 در پتانسیل‌های مناسب، میدان می‌تواند توده‌ای موضعی با فاز چرخان و چگالی انرژی ثابت بسازد. کوپلند، سفین و ژو در شبیه‌سازی ساختارهای مرکب نشان دادند که بارهای موضعی مخالف می‌توانند با آهنگی کندتر از نوسان اجزا جای خود را عوض کنند. اختلاف فاز دو مؤلفه در علامت بار محلی نقش دارد. این ساختار جمعی با یک الکترون بنیادی متفاوت است. [62] [63]|Suitable potentials admit a localised configuration with a rotating phase and stationary energy density. Copeland, Saffin and Zhou simulated composites whose local positive and negative charges swap at a lower frequency than the constituent oscillations. Relative phase matters for the local sign. This collective object differs from a single electron. [62] [63]
-@see:phase-lab,particle-mixing,V-RQ7,stability
+#جابه‌جایی بار با تغییر بار کل چه فرقی دارد؟|How does local swapping differ from changing total charge?
+بار محلی مانند موجودی یک ناحیه است. اگر جریان از مرز آن عبور کند، بار داخل می‌تواند تغییر کند و بار کل ثابت بماند. در مقالهٔ جابه‌جایی بار، پژوهشگران ساختاری مرکب را شبیه‌سازی کردند. در آزمایشگاه زیر دو پاسخ منفرد و جداگانه را مقایسه می‌کنیم. [62] [76]|Local charge is the amount in a region. Flux through its boundary can change that amount while the total stays fixed. The charge-swapping study simulated a composite. Our laboratory compares separate single configurations. [62] [76]
+@see:field-lab,matter-result,phase-lab,particle-mixing,V-RQ7,stability
 ::particle-mixing 16 چه زمانی هویت آشکارشده تغییر می‌کند؟|When does the detected identity change?
 #طعم نوترینو|Neutrino flavour
+سه طعم شناخته‌شده نام خود را از لپتون باردار همراهشان در برهم‌کنش ضعیف می‌گیرند. مسیرهای شکل، امکان تغییر طعم را نشان می‌دهند. احتمال گذارها لزوماً برابر نیست. [14] [66] [77]|The three known flavours take their names from the charged lepton associated with them in weak interactions. The diagram shows possible changes, with no assumption of equal probabilities. [14] [66] [77]
+@atlas-flavours
 نوترینوی تولیدشده با طعمی معین، برهم‌نهی حالت‌های جرمی است. فازهای نسبی در مسیر تغییر می‌کنند و احتمال دیدن طعم دیگر عوض می‌شود. در تقریب دو طعم، در خلأ، برای دو طعم متفاوت و در واحدهای ℏ = c = 1 داریم [14] [66]|A neutrino prepared in a given flavour is a superposition of mass states. Relative phases change along the path, varying the probability of another flavour. For two distinct flavours in the two-flavour vacuum approximation with ℏ = c = 1 we have [14] [66]
 ~P(α → β) = sin²(2θ) sin²(Δm² L / 4E)
 θ زاویهٔ اختلاط و Δm² اختلاف مربع جرم‌هاست. تغییر کانال آشکارسازی به معنی تبدیل نوترینو به الکترون نیست.|Here θ is the mixing angle and Δm² the difference of squared masses. A change of detection channel does not turn a neutrino into an electron.
+کشف نوسان نوترینوها موضوع جایزهٔ نوبل فیزیک ۲۰۱۵ بود. در [[flavour-lab/آزمایش دو طعم]] فاصله را عوض کن و تغییر احتمال را ببین. [66]|Neutrino oscillations were recognised by the 2015 Nobel Prize in Physics. Vary the distance in the [[flavour-lab/two-flavour lab]] to see how the probability changes. [66]
 #مزون خنثی و پادذره|Neutral mesons and antiparticles
 ~K⁰ ↔ K̄⁰　　 D⁰ ↔ D̄⁰　　 B⁰ ↔ B̄⁰　　 Bₛ⁰ ↔ B̄ₛ⁰
 در این سامانه‌ها اختلاط کوانتومی حاصل از برهم‌کنش ضعیف، تبدیل میان حالت ذره و پادذره را ممکن می‌کند. نمونهٔ مطالعه‌شده در LHCb مزون D خنثی است. مزون مرکب است و این آزمایش هیچ کنترل مستقیمی بر علامت فرکانس یک الکترون نشان نمی‌دهد. [67] [73]|In these systems weak interactions permit quantum mixing between particle and antiparticle. LHCb has studied neutral D mesons. A meson is composite and this experiment shows no direct control of an electron’s frequency sign. [67] [73]
-@see:charge,matter,V-RQ7
+@see:flavour-lab,matter-result,charge,matter,V-RQ7
 ::stillness 16 سکون ظاهری و پویایی داخلی|Apparent rest and internal dynamics
 !${guideCore[3][1]}
 #سه راه برای ثابت ماندن یک مشاهده|Three ways an observation can stay fixed
@@ -131,17 +189,27 @@ const guideText=`
 -در حالت کوانتومی با انرژی معین و هامیلتونی مستقل از زمان، فاز کلی تغییر می‌کند و چگالی احتمال ثابت است. در برخی حالت‌های هیدروژن با عدد مغناطیسی غیرصفر، جریان احتمال هم غیرصفر است. [70]|In an energy eigenstate of a time-independent Hamiltonian the global phase changes while the probability density stays fixed. Some hydrogen states with nonzero magnetic quantum number also carry nonzero probability current. [70]
 ~ψ(x,t) = φ(x)e<sup>−iEt/ℏ</sup>　　 ρ = ψ*ψ = |φ(x)|²
 >مزدوج تابع موج لزوماً سامانهٔ فیزیکی دومی نیست. در برهم‌نهی انرژی‌های متفاوت، چگالی می‌تواند تغییر کند.|The conjugate need not be a second physical system. A superposition of distinct energies can have changing density.
-@see:products,stability,V-RQ3
+#دو معنای ثبات در این پژوهش|Two meanings of constancy in this study
+%توصیف;معیار;نمونه|Description;Criterion;Example
+:سکون حالت;متغیرهای انتخابی حالت تغییر نمی‌کنند.;آونگ ایده‌آل در تعادل و بدون سرعت|Static state;The chosen state variables do not change.;Ideal pendulum at rest in equilibrium
+:ثبات مشاهده در تحول داخلی;یک خروجی ثابت می‌ماند ولی متغیرهای درونی تغییر می‌کنند.;اندازهٔ ثابتِ میدان چرخان|Stationary readout;An output stays fixed while internal variables evolve.;Fixed magnitude of a rotating field
+در هر دو مورد، برای داوری دربارهٔ پایداری دینامیکی باید پاسخ به اختلال را هم سنجید.|In both cases, dynamic stability requires a separate test of the response to perturbations.
+@see:products,stability,V-RQ3,perturb-lab
 ::stability 16 پایداری ماده در برابر اختلال|Stability of matter under perturbations
 !${guideCore[4][1]}
 یک عکس ثابت پاسخ نمی‌دهد. به سامانه ضربه‌ای کوچک بزن و ببین دامنهٔ انحراف محدود می‌ماند، رشد می‌کند یا فروکش می‌کند. پایداری، بازگشت دقیق و ثابت ماندن یک مشاهده سه معیار جدا هستند.|A still image cannot answer this. Apply a small perturbation and track whether deviations stay bounded, grow or decay. Stability, exact return and an unchanging readout are distinct tests.
 ~Φ → Φ + δΦ
 %مقیاس;سازوکار و آزمون|Scale;Mechanism and test
+:ذرهٔ بنیادی;واپاشی فقط به محصولات مجاز با انرژی کافی و رعایت قوانین پایستگی ممکن است. [64]|Elementary particle;Decay requires accessible final states consistent with conservation laws. [64]
+:پروتون و نوترون;نیروی قوی کوارک‌ها را مقید می‌کند. مقید بودن اجزا مانع همهٔ واپاشی‌ها نیست. [78]|Proton and neutron;The strong force binds quarks. Binding constituents does not exclude all decays. [78]
+:هسته;برهم‌کنش هسته‌ای و دافعهٔ الکتریکی در انرژی بستگی مؤثرند. بعضی هسته‌ها واپاشی می‌کنند. [79]|Nucleus;Nuclear interactions and electric repulsion contribute to binding. Some nuclei decay. [79]
 :اتم;انرژی جنبشی کوانتومی و جاذبهٔ کولنی به حالت مقید با انرژی کراندار از پایین می‌انجامند.|Atom;Quantum kinetic energy and Coulomb attraction allow bound states with a lower energy bound.
 :مادهٔ معمولی;اصل طرد پائولی برای الکترون‌ها در پایداری مادهٔ حجیم نقش دارد. حد پایین انرژی با تعداد ذرات مقایسه می‌شود. [71]|Bulk matter;Pauli exclusion for electrons matters. Compare the energy lower bound with particle number. [71]
 :تودهٔ میدان;در یک Q-ball انرژی در بار ثابت را با انرژی ذرات آزاد با همان بار مقایسه می‌کنیم. [63]|Field lump;Compare a Q-ball’s energy at fixed charge with free particles carrying the same charge. [63]
 >ثابت ماندن یک حاصل‌ضرب توضیح کافی برای پایداری ماده نیست. برای تعمیم باید دینامیک و راه‌های واپاشی را معلوم کرد.|A constant product cannot by itself explain bulk stability. Generalisation requires dynamics and decay channels.
-@see:stillness,charge,return-tests,bridge
+#پس از اختلال چه چیزی را ثبت کنیم؟|What should we record after a perturbation?
+آیا ساختار به حالت پیشین برمی‌گردد یا در نزدیکی آن می‌ماند؟ آیا از ناحیهٔ مرکزی انرژی بیرون می‌رود؟ آیا ساختار فرو می‌پاشد یا به الگوی دیگری می‌رسد؟ منحنی پهنا، مقدار میدان در مرکز و انرژی درون یک بازه را با اجرای بدون اختلال مقایسه کن. خروج انرژی از یک بازه می‌تواند ناشی از انتشار موج باشد و به‌تنهایی واپاشی را ثابت نمی‌کند.|Does the structure return or remain nearby? Does energy leave its core? Does it disperse or settle into another pattern? Compare width, central field and energy inside a window with an unperturbed run. Energy can cross a boundary as a wave without proving decay.
+@see:perturb-lab,stillness,charge,return-tests,bridge
 `;
 
 const timeGuide=`
@@ -152,6 +220,8 @@ const timeGuide=`
 @see:time-sign,frequency-sign,three-clocks,glass,bridge
 ::emergence 17 زمان برآمده و ساعت رابطه‌ای|Emergent time and relational clocks
 !آیا ارتعاش برای وقوع خود به زمان نیاز دارد، یا آنچه ما زمان می‌نامیم می‌تواند از روابط میان ارتعاش‌ها و تغییر وضعیت‌های بنیادی پدید آمده باشد؟|Does oscillation require time, or could time emerge from relations among oscillations and fundamental changes of state?
+@atlas-relations
+در مسیر نخست زمان در معادله وارد شده است. مسیر دوم می‌پرسد با دانستن وضعیت یک زیرسامانه تا چه حد می‌توان وضعیت دیگری را تعیین کرد. [29] [54]|The first path assumes time in the equation. The second asks how much knowing one subsystem tells us about another. [29] [54]
 #دو نوسانگر بدون ساعت بیرونی|Two oscillators without an external dial
 در توصیف عادی، فرکانس را با شمارش چرخه در بازهٔ زمانی تعریف می‌کنیم. حالا دو فاز بازشده با مبدأ صفر و سرعت ثابت را مقایسه کن. به‌ازای هر دور A، نوسانگر B سه دور می‌زند.|Ordinarily frequency counts cycles per time interval. Compare two unwrapped phases with zero initial angles and constant rates. For every turn of A, B makes three turns.
 ~θ<sub>A</sub> = ω<sub>A</sub> t　　 θ<sub>B</sub> = ω<sub>B</sub> t
@@ -160,15 +230,27 @@ const timeGuide=`
 #زمان شرطی|Conditional time
 در مدل پیج–ووترز یک حالت کلی پایا می‌تواند بین ساعت و سامانه هم‌بستگی داشته باشد. با انتخاب یک قرائت ساعت، حالت نسبی سامانه را به دست می‌آوریم. آزمایش دو فوتونی موروا این تمایز را نمایش داد. این آزمایش منشأ زمان کیهانی را تعیین نمی‌کند. [29] [07] [52]|In Page–Wootters a stationary joint state can correlate a clock with a system. Conditioning on the clock gives the relative state. Moreva’s two-photon demonstration illustrates this distinction and leaves the origin of cosmic time open. [29] [07] [52]
 ~H<sub>total</sub> |Ψ⟩ = 0　　 |ψ(t)⟩<sub>S</sub> ∝ <sub>C</sub>⟨t|Ψ⟩
-@see:priority,relational-time,photon-study,clock-correlation,V-RQ1
+برای ساعت ایده‌آل با برهم‌کنش ناچیز و قید جمعی مناسب، حالت شرطی می‌تواند معادلهٔ شرودینگر را دنبال کند. در اینجا t برچسب قرائت ساعت و H زیرنویس S مولد تحول سامانه است. [29] [52]|With an ideal clock, negligible interaction and a suitable additive constraint, the conditional state can obey the Schrödinger equation. Here t labels a clock reading and H with subscript S generates system evolution. [29] [52]
+~iℏ ∂|ψ(t)⟩<sub>S</sub> / ∂t = H<sub>S</sub>|ψ(t)⟩<sub>S</sub>
+@see:clock-lab,priority,relational-time,photon-study,clock-correlation,V-RQ1
 ::phase-arrow 17 جهت فاز و پیکان زمان|Phase direction and the arrow of time
 !${guideCore[2][1]}
+برای N نوسانگر آزاد با نرخ‌های ثابت، فازها را در یک لحظه ثبت کن. اگر از همان لحظه همهٔ نرخ‌ها را برگردانی، مسیر قبلی در فضای فاز بازپیموده می‌شود. قرائت تناوبی یکسان می‌تواند به چند دور مختلف تعلق داشته باشد. [54]|For N free oscillators with constant rates, record their phases at one instant. Reversing all rates from that instant retraces the phase trajectory. The same periodic reading may correspond to several cycles. [54]
+~θᵢ(t) = ωᵢt + φᵢ　　 S(t) = (θ₁, …, θ<sub>N</sub>)
+~ωᵢ → −ωᵢ　　 θᵢ(t + Tᵢ) ≡ θᵢ(t) (mod 2π)
 %کمیت;کارکرد;محدودیت|Quantity;Readout;Limit
 :قرائت ساعت;فاز در یک چرخه;شمارهٔ دور مبهم است.|Clock reading;Phase within a cycle;Ambiguous cycle number
 :ترتیب;توالی حالت‌ها با یک مرجع;جهت مثبت به قرارداد وابسته است.|Order;Sequence relative to a reference;Positive direction is conventional
 :پیکان ترمودینامیکی;عدم تقارن آماری فرایندهای کلان;نیازمند بررسی شرایط مرزی و آنتروپی|Thermodynamic arrow;Statistical asymmetry of macroscopic processes;Boundary conditions and entropy matter
 آنتروپی ترمودینامیکی به تعداد ریزحالت‌های سازگار با توصیف کلان مربوط است. تغییر جهت چرخش یک عقربه لزوماً این تعداد را کاهش نمی‌دهد. ثبت پایدار خاطرات نیز پدیده‌ای فیزیکی است. ارتباط آن با پیکان ترمودینامیکی به فرض‌های مدل حافظه وابسته است. [19] [68]|Thermodynamic entropy relates to the microscopic possibilities compatible with a macroscopic description. Reversing a clock hand need not decrease their number. Memory formation is itself physical. Its link to the thermodynamic arrow depends on assumptions about the memory. [19] [68]
-@see:entropy,arrows,V-RQ5,V-RQ6,three-clocks
+%وارونگی;نشانهٔ ممکن|Reversal;Possible indicator
+:یک نوسانگر;اختلاف فاز با مرجع سالم|One oscillator;Phase difference against a retained reference
+:کل سامانه با ساعت بیرونی;ترتیب نمونه‌ها در ساعت مستقل|System with an external clock;Independent sample order
+:سامانه با حافظهٔ دست‌نخورده;مقایسه با ردّ ذخیره‌شده|System with retained memory;Comparison with the saved record
+:سامانه و همهٔ مراجع داخلی;فقط در صورت باقی ماندن یک مشاهدهٔ متمایزکننده|System and all internal references;Only if a distinguishing observation survives
+:آزمون تقارن T;مقایسهٔ احتمال گذارهای متناظر در آزمایش بابر [80]|T symmetry test;Compare conjugate transition probabilities in BABAR [80]
+آزمایش بابر در مزون‌های B خنثی نقض تقارن T را یافت. این نتیجه دربارهٔ احتمال گذارهای خاص است و با وارونه شدن زمان جهان یا توضیح کامل پیکان ترمودینامیکی فرق دارد. [80]|BABAR measured T violation in neutral B mesons. This concerns specific transition probabilities. It does not reverse cosmic time or fully explain the thermodynamic arrow. [80]
+@see:clock-lab,entropy,arrows,V-RQ5,V-RQ6,three-clocks
 ::bridge 17 روابط بنیادی میان فاز، هویت و تحول|Relations between phase, identity and evolution
 در هر دو شاخه یک روش مشترک داریم. دو حالت را بساز، مشاهدهٔ در دسترس را تعیین کن و مشخص کن کدام تفاوت پس از اندازه‌گیری باقی می‌ماند.|Both paths share a method. Construct a pair of states, specify a readout and ask which differences survive measurement.
 %مدل;کمیت ثابت;وجه تمایز|Model;Invariant;Discriminant
@@ -302,6 +384,50 @@ const labGuide=`
 ::lab 19 آزمایشگاه FSR|FSR laboratory
 از یک آزمایش شروع کن. ابتدا پیش‌بینی کن کدام کمیت ثابت می‌ماند، یک پارامتر را تغییر بده و پیش‌بینی را با مشاهده مقایسه کن. نمودارها محاسبهٔ مدل‌اند و دادهٔ آزمایشگاهی نیستند.|Predict what stays fixed, change one parameter and compare your prediction to the readout. These charts calculate model outputs, not experimental measurements.
 @atlas-labs
+::field-lab 19 میدان مختلط و بار Q-ball|Complex field and Q-ball charge
+نمایهٔ یک تودهٔ ساکن را در یک بُعد فضا بررسی کن. در نمودار بالا خط‌های انرژی دو پاسخ دقیقاً منطبق‌اند. در نمودار پایین، بارشان در هر نقطه علامت مخالف دارد. نشانگر را از مرکز به لبه ببر و اندازهٔ بسامد را تغییر بده. [76]|Inspect a stationary lump in one spatial dimension. The two energy curves coincide above. Charge densities below have opposite signs at every point. Move the marker away from the centre and vary the frequency magnitude. [76]
+@atlas-field
+#بازسازی پاسخ تحلیلی|Reproducing the analytic solution
+از روابط ۲٫۸ و ۲٫۱۱ تا ۲٫۱۷ مقالهٔ بوکاک، فاستر و ساتکلیف با β = ½ و واحدهای بی‌بُعد استفاده می‌کنیم. اندازهٔ نرخ چرخش بین ۱/√۲ و ۱ است. f در این صفحه نمایهٔ میدان است. [76]|We use Eqs. 2.8 and 2.11–2.17 of Bowcock, Foster and Sutcliffe with β = ½ in dimensionless units. The rotation speed lies between 1/√2 and 1. Here f is the field profile. [76]
+~V(f) = f² − f⁴ + ½f⁶　　 κ = √(1 − ω²)
+~f²(x) = 2κ² / [1 + √(1 − 2κ²) cosh(2κx)]
+~Φ = f(x)e<sup>iωt</sup>　　 (df/dx)² = V(f) − ω²f²
+~ℰ(x) = 2V(f)　　 ρ<sub>Q</sub>(x) = 2ωf²
+چگالی مقدار در یک نقطه است. اعداد E و Q در جدول از انتگرال تحلیلی روی کل خط به دست می‌آیند. محدودهٔ نمودار فقط بخشی از خط است. مقایسهٔ دو جواب در اینجا به معنی اجرای فرایند تبدیل نیست.|Density is local. E and Q in the table use analytic integrals over the entire line. The plot displays only a window. Comparing two solutions does not implement a conversion.
+@see:matter-result,charge,perturb-lab,phase-lab
+::perturb-lab 19 پاسخ میدان به اختلال|Perturbing the field
+در لحظهٔ آغاز، تودهٔ میدان را کمی پهن یا باریک می‌کنیم و سرعت چرخش اولیه را طوری تنظیم می‌کنیم که بار کل در مدل پیوسته حفظ شود. خط پیوسته اجرای مرجع و خط‌چین اجرای دگرگون‌شده است. این آزمایش عددی FSR بر معادلهٔ میدان مقالهٔ [76] تکیه دارد.|At the start we stretch or compress the field profile and adjust its initial rotation rate to preserve total charge in the continuum model. The solid curve is the reference and the dashed curve is the perturbed run. This FSR simulation uses the field equation from [76].
+@atlas-perturb
+#روش و محدودیت‌ها|Method and limits
+برای هر دو اجرا مدل یک‌بعدی آزمایش میدان را با ω = 0.8 به کار می‌بریم. λ ضریب تغییر پهناست. در انتگرال بار، عامل λ ناشی از کشیدگی با ضریب ۱/λ در سرعت خنثی می‌شود.|Both runs use the one-dimensional field model at ω = 0.8. Stretching the width by λ adds a factor λ to the charge integral, cancelled by dividing the angular rate by λ.
+~Φ(x,0) = f(x/λ)　　 Φ̇(x,0) = i(ω/λ)Φ(x,0)
+~Φ̈ = ∂²Φ/∂x² − (1 − 2|Φ|² + 1.5|Φ|⁴)Φ
+معادله را با تفاضل مرکزی فضایی و روش ورلهٔ سرعتی روی بازهٔ منفی ۳۲ تا ۳۲ با دو سر صفر حل می‌کنیم. فاصلهٔ شبکه ۰٫۱ و گام زمانی ۰٫۰۴ است. پهنا ریشهٔ میانگین وزن‌دار x² با وزن مربع اندازهٔ میدان است. سهم انرژی مرکزی در بازهٔ منفی ۴ تا ۴ محاسبه می‌شود.|The solver uses centred spatial differences and velocity Verlet on [−32,32] with zero endpoints, grid spacing 0.1 and time step 0.04. Width is the root mean square of x weighted by squared field magnitude. Core energy fraction uses the interval [−4,4].
+>پهنای پایان بازه، بیشترین انحراف پهنا و خطای نسبی انرژی را کنار هم بخوان. بازهٔ کوتاه نمی‌تواند پایداری دائمی یا رفتار مادهٔ واقعی را اثبات کند. برای آزمون P2 آستانهٔ مجاز را پیش از اجرا تعیین کن.|Compare final width, peak relative width deviation and relative energy drift. A short run cannot demonstrate permanent stability or the behaviour of real matter. Choose the P2 tolerance before running.
+@see:stability,field-lab,v-proposals
+::flavour-lab 19 آزمایش نوسان دو طعم نوترینو|Two-flavour neutrino oscillations
+فرض کن نوترینو با طعم α تولید شده است. در مدلِ دو طعم در خلأ، دو احتمال آشکارسازی همواره مجموع یک دارند. فاصله و زاویهٔ اختلاط را عوض کن. یک بار زاویه را صفر بگذار و یک بار به ۴۵ درجه برسان. [66] [77]|Start with a neutrino produced in flavour α. In this two-flavour vacuum model the two detection probabilities sum to one. Change distance and mixing angle. Compare zero mixing with 45° mixing. [66] [77]
+@atlas-flavour
+#از فرمول تا نمودار|From equation to chart
+~u = 1.267 Δm² L / E　　 P(α → β) = sin²(2θ) sin² u
+~P(α → α) = 1 − P(α → β)
+برای این ضریب عددی، L بر حسب کیلومتر، E بر حسب گیگاالکترون‌ولت و اختلاف مربع جرم بر حسب eV² در قرارداد متداول است. در این مثال Δm² را برابر ۰٫۰۰۲۵ انتخاب کرده‌ایم. نمودار فقط یک تقریب آموزشی است. سه طعم واقعی و اثر عبور از ماده را هم‌زمان شبیه‌سازی نمی‌کند. [77]|Here L is in km, E in GeV and the squared mass splitting in the usual eV² convention. We choose Δm² = 0.0025 for illustration. The plot omits the full three-flavour dynamics and matter effects. [77]
+@see:particle-mixing,identity-tests,matter-result
+::echo-lab 19 پژواک کوانتومی و خطای بازگشت|Quantum echo and reversal error
+یک سامانهٔ دو‌ترازی را با سهم برابر از دو حالت انرژی آماده کن. بعد از زمان t تلاش کن تحول را برای همان مدت معکوس کنی. اگر اختلاف بسامد زاویه‌ای دو تراز در مسیر برگشت به اندازهٔ δ خطا داشته باشد، چه مقدار از حالت اولیه بازیابی می‌شود؟ [69]|Prepare an equal superposition of two energy levels. After time t try to undo the evolution for the same duration. How well does the initial state return if the reverse evolution has an angular splitting error δ? [69]
+@atlas-echo
+#پاسخ این مدل ساده|This model’s prediction
+~|ψ₀⟩ = (|0⟩ + |1⟩)/√2
+~M(t) = |(1 + e<sup>iδt</sup>)/2|² = cos²(δt/2)
+دو مولد را در یک پایه قطری فرض کرده‌ایم. فقط فاز نسبی خطا دارد. در δt برابر π، هم‌پوشانی صفر و در ۲π دوباره یک می‌شود. در حالت دوم، حتی با وجود خطای غیرصفر بازگشت کامل می‌بینیم. یک نقطهٔ پایانی بازپیمایی کل مسیر را ثابت نمی‌کند.|Both generators are diagonal in the same basis and only relative phase is imperfect. At δt = π the overlap vanishes. At 2π it returns to one despite nonzero error. An endpoint alone cannot certify the entire path.
+>این یک محاسبهٔ دوترازی است. در سامانهٔ چندجسمی، هم‌بستگی با محیط، اتلاف و حساسیت به خطا می‌توانند بازیابی را محدود کنند. [24] [69]|This is a two-level calculation. Many-body echoes can be limited by environmental correlations, losses and sensitivity to errors. [24] [69]
+@see:V-RQ2,reversal-tests,return-tests
+::clock-lab 19 خواندن یک ساعت از روی ساعت دیگر|Reading one clock from another
+فرض کن در هر دور A، ساعت B سه دور می‌زند. یک دور کامل به A اضافه کن. حالا نسبت را روی ۱٫۵ بگذار و دوباره امتحان کن. با یک قرائت یکسان از A همیشه همان وضعیت B به دست نمی‌آید. [54]|Suppose B makes three turns per turn of A. Add a full cycle of A. Now set the ratio to 1.5 and try again. Identical readings of A need not give the same state of B. [54]
+@atlas-relative
+~θ<sub>B</sub> = r(θ<sub>A</sub> + 2πn)　 (mod 2π)　　 r = ω<sub>B</sub>/ω<sub>A</sub>
+قرائت A در یک دور است و n تعداد دورهای کامل قبلی است. با فاز آغازین صفر و نسبت صحیح، ابهام یک دور A در قرائت تناوبی B دیده نمی‌شود. اگر نسبت ۳/۲ باشد، یک بیت برای زوج یا فرد بودن n کافی است. این محاسبه به فرض نرخ ثابت و قرائت کامل فاز متکی است.|A gives a within-cycle phase and n counts completed cycles. At zero initial phase and an integer ratio, a missing turn of A leaves B’s wrapped phase unchanged. At ratio 3/2 a single parity bit is enough. This calculation assumes constant rates and full phase readout.
+@see:emergence,periodic-clocks,cycle-memory,V-RQ1,V-RQ5
 ::sine-lab 19 آزمایشگاه سینوس و سه حاصل‌ضرب|Sine lab and three products
 فاز را تغییر بده یا یکی از حالت‌های جدول را انتخاب کن. نمودار نخست سه ورودی و نمودار دوم سه حاصل‌ضرب را نشان می‌دهد. در محل انطباق، خط‌چین روی خط پیوسته می‌افتد.|Vary the phase or select a table row. The first chart shows three inputs and the second their three products. Dashes overlay the solid curve when values coincide.
 ~f(x) = sin(x + φ)　　 f(−x) = sin(φ − x)
@@ -324,12 +450,14 @@ const labGuide=`
 @see:products,frequency,parity
 ::phase-lab 19 آزمایش چرخش داخلی و کمیت‌های پایسته|Internal rotation and conserved quantities
 پیکان‌ها دو مسیر ممکن برای نوسانگر دوبعدی با جرم واحد را نشان می‌دهند. محورهای X و Y دو مؤلفه‌اند. اندازهٔ چرخش، انرژی و علامت تکانهٔ زاویه‌ای را مقایسه کن.|Arrows show two possible paths for a two-dimensional unit-mass oscillator. X and Y are its components. Compare the radius, energy and angular momentum sign.
+~Ψ(t) = X(t) + iY(t)
 ~X = A cos(ωt)　　 Y = A sin(ωt)
 ~R² = X² + Y²　　 J = XẎ − YẊ = A²ω
 ~E = (Ẋ² + Ẏ² + ω²R²)/2 = A²ω²
 @atlas-rotate
 >این مدل یک نوسانگر کلاسیک در واحدهای قراردادی است. J تکانهٔ زاویه‌ای است. شباهت شکل آن به بار نوتر برای شناسایی آن با بار الکترون کافی نیست.|This is a classical oscillator in model units. J is angular momentum. Its form resembles a Noether charge but does not identify it as electron charge.
-@see:charge,stillness,V-RQ7
+در تنظیم اولیه A = 2 و اندازهٔ ω برابر ۳ است. در هر دو جهت R² = 4 و E = 36 می‌ماند. J از ۱۲ به منفی ۱۲ می‌رسد. در میدان صفحهٔ بعد، نقش کمیت جهت‌دار را بار یک تقارن داخلی بازی می‌کند.|At the defaults A = 2 and angular speed 3, both directions give R² = 4 and E = 36. J changes from 12 to −12. In the field example the directional quantity is a charge associated with internal symmetry.
+@see:field-lab,identity-tests,charge,stillness,V-RQ7
 ::three-clocks 19 آزمایش ذهنی جهان سه نوسانگر|Thought experiment with three oscillators
 فرض کن فقط سه نوسانگر داریم. برای ترسیم از پارامتر بیرونی t استفاده می‌کنیم. ناظر درون مدل به آن دسترسی ندارد.|Imagine just three oscillators. We plot them against an external parameter t that the internal observer cannot access.
 ~A(t) = sin t　　 B(t) = sin 2t　　 C(t) = sin 3t
@@ -346,22 +474,31 @@ B و C می‌توانند مرجع باشند. نسبت سرعت زاویه‌�
 ::v-questions 20 پرسش‌های پژوهشی ارتعاش و هویت|Research questions on oscillation and identity
 شمارهٔ هر پرسش ثابت است. شش مورد نخست پیشنهادهای دستیارند. صورت‌بندی هفتم از سؤال پویا دربارهٔ ماهیت ذره می‌آید و اولویت شاخهٔ ماده است. هر پرسش را برای دیدن شواهد و معیار آزمون باز کن.|IDs are stable. The first six are assistant proposals. The seventh comes from Pouya’s question about particle identity and leads the matter branch. Open each question for evidence and a test.
 @atlas-rqs
+@see:identity-tests,reading-path
 @see:all-questions,v-proposals,hypotheses
 ${vibrationStudy.map(([label,q,body,formula,related],i)=>`::V-RQ${i+1} 20 V-RQ${i+1} · ${label.replace('|','|V-RQ'+(i+1)+' · ')}
 !${q}
+${i===6?'@see:identity-tests,matter-result':i===1?'@see:echo-lab':i===0||i===4?'@see:clock-lab':''}
 #ارزیابی و روش آزمون|Assessment and test
 ${body}
 ~${formula}
 @see:${related},v-questions,v-proposals`).join('\n')}
+::reading-path 20 ده منبع برای مطالعهٔ مرحله‌ای|A ten-source reading path
+این ترتیب برای پیگیری سؤال هویت ذره پیشنهاد شده است. شمارهٔ ردیف اولویت مطالعه است و عدد داخل کروشه شناسهٔ ثابت منبع است. برای هر مطالعه، ادعای قابل‌بررسی را از روش و محدودیت آن جدا کن.|This order follows the particle identity question. Row numbers give reading priority and bracketed numbers identify sources. For each work separate the claim from its method and limits.
+@atlas-priority
+در کنار منبع دوم، معادله‌های ۲٫۱۵ تا ۲٫۱۷ منبع [76] را با [[field-lab/نمودار میدان]] مقایسه کن. مقالهٔ نخست دربارهٔ جابه‌جایی محلی بار است و مقالهٔ آزمایشگاه دو جواب منفرد را توصیف می‌کند.|Alongside the second source, compare Eqs. 2.15–2.17 of [76] with the [[field-lab/field plot]]. The first paper concerns local charge swapping, whereas the laboratory compares individual solutions.
+@see:sources,matter-result,research,v-questions
 ::v-proposals 20 فرضیه‌های پیشنهادی و معیار رد|Proposed hypotheses and rejection criteria
 این پیشنهادهای دستیار برای طراحی آزمون‌اند. شناسه‌های آزمایشی P مستقل از فرضیه‌های اصلی FSR، مجموعه‌های V-H و ST-H و فهرست TRSI هستند. نتیجه‌های جبری هر مدل را از تعمیم فیزیکی آن جدا می‌کنیم.|These assistant proposals guide testing. The provisional P labels are separate from FSR, V-H, ST-H and TRSI. Model identities and physical generalisations require different evidence.
 #P1 · جهت داخلی و بار|P1 · Internal orientation and charge
 فرضیهٔ اکتشافی این است که در یک سامانهٔ فیزیکی با دو مؤلفهٔ قابل‌اندازه‌گیری، علامت چرخش بتواند علامت بارِ مستقل اندازه‌گیری‌شده را پیش‌بینی کند. قرارداد جهت و مدل را پیشاپیش مشخص کن. اگر برای حالت‌های مزدوج با انرژی برابر علامت بار عوض نشود، این شناسایی برای آن سامانه رد می‌شود. رابطهٔ مدل اسکالر به‌تنهایی آزمون تجربی نیست. [61] [62]|A two-component physical system’s rotation sense might predict the sign of an independently measured charge. Fix the orientation convention and model first. Equal-energy conjugate states without opposite charges would refute the identification for that system. The scalar identity alone is not an experiment. [61] [62]
-@see:V-RQ7,charge,phase-lab
+#مرز فرضیهٔ ماده و پادماده|Scope of the antimatter hypothesis
+ممکن است جهت تحول یک درجهٔ آزادی داخلی در تشخیص ذره و پادذره نقش داشته باشد. این تفسیر گسترده‌ترِ P1 است. در میدان اسکالر، تعریف بار از پیش به چرخش فاز وابسته است. برای آزمون مستقل باید از یک برهم‌کنشِ جداگانه علامت بار را بخوانیم و در مدل فرمیونی نیز پیش‌بینی متمایز به دست آوریم. [61] [64]|Internal orientation might help distinguish particle from antiparticle. This is the broader reading of P1. In the scalar model the definition of charge already uses phase rotation. An independent test needs a separate interaction to read charge and a distinguishing prediction for a fermionic model. [61] [64]
+@see:V-RQ7,identity-tests,matter-result,field-lab,charge,phase-lab
 #P2 · پایداری یک الگو|P2 · Pattern stability
 در یک مدل میدان منتخب پیش‌بینی می‌کنیم الگوی موضعی در بار ثابت پس از اغتشاش کوچک پابرجا بماند. دامنهٔ اختلال، زمان مشاهده و حد تغییر پهنا را پیش از اجرا تعیین کن. رشد انحراف فراتر از آن حد، ادعای پایداری در این دامنه را نقض می‌کند. [63]|In a chosen field model, predict that a localised pattern persists after a small charge-preserving perturbation. Prespecify perturbation size, duration and width tolerance. Growth beyond the bound rejects stability in that regime. [63]
-@see:V-RQ3,stability
+@see:V-RQ3,stability,perturb-lab
 #P3 · جهت و ثبت داده|P3 · Direction and records
 در مدل سه نوسانگر، افزودن رکورد جهت‌دار باید تشخیص مسیر اصلی از معکوس را در نمونه‌های جدید نسبت به ورودیِ فقط نسبت‌ها بهتر کند. برچسب‌های متوازن و خط مبنای ۵۰ درصد را به کار ببر. اگر بهبود قابل اتکا دیده نشود، فرضیه برای آن طراحی پشتیبانی نمی‌شود. [68]|For three oscillators, a directional record should improve held-out reversal detection over ratios alone. Use balanced labels and a 50% baseline. No reliable gain would leave the proposed effect unsupported for that design. [68]
-@see:V-RQ1,V-RQ2,V-RQ4,V-RQ5,V-RQ6,three-clocks,H9,hypotheses
+@see:V-RQ1,V-RQ2,V-RQ4,V-RQ5,V-RQ6,clock-lab,three-clocks,H9,hypotheses
 `;

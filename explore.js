@@ -69,7 +69,7 @@ function questionIndex(){
  return `<label class="find index-find">${icon('search')}<input type="search" dir="auto" id="filter-questions" aria-label="${prompt}" placeholder="${prompt}"></label>
  <div role="status" id="question-total"></div>
  <section class="indexed"><div class="index-head"><h2>${tr('پرسش‌های بنیادی|Fundamental questions')}</h2><button id="browse-chapters">${tr('سایر پرسش‌ها|Other questions')}${icon('down')}</button></div>${main}</section>
- ${relatedLinks('v-questions,v-proposals,paths')}
+ ${relatedLinks('v-questions,identity-tests,matter-result,v-proposals,paths')}
  <section class="indexed" id="other-questions" tabindex="-1"><h2>${tr('همهٔ پرسش‌های دیگر به تفکیک موضوع|All other questions by topic')}</h2>${rows}</section>`;
 }
 function mountQuestionIndex(){

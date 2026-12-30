@@ -28,15 +28,25 @@ function atlasCore(){
  return guideCore.map(([id,q])=>link(id,`<span>${tr(q)}</span>${icon('next')}`,'question-row')).join('')
 }
 const atlasGroups=[
+ ['آزمایش‌های میدان و ذره|Fields and particles','field-lab,perturb-lab,flavour-lab'],
+ ['آزمایش‌های زمان و بازیابی|Clocks and recovery','echo-lab,clock-lab'],
  ['آزمایش‌های تعاملی موج و فاز|Interactive waves and phases','sine-lab,phase-lab,mixing-lab,stillness,basics'],
  ['جهان سه نوسانگر و تجربه‌های پیشین|Three oscillators and earlier experiments','three-clocks,wave,wave-method,reversing,reversal-tests,snapshot-frames,travelling-clocks,cycle-memory,return-tests,time-order,trsi-audit'],
  ['آزمایش‌های ذهنی و مدل‌ها|Thought experiments and models','experiments,contraction,childhood,future-memory,frozen,identical,universes,reset,glass,particle,two-pouyas,atoms,proper-time,acoustics,photons,clock,models,snapshots,graph,dynamic,direction-records,research-note']
 ];
 function atlasArchive(){
  const paths=['vibration,priority,spacetime,spacetime-models,snapshot-frames,quantum-links','walking,moving-space,vector,worldline,vacuum,snapshots,models,approaches,graph,relations,expansion,universes,past,eternalism','death,acsr,transport,teleport,two-pouyas,continuity,learning,identity,engram,synthesis,legacy','research,assessment,directions,all-questions,v-questions,hypotheses,sources,timeline,source-of-truth'];
- return guideList('basics,symbols,lab,bridge')+guideHeading('هفت سؤال آغازین ارتعاش|Seven opening questions on oscillation')+seven()+paths.map((ids,i)=>guideHeading(['ارتعاش و فضازمان|Oscillations and spacetime','فضا، کیهان و مدل‌های جهان|Space, cosmology and models','ذهن، انتقال و هویت|Mind, transport and identity','شواهد و تاریخچه|Evidence and history'][i])+guideList(ids)).join('')
+ return guideList('matter-result,identity-tests,basics,symbols,lab,bridge,reading-path')+guideHeading('هفت سؤال آغازین ارتعاش|Seven opening questions on oscillation')+seven()+paths.map((ids,i)=>guideHeading(['ارتعاش و فضازمان|Oscillations and spacetime','فضا، کیهان و مدل‌های جهان|Space, cosmology and models','ذهن، انتقال و هویت|Mind, transport and identity','شواهد و تاریخچه|Evidence and history'][i])+guideList(ids)).join('')
 }
 const atlasSymbols=[
+ ['میدان و آزمایش‌های تازه|Field and laboratory notation',[
+ ['κ, β, cosh','در مدل Q-ball، کاپا مقیاس افت میدان و بتا ضریب جملهٔ توان شش است. کسینوس هذلولوی میانگین نمایی‌های با توان مثبت و منفی است.|In the Q-ball model κ sets the decay scale and β multiplies the sixth power. Hyperbolic cosine averages exponentials of opposite arguments.'],
+ ['∂, dx, dt, λ','مشتق جزئی با بقیهٔ متغیرهای مستقل ثابت، گام مکانی، گام زمانی و ضریب کشیدگی در آزمایش اختلال. λ در بحث نور طول موج است.|Partial differentiation holds other independent variables fixed. Grid spacing, time step and stretch factor in the perturbation lab follow. λ in optics means wavelength.'],
+ ['Ecore/E, Φ̇, Φ̈','سهم انرژیِ بازهٔ مرکزی از کل انرژی، مشتق اول و مشتق دوم میدان نسبت به زمان.|Fraction of energy in the central window, first and second time derivatives of the field.'],
+ ['νₑ, νμ, ντ, α, β','طعم‌های الکترونی، میونی و تاو. در آزمایش دو طعم، α و β دو طعم متفاوت‌اند.|Electron, muon and tau neutrinos. In the two-flavour lab α and β denote distinct flavours.'],
+ ['eV, GeV, Δm²','الکترون‌ولت واحد انرژی است. گیگاالکترون‌ولت یک میلیارد الکترون‌ولت است. اختلاف مربع جرم‌ها در واحدهای طبیعی با eV² بیان می‌شود.|An electronvolt is a unit of energy. A GeV is a billion eV. The squared mass splitting is expressed in eV² in natural units.'],
+ ['r, n, δt, M(t)','در ساعت‌ها r نسبت نرخ‌ها و n تعداد دورهای کامل است. در پژواک δt حاصل‌ضرب خطای نرخ در مدت و M احتمال بازیابی است.|For clocks r is a rate ratio and n counts full turns. In the echo δt is rate error times duration, and M the recovery probability.']]],
+ 
  ['مبانی و حرکت|Basics and motion',[
  ['q(t), x, y, z','مقدار تابع در لحظهٔ t یا مختصات فضایی. در sin x، متغیر x زاویه است.|A value at t or spatial coordinates. In sin x, x is an angle.'],
  ['A, R, T','دامنه، شعاع، دورهٔ تناوب بر حسب ثانیه. T در بازپخش گاهی طول ضبط است.|Amplitude, radius and period in seconds. T can also denote recording length.'],
@@ -71,11 +81,12 @@ function atlasTable(head,rows,cls=''){
  return `<div class="table atlas-table ${cls}" tabindex="0"><table><thead><tr>${cells(head,'th')}</tr></thead><tbody>${rows.map(row=>'<tr>'+cells(row,'td')+'</tr>').join('')}</tbody></table></div>`
 }
 function atlasFeature(key){
+ if(['result','invariants','priority','string','relations','flavours'].includes(key))return identityFigure(key);
  if(key==='map')return atlasMap(true);
  if(key==='archive')return atlasArchive();
  if(key==='matter'||key==='time')return branchLinks(+(key==='time'));
  if(key==='rqs')return vibrationStudy.map(([,q],i)=>link('V-RQ'+(i+1),`<bdi dir="ltr">V-RQ${i+1}</bdi><span>${tr(q)}</span>${icon('next')}`,'question-row vrq')).join('');
- if(key==='labs')return atlasGroups.map(([title,ids],i)=>guideHeading(title)+(i?'':atlasMapTools())+guideList(ids)).join('')+guideHeading('هفت پرسش و محاسبات|Seven questions and calculations')+seven();
+ if(key==='labs')return atlasGroups.map(([title,ids],i)=>guideHeading(title)+(i===2?atlasMapTools():'')+guideList(ids)).join('')+guideHeading('هفت پرسش و محاسبات|Seven questions and calculations')+seven();
  if(key==='symbols')return atlasSymbols.map(([heading,rows])=>guideHeading(heading)+atlasTable([tr('نماد|Symbol'),tr('معنا و کاربرد|Meaning and use')],rows.map(([s,t])=>['<bdi dir="ltr">'+s+'</bdi>',tr(t)]),'dictionary')).join('');
  if(key==='reverse')return atlasTable([tr('گام|Step'),'q(t)','q(−t)'],Array.from({length:9},(_,i)=>[i,fmt(Math.sin(i*Math.PI/4)),fmt(-Math.sin(i*Math.PI/4))]),'numeric');
  return experimentFrame(key)
@@ -90,4 +101,42 @@ function guideNav(p){
  if(p.id==='paths')return '';
  const parent={16:'matter',17:'time',18:'lab',19:'lab',20:'v-questions'}[p.group];
  return relatedLinks([parent,'paths','symbols'].filter(id=>id&&id!==p.id).join(','));
+}
+
+// Each entry ties a reading priority to its stable citation and a relevant article.
+const readingPriorities=[
+ ['62','charge','اختلاف فاز و جابه‌جایی بار محلی|Relative phase and local charge swapping'],
+ ['63','perturb-lab','رابطهٔ انرژی، بار و پایداری|Relating energy, charge and stability'],
+ ['61','matter-result','برانگیختگی‌های دارای بار مخالف|Excitations of opposite charges'],
+ ['73','particle-mixing','اندازه‌گیری اختلاط مزون‌های خنثی|Measuring neutral meson mixing'],
+ ['01','particle-modes','سهم مُد و قطبش در طیف ذرات|Modes and polarisation in the particle spectrum'],
+ ['71','stability','پایداری ماده از اتم تا حجم‌های بزرگ|Stability from atoms to bulk matter'],
+ ['29','relational-time','تحول شرطی نسبت به یک ساعت|Evolution conditioned on a clock'],
+ ['07','photon-study','نمایش آزمایشگاهی با دو فوتون|Two-photon illustration'],
+ ['54','clock-lab','ابهام چرخه‌های تکراری|Ambiguity across repeated cycles'],
+ ['68','phase-arrow','حافظه و جهت ترمودینامیکی|Memory and the thermodynamic arrow']
+];
+function priorityCards(){
+ return '<ol class="reading-order">'+readingPriorities.map(([ref,id,t],i)=>{
+  const [name,authors,href]=references[ref];
+  return `<li><b>${pad(i+1)}</b><div>${ext(href,`<bdi dir="ltr">[${ref}] ${name}</bdi> ${icon('external')}`)}<small dir="ltr">${authors}</small>${link(id,tr(t)+' '+icon('arrow'))}</div></li>`
+ }).join('')+'</ol>'
+}
+function conceptSteps(rows){
+ return '<div class="concept-chain">'+rows.map(row=>'<div>'+row.map(x=>'<span>'+tr(x)+'</span>').join('')+'</div>').join('')+'</div>'
+}
+function identityFigure(key){
+ if(key==='priority')return priorityCards();
+ if(key==='result')return link('matter-result',`<div><small>${tr('نتیجهٔ مدل میدان مختلط|Complex field result')}</small><strong>${tr(page('matter-result').title)} ${icon('arrow')}</strong></div><bdi dir="ltr">ω → −ω<br>Q → −Q</bdi>`,'result-focus');
+ if(key==='invariants')return `<div class="invariants">${[['ω → −ω','جهت چرخش عوض می‌شود|Rotation reverses'],['E → E','انرژی ثابت می‌ماند|Energy stays fixed'],['|Φ|² → |Φ|²','اندازه در هر نقطه حفظ می‌شود|Magnitude stays fixed everywhere'],['Q → −Q','علامت بار برمی‌گردد|Charge changes sign']].map(([f,t])=>`<div><bdi dir="ltr">${f}</bdi><span>${tr(t)}</span></div>`).join('')}</div>`+guideList('field-lab,identity-tests');
+ if(key==='string')return conceptSteps([['ریسمان بنیادی|Fundamental string'],['مُد ارتعاشی|Mode','شرایط مرزی|Boundary conditions','هندسه و تقارن|Geometry and symmetry'],['حالت کوانتومی مجاز|Allowed quantum state'],['جرم|Mass','اسپین|Spin','بار و برهم‌کنش|Charges and interactions'],['مشخصات گونهٔ ذره|Particle species labels']]);
+ if(key==='relations')return '<div class="time-paths">'+conceptSteps([['زمان به عنوان ورودی|Time as input'],['تغییر و نوسان|Change and oscillation'],['تعریف فرکانس|Define frequency'],['اندازه‌گیری زمان با ساعت|Measure elapsed time']])+conceptSteps([['درجات آزادی|Degrees of freedom'],['روابط و هم‌بستگی‌ها|Relations and correlations'],['انتخاب ساعت داخلی|Choose internal clock'],['توصیف تحول نسبی|Describe relational evolution']])+'</div>';
+ if(key==='flavours'){
+  const nodes=[[240,44,'νₑ','الکترونی|Electron'],[94,180,'νμ','میونی|Muon'],[386,180,'ντ','تاو|Tau']];
+  const edges=[[0,1],[0,2],[1,2]].map(([a,b])=>{
+   const [x,y]=nodes[a],[u,v]=nodes[b],angle=Math.atan2(v-y,u-x)*180/Math.PI,d=Math.hypot(v-y,u-x);
+   return `<g transform="translate(${x},${y})rotate(${angle})" fill="none" stroke="var(--faint)" stroke-width="2"><path d="M43 0 H${d-43} M53 -6 L43 0 L53 6 M${d-53} -6 L${d-43} 0 L${d-53} 6"/></g>`
+  }).join('');
+  return labSvg(tr('سه طعم و امکان گذار بین هر جفت|Three flavours and possible transitions between pairs'),edges+nodes.map(([x,y,s,t],i)=>`<circle cx="${x}" cy="${y}" r="36" fill="var(--surface)" stroke="${palette[i]}" stroke-width="2"/><text text-anchor="middle" x="${x}" y="${y+8}" fill="${palette[i]}" style="font:26px serif">${s}</text><text text-anchor="middle" x="${x}" y="${y+60}" fill="var(--text)" style="font:19px Vazirmatn,sans-serif">${tr(t)}</text>`).join(''),480,255)
+ }
 }

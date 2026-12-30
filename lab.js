@@ -95,6 +95,7 @@ function sineTrial(s){
 }
 function renderTrial(key,s){
  const {sin,cos,abs}=Math,angle=rad(s.angle||0);
+ if(['field','perturb','flavour','echo','relative'].includes(key))return fieldLab(key,s);
  if(key==='sine')return sineTrial(s);
  if(key==='standing')return chart('دو موج و مجموع آن‌ها|Two waves and their sum',[x=>sin(x-angle),x=>sin(x+angle),x=>2*sin(x)*cos(angle)],null,['→','←','Σ'],'rad',2)+`<p class="trial-note">${tr('گره‌های ثابت در صفر، π و ۲π قرار دارند.|Fixed nodes occur at 0, π and 2π.')}</p>`;
  if(key==='circle'||key==='pair')return `<div class="${key==='circle'?'solo':''}">${phasors(angle,74,key==='pair')}</div>`+atlasTable(['θ','cos θ','sin θ'],(key==='circle'?[1]:[1,-1]).map(d=>[fmt(d*s.angle)+'°',fmt(cos(angle)),fmt(d*sin(angle))]),'numeric');

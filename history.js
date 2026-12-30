@@ -149,3 +149,9 @@ episode('T27','2026-12-31','تفکیک ماهیت ذره از جهت زمان|Se
  ['p','','پویا سؤال اصلی را به ماهیت خود ذره معطوف کرد، سه حاصل‌ضرب سینوسی را برای مقایسه مطرح کرد و دو شاخهٔ مستقل و مرتبط ماده و زمان را پذیرفت.|Pouya centred the inquiry on particle identity, posed the three sine products and approved two connected but independent paths for matter and time.'],
  ['a','','دستیار شش پرسش پژوهشی نخست، آزمایش سه ساعت و مقایسهٔ میدان مختلط را پیشنهاد کرد. V-RQ7 صورت پژوهشی پرسش اصلی پویاست. سه آزمون P1 تا P3 پیشنهادهای جداگانه‌اند.|The assistant proposed the first six questions, the three-clock experiment and the complex-field comparison. V-RQ7 formulates Pouya’s primary question. P1–P3 are separate test proposals.']
 ],'paths matter time lab v-questions v-proposals');
+
+episode('T28','2026-12-31','مقایسهٔ دو جهت در میدان مختلط|Comparing orientations in a complex field',[
+ ['p','','پویا خواست نتیجهٔ انرژی یکسان و بار مخالف با پرسش بنیادی دربارهٔ تمایز ماده و پادماده پیوند بخورد. او بر تفاوت تغییر طعم و تغییر محتوای ذره‌ای تأکید کرد.|Pouya asked to link the equal-energy, opposite-charge result to the matter–antimatter question. He highlighted changes of flavour and particle content.'],
+ ['a','','دستیار برای آزمون عددی، مدل یک‌بعدی میدان اسکالر را انتخاب کرد. شبیه‌سازی پیشنهادی با تغییر پهنا، بار اولیه را حفظ می‌کند.|The assistant selected a one-dimensional scalar model for numerical study. The proposed width perturbation preserves initial charge.'],
+ ['r','','پرسش‌های فرعی V-RQ7 و مسیر ده منبع در کنار آزمایش‌های میدان، اختلال، نوترینو، پژواک و ساعت‌های رابطه‌ای قرار گرفتند.|V-RQ7 subquestions and a ten-source reading path accompany field, perturbation, neutrino, echo and relational clock labs.']
+],'matter-result identity-tests field-lab perturb-lab flavour-lab echo-lab clock-lab reading-path');

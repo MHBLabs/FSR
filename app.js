@@ -76,7 +76,7 @@ function home(){
  <h1>${tr('ساختارهای بنیادی <em>واقعیت</em>|Fundamental Structures <em>of Reality</em>')}</h1>
  <p>${tr('از یک قدم ساده تا ماهیت ماده، زمان و هویت|From a single step to the nature of matter, time and identity')}</p>
  <div class="journal-launch">${link('timeline',icon('history')+tr('خط زمانی ایده‌ها|Timeline of ideas'))}${link('source-of-truth',icon('book')+tr('سند مرجع پژوهش|Research record'))}</div></div></div></div>
- <section class="wrap start">${atlasMap()}<div class="sectionbar"><h2>${tr('یازده پرسش آغازین|Eleven opening questions')}</h2><i></i>
+ <section class="wrap start">${atlasMap()}${identityFigure('result')}<div class="sectionbar"><h2>${tr('یازده پرسش آغازین|Eleven opening questions')}</h2><i></i>
  <div class="switch">${btn('grid','grid',tr('نمای شبکه‌ای|Grid view'),view==='grid'?'chosen':'')}${btn('list','list',tr('نمای فهرست|List view'),view==='list'?'chosen':'')}</div></div>
  <div class="questions ${view}">${cards()}</div>
  <div class="sectionbar inquiry-bar"><h2>${tr('پرسش‌های بنیادی|Fundamental questions')}</h2><i></i>${link('all-questions',tr('همهٔ پرسش‌ها|All questions')+' '+icon('arrow'),'index-link')}</div>
@@ -113,8 +113,8 @@ function blocks(p){
  return out+(table?'</tbody></table></div>':'')
 }
 const sourceGroups=[
- ['ماده و هویت ذرات|Matter and particle identity','59 01 61 62 63 64 65 14 66 67 73 70 71'],
- ['موج، فاز و جهت زمان|Waves, phase and time','49 60 55 72 69 68 19 29 07 52 54'],
+ ['ماده و هویت ذرات|Matter and particle identity','74 59 01 61 62 63 76 64 65 75 14 66 77 67 73 70 71 78 79'],
+ ['موج، فاز و جهت زمان|Waves, phase and time','49 60 55 72 69 24 68 19 29 07 52 54 80'],
  ['حرکت و فضا|Space & motion','14 15 37 40 45'],
  ['زمان|Time','07 19 20 22 23 24 28 29 30 42'],
  ['کیهان|Cosmos','10 25 26 27 35 36 41 43 44'],
@@ -137,7 +137,7 @@ function special(key){
  if(key==='trsi-origin'||key==='audit-links')return trsiLinks(key);
  if(key.endsWith('-flow')&&Object.hasOwn(reversalFlows,key))return reversalFlow(key);
  if(key==='question-index')return questionIndex();
- if(key==='paper-guide')return relatedLinks('matter,time,v-questions,lab')+readingGuide();
+ if(key==='paper-guide')return relatedLinks('reading-path,matter,time,v-questions,lab')+readingGuide();
  if(key.startsWith('study-'))return studyHeading(+key.slice(6));
  if(key==='model-link')return link('models',tr('مقایسهٔ سه مدل اسنپ‌شات|Compare three snapshot models')+' '+icon('arrow'),'jumplink');
  if(key==='core')return `<blockquote class="big">${tr(coreQuestion)}</blockquote>`;
@@ -147,8 +147,8 @@ function special(key){
  if(key==='wave')return waveLab();
  if(key==='branch')return memoryExperiment();
  if(key==='framework')return framework();
- if(key==='refs')return `${relatedLinks('source-of-truth,timeline,research,all-questions,v-questions,paths')}${link('research-note',tr(page('research-note').title)+' '+icon('arrow'),'jumplink')}${documentLinks()}
- <p>${tr('شماره‌های ۱ تا ۳۶ به کتاب‌نامهٔ اولیه برمی‌گردند. منابع استفاده‌شده را با شمارهٔ ثابت فهرست کرده‌ایم. مدخل‌های ۵۹ تا ۷۳ به دو شاخهٔ ماده و زمان افزوده شده‌اند.|Numbers 1–36 come from the original bibliography. Cited sources retain their IDs. Entries 59–73 supplement the matter and time paths.')}</p>
+ if(key==='refs')return `${relatedLinks('reading-path,matter-result,source-of-truth,timeline,research,all-questions,v-questions,paths')}${link('research-note',tr(page('research-note').title)+' '+icon('arrow'),'jumplink')}${documentLinks()}
+ <p>${tr('شماره‌های ۱ تا ۳۶ به کتاب‌نامهٔ اولیه برمی‌گردند. منابع استفاده‌شده را با شمارهٔ ثابت فهرست کرده‌ایم. مدخل‌های ۵۹ تا ۸۰ به دو شاخهٔ ماده و زمان افزوده شده‌اند.|Numbers 1–36 come from the original bibliography. Cited sources retain their IDs. Entries 59–80 supplement the matter and time paths.')}</p>
  <div class="choices sources">${sourceGroups.map(([t],i)=>`<button data-group="${i}" aria-pressed="${i===0}">${tr(t)}</button>`).join('')}</div>
  <div class="refs" dir="ltr">${sourceLinks(0)}</div>`;
  if(key==='paper')return ext(references['07'][2],references['07'][0]+' '+icon('external'),'paper');
@@ -215,7 +215,7 @@ function searchList(q){
  const recordTerms='سند مرجع پژوهش Research source of truth TRSI '+JSON.stringify(researchSections);
  const ranked=pages.map((p,i)=>{
   const terms={trsi:'TRSI H01 H02 H03 H04 H05 H06 H07 H08 H15 RQ04 RQ05 RQ10 '+JSON.stringify(reversalLineage),timeline:'خط زمان گاه شمار تاریخچه chronology provenance', 'source-of-truth':recordTerms,models:'ابدیت گرایی جهان بلوکی Block Universe Eternalism',snapshots:'مکعب اسنپ شات snapshot',graph:'گراف graph',clock:'ساعت درونی internal clock',photons:'پیج ووترز Page Wootters quantum entanglement',reset:'حافظه memory',universes:'expansion hubble هابل ایستا',identity:'ACSR', 'two-pouyas':'teleportation پارفیت Parfit'};
-  const extra=(p.id==='symbols'?JSON.stringify(atlasSymbols):'')+(p.id==='directions'?frameworkQuestion+frameworkCaption:p.id==='experiments'?JSON.stringify(thoughtCases):p.id==='research-note'?'Time-and-Identity Time-References 36 18 Zotero PDF BibTeX':'')+studyKeywords(p.id)+(terms[p.id]||'')+questions.filter(a=>a[0]===p.id).flat().join(' ')+(p.id==='question'?coreQuestion:'')+(p.id==='sources'?JSON.stringify(references):'');
+  const extra=(p.id==='reading-path'?readingPriorities.map(([ref])=>references[ref].join(' ')).join(' '):'')+(p.id==='symbols'?JSON.stringify(atlasSymbols):'')+(p.id==='directions'?frameworkQuestion+frameworkCaption:p.id==='experiments'?JSON.stringify(thoughtCases):p.id==='research-note'?'Time-and-Identity Time-References 36 18 Zotero PDF BibTeX':'')+studyKeywords(p.id)+(terms[p.id]||'')+questions.filter(a=>a[0]===p.id).flat().join(' ')+(p.id==='question'?coreQuestion:'')+(p.id==='sources'?JSON.stringify(references):'');
   const priority=norm(p.title+p.id).includes(v)?2:norm(p.lines.join(' ')+chapters[p.group]+extra).includes(v)?1:0;
   return {p,i,priority}
  }).filter(r=>r.priority).sort((a,b)=>b.priority-a.priority);

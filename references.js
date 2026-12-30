@@ -258,3 +258,13 @@ Object.assign(references,{
  72:['Time Reversal · antiunitary operators','Robert G. Littlejohn · UC Berkeley, 2021','https://bohr.physics.berkeley.edu/classes/221/notes/timerev.pdf#page=4'],
  73:['Mixing and CP violation in charm decays at LHCb','LHCb · arXiv 2021','https://arxiv.org/abs/2110.01018']
 });
+
+Object.assign(references,{
+ 74:['The Standard Model','CERN','https://home.cern/science/physics/standard-model/'],
+ 75:['Driven coherent oscillations of a single electron spin in a quantum dot','F. H. L. Koppens et al. · Nature, 2006','https://www.nature.com/articles/nature05065'],
+ 76:['Q-balls, Integrability and Duality','Peter Bowcock, David Foster & Paul Sutcliffe · Eqs. 2.8–2.17, 2009','https://arxiv.org/pdf/0809.3895#page=5'],
+ 77:['Experimental results on neutrino oscillations','U. Dore & D. Orestano · Reports on Progress in Physics, 2008','https://arxiv.org/pdf/0811.1194#page=10'],
+ 78:['DOE Explains...The Strong Force','U.S. Department of Energy','https://www.energy.gov/science/doe-explainsthe-strong-force'],
+ 79:['DOE Explains...Nuclei','U.S. Department of Energy','https://www.energy.gov/science/doe-explainsnuclei'],
+ 80:['Observation of Time Reversal Violation in the B0 Meson System','BABAR Collaboration · 2012','https://arxiv.org/abs/1207.5832']
+});

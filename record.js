@@ -1,6 +1,6 @@
 'use strict';
 // A single bilingual record drives the web view and the Markdown export.
-const recordVersion='1.2', recordDate='2026-12-31';
+const recordVersion='1.3', recordDate='2026-12-31';
 const coverage='این مرور بر پایهٔ گفت‌وگوهای بازیابی‌شده، یادداشت پژوهش و تاریخچهٔ دو مخزن است. پوشش کل بایگانی قابل تأیید نیست. انتساب‌ها نقش افراد در همین گفت‌وگوها را نشان می‌دهند و ادعای تقدم علمی ندارند.|Based on retrieved conversations, the research note and two repository histories. Complete archive coverage could not be verified. Attributions describe contributions to these discussions and make no claim of scientific priority.';
 const researchOrigin = {
  H1:['T06','حدس پویا دربارهٔ انبساط، سپس نقد ضرورت آن با مدل ایستا|Pouya’s expansion conjecture, then the static-model objection'],
@@ -71,4 +71,11 @@ researchSections.push(['دو شاخهٔ ماده و زمان|Matter and time pat
  ['شواهد و حدود آن‌ها|Evidence and limits','تبدیل بسامد نور، نوسان طعم و اختلاط مزون سه پدیدهٔ متمایزند. پایداری ماده به بررسی جداگانه نیاز دارد. [59] [65] [66] [67] [73] [70] [71]|Frequency conversion, flavour oscillations and meson mixing are distinct. Material stability requires a separate analysis. [59] [65] [66] [67] [73] [70] [71]','particle-modes particle-mixing stability'],
  ['آزمایش‌ها و روش|Experiments and method','آزمایشگاه خروجی محاسباتی مدل‌ها را نشان می‌دهد. تقارن سیگنال، وارونگی دینامیکی، بازیابی و نقش حافظه آزمون‌های جدا دارند. [60] [68] [69] [72]|The laboratory shows calculated outputs. Signal symmetry, dynamical reversal, recovery and memory require different tests. [60] [68] [69] [72]','lab symbols v-proposals'],
  ...vibrationStudy.map(([name,q],i)=>[name,q,'V-RQ'+(i+1)+' v-questions'])
+]]);
+
+researchSections.push(['تمایز ماده و پادماده|Matter and antimatter',[
+ ['سؤال بنیادی|Fundamental question',guideCore[6][1],'T28 matter-result charge V-RQ7'],
+ ['اعداد کوانتومی و جهت داخلی|Quantum numbers and orientation',guideCore[8][1],'identity-tests v-proposals'],
+ ['دامنهٔ نتیجه|Scope of the result','چرخش مزدوج در میدان اسکالر دو پیکربندی با انرژی یکسان و بار مخالف می‌دهد. تبدیل بین آن‌ها به مسیر فیزیکی سازگار با بقا نیاز دارد. [61] [76] منشأ پادماده از این محاسبه نتیجه نمی‌شود. [64]|Conjugate rotations give equal-energy, opposite-charge scalar configurations. A conversion requires a physical channel consistent with conservation. [61] [76] The calculation does not explain the origin of antimatter. [64]','field-lab perturb-lab reading-path'],
+ ['شواهد مستقل|Independent evidence','فیزیک ذرات، کنترل اسپین، نوسان نوترینو و تقارن زمان پرسش‌های تجربی متفاوتی دارند. [74] [75] [77] [80] بستگی کوارک‌ها و هسته‌ها نیز از پایداری مدل میدان جداست. [78] [79]|Particle physics, spin control, neutrino mixing and time symmetry have distinct empirical tests. [74] [75] [77] Quark and nuclear binding are separate from field stability. [78] [79]','particle-mixing flavour-lab phase-arrow stability echo-lab clock-lab']
 ]]);

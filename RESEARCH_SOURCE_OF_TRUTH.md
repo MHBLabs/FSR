@@ -2,7 +2,7 @@
 
 **Fundamental Structures of Reality · Research Source of Truth**
 
-نسخهٔ 1.2 · تاریخ مبنا 2026-12-31 · زمان‌ها به وقت تهران (UTC+03:30)
+نسخهٔ 1.3 · تاریخ مبنا 2026-12-31 · زمان‌ها به وقت تهران (UTC+03:30)
 
 [سند مرجع پژوهش FSR](https://mhblabs.github.io/FSR/?lang=fa#source-of-truth) · [خط زمانی ایده‌های FSR](https://mhblabs.github.io/FSR/?lang=fa#timeline) · [فرضیه‌ها و گزاره‌های پژوهش](https://mhblabs.github.io/FSR/?lang=fa#hypotheses) · [English edition](https://mhblabs.github.io/FSR/?lang=en#source-of-truth)
 
@@ -26,6 +26,7 @@
 - [نتایج، محدودیت‌ها و آزمون‌های بعدی](https://mhblabs.github.io/FSR/?lang=fa#source-of-truth/6)
 - [منشأ، اصلاحات و نگهداری سند](https://mhblabs.github.io/FSR/?lang=fa#source-of-truth/7)
 - [دو شاخهٔ ماده و زمان](https://mhblabs.github.io/FSR/?lang=fa#source-of-truth/8)
+- [تمایز ماده و پادماده](https://mhblabs.github.io/FSR/?lang=fa#source-of-truth/9)
 - [نمایهٔ زمانی و منشأ ایده‌ها](#provenance)
 - [منابع علمی مورد استناد](#references)
 
@@ -423,6 +424,32 @@ V-H1 تا V-H4 به‌ترتیب تقدم زمان، تقدم تغییر، وا�
 
 [V-RQ7 · هویت ذره](https://mhblabs.github.io/FSR/?lang=fa#V-RQ7) · [پرسش‌های پژوهشی ارتعاش و هویت](https://mhblabs.github.io/FSR/?lang=fa#v-questions)
 
+## 9 · تمایز ماده و پادماده
+
+### سؤال بنیادی
+
+اگر دو ساختار از نظر انرژی، جرم، دامنه، اندازهٔ فرکانس و توزیع فضایی کاملاً یکسان باشند و تنها تفاوت آن‌ها جهت تحول داخلی‌شان باشد، آیا همین تفاوت می‌تواند منشأ تمایز ماده و پادماده باشد؟
+
+[T28](https://mhblabs.github.io/FSR/?lang=fa#timeline/T28) · [انرژی یکسان، بار مخالف](https://mhblabs.github.io/FSR/?lang=fa#matter-result) · [بار و پادماده در میدان مختلط](https://mhblabs.github.io/FSR/?lang=fa#charge) · [V-RQ7 · هویت ذره](https://mhblabs.github.io/FSR/?lang=fa#V-RQ7)
+
+### اعداد کوانتومی و جهت داخلی
+
+آیا بعضی ویژگی‌هایی که در فیزیک ذرات به‌عنوان بار یا اعداد کوانتومی می‌شناسیم، می‌توانند از جهت‌گیری دینامیکی درجات آزادی بنیادی‌تر ناشی شوند؟
+
+[آزمون‌های هویت ذره](https://mhblabs.github.io/FSR/?lang=fa#identity-tests) · [فرضیه‌های پیشنهادی و معیار رد](https://mhblabs.github.io/FSR/?lang=fa#v-proposals)
+
+### دامنهٔ نتیجه
+
+چرخش مزدوج در میدان اسکالر دو پیکربندی با انرژی یکسان و بار مخالف می‌دهد. تبدیل بین آن‌ها به مسیر فیزیکی سازگار با بقا نیاز دارد. [منبع 61](https://mcgreevy.physics.ucsd.edu/w19/2019-215B-lectures.pdf#page=33) [منبع 76](https://arxiv.org/pdf/0809.3895#page=5) منشأ پادماده از این محاسبه نتیجه نمی‌شود. [منبع 64](https://www.damtp.cam.ac.uk/user/tong/sm/standardmodel1.pdf#page=47)
+
+[میدان مختلط و بار Q-ball](https://mhblabs.github.io/FSR/?lang=fa#field-lab) · [پاسخ میدان به اختلال](https://mhblabs.github.io/FSR/?lang=fa#perturb-lab) · [ده منبع برای مطالعهٔ مرحله‌ای](https://mhblabs.github.io/FSR/?lang=fa#reading-path)
+
+### شواهد مستقل
+
+فیزیک ذرات، کنترل اسپین، نوسان نوترینو و تقارن زمان پرسش‌های تجربی متفاوتی دارند. [منبع 74](https://home.cern/science/physics/standard-model/) [منبع 75](https://www.nature.com/articles/nature05065) [منبع 77](https://arxiv.org/pdf/0811.1194#page=10) [منبع 80](https://arxiv.org/abs/1207.5832) بستگی کوارک‌ها و هسته‌ها نیز از پایداری مدل میدان جداست. [منبع 78](https://www.energy.gov/science/doe-explainsthe-strong-force) [منبع 79](https://www.energy.gov/science/doe-explainsnuclei)
+
+[چه زمانی هویت آشکارشده تغییر می‌کند؟](https://mhblabs.github.io/FSR/?lang=fa#particle-mixing) · [آزمایش نوسان دو طعم نوترینو](https://mhblabs.github.io/FSR/?lang=fa#flavour-lab) · [جهت فاز و پیکان زمان](https://mhblabs.github.io/FSR/?lang=fa#phase-arrow) · [پایداری ماده در برابر اختلال](https://mhblabs.github.io/FSR/?lang=fa#stability) · [پژواک کوانتومی و خطای بازگشت](https://mhblabs.github.io/FSR/?lang=fa#echo-lab) · [خواندن یک ساعت از روی ساعت دیگر](https://mhblabs.github.io/FSR/?lang=fa#clock-lab)
+
 <a id="provenance"></a>
 
 ## نمایهٔ زمانی و منشأ ایده‌ها
@@ -458,6 +485,7 @@ V-H1 تا V-H4 به‌ترتیب تقدم زمان، تقدم تغییر، وا�
 | [T25](https://mhblabs.github.io/FSR/?lang=fa#timeline/T25) | 2026-12-29 | درخواست ثبت منشأ ایده‌ها و سند مرجع | پویا | [سند مرجع پژوهش FSR](https://mhblabs.github.io/FSR/?lang=fa#source-of-truth) |
 | [T26](https://mhblabs.github.io/FSR/?lang=fa#timeline/T26) | 2026-12-29 | بازخوانی وارونگی و هویت رخداد | پویا، دستیار (ChatGPT)، سند و مخزن | [Reversing به چه معناست؟](https://mhblabs.github.io/FSR/?lang=fa#reversing) · [از وارونگی مسیر تا هویت زمانی](https://mhblabs.github.io/FSR/?lang=fa#trsi) |
 | [T27](https://mhblabs.github.io/FSR/?lang=fa#timeline/T27) | 2026-12-31 | تفکیک ماهیت ذره از جهت زمان | پویا، دستیار (ChatGPT) | [نقشهٔ پژوهش FSR](https://mhblabs.github.io/FSR/?lang=fa#paths) · [ماهیت بنیادی ماده](https://mhblabs.github.io/FSR/?lang=fa#matter) |
+| [T28](https://mhblabs.github.io/FSR/?lang=fa#timeline/T28) | 2026-12-31 | مقایسهٔ دو جهت در میدان مختلط | پویا، دستیار (ChatGPT)، سند و مخزن | [انرژی یکسان، بار مخالف](https://mhblabs.github.io/FSR/?lang=fa#matter-result) · [آزمون‌های هویت ذره](https://mhblabs.github.io/FSR/?lang=fa#identity-tests) |
 
 <a id="references"></a>
 
@@ -503,6 +531,13 @@ V-H1 تا V-H4 به‌ترتیب تقدم زمان، تقدم تغییر، وا�
 - 71 · [The stability of matter](https://doi.org/10.1103/RevModPhys.48.553) · Elliott H. Lieb · Reviews of Modern Physics 48, 553 (1976)
 - 72 · [Time Reversal · antiunitary operators](https://bohr.physics.berkeley.edu/classes/221/notes/timerev.pdf#page=4) · Robert G. Littlejohn · UC Berkeley, 2021
 - 73 · [Mixing and CP violation in charm decays at LHCb](https://arxiv.org/abs/2110.01018) · LHCb · arXiv 2021
+- 74 · [The Standard Model](https://home.cern/science/physics/standard-model/) · CERN
+- 75 · [Driven coherent oscillations of a single electron spin in a quantum dot](https://www.nature.com/articles/nature05065) · F. H. L. Koppens et al. · Nature, 2006
+- 76 · [Q-balls, Integrability and Duality](https://arxiv.org/pdf/0809.3895#page=5) · Peter Bowcock, David Foster & Paul Sutcliffe · Eqs. 2.8–2.17, 2009
+- 77 · [Experimental results on neutrino oscillations](https://arxiv.org/pdf/0811.1194#page=10) · U. Dore & D. Orestano · Reports on Progress in Physics, 2008
+- 78 · [DOE Explains...The Strong Force](https://www.energy.gov/science/doe-explainsthe-strong-force) · U.S. Department of Energy
+- 79 · [DOE Explains...Nuclei](https://www.energy.gov/science/doe-explainsnuclei) · U.S. Department of Energy
+- 80 · [Observation of Time Reversal Violation in the B0 Meson System](https://arxiv.org/abs/1207.5832) · BABAR Collaboration · 2012
 
 ## بازتولید سند
 
