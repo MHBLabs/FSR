@@ -15,7 +15,8 @@ const chapters = [
 'تحقیقات و شواهد|Research and evidence',
 'چارچوب پژوهش|Research framework',
 'تاریخچه و سند مرجع|Timeline and research record',
-'وارونگی و هویت زمانی|Reversal and temporal identity'
+'وارونگی و هویت زمانی|Reversal and temporal identity',
+...guideChapters
 ];
 const questions = [
 ['walking','وقتی در فضا حرکت می‌کنیم، از میان چه چیزهایی عبور می‌کنیم؟|What do we pass through as we move through space?','فیزیک ذرات و نظریه میدان کوانتومی|Particle physics and quantum field theory'],
@@ -567,6 +568,7 @@ ${inquiry}
 #۳ · کشف زمان در یک جهان شبیه‌سازی‌شده|3 · Discovering time in a simulated universe
 آیا یک عامل هوشمند بدون دسترسی به ساعت، خودش مفهوم زمان را کشف می‌کند؟ شمارهٔ گام و زمان‌مهر را از ورودی حذف کن. تخمین ترتیب رویدادها و مدت را با نوسانگر، حافظه یا هر دو بیازما. شمارنده فقط برای ارزیابی خارج از عامل باقی بماند.|Can an intelligent agent discover time without access to a clock? Hide step numbers and timestamps. Test event order and duration estimates using an oscillator, memory or both. Keep a counter outside the agent for scoring only.
 @see:clock,acsr,H14,cycle-memory,research,assessment
+@see:paths,v-questions,v-proposals
 ::hypotheses 12 فرضیه‌ها و گزاره‌های پژوهش|Hypotheses and research propositions
 @hyp
 ::sources 12 منابع و یادداشت‌های پژوهش|Sources and research notes
@@ -576,4 +578,8 @@ ${inquiry}
 ::source-of-truth 13 سند مرجع پژوهش FSR|FSR research source of truth
 @source-of-truth
 ${reversalText}
+${guideText}
+${timeGuide}
+${waveGuide}
+${labGuide}
 `;

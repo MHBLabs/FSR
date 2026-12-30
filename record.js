@@ -1,6 +1,6 @@
 'use strict';
 // A single bilingual record drives the web view and the Markdown export.
-const recordVersion='1.1', recordDate='2026-12-29';
+const recordVersion='1.2', recordDate='2026-12-31';
 const coverage='این مرور بر پایهٔ گفت‌وگوهای بازیابی‌شده، یادداشت پژوهش و تاریخچهٔ دو مخزن است. پوشش کل بایگانی قابل تأیید نیست. انتساب‌ها نقش افراد در همین گفت‌وگوها را نشان می‌دهند و ادعای تقدم علمی ندارند.|Based on retrieved conversations, the research note and two repository histories. Complete archive coverage could not be verified. Attributions describe contributions to these discussions and make no claim of scientific priority.';
 const researchOrigin = {
  H1:['T06','حدس پویا دربارهٔ انبساط، سپس نقد ضرورت آن با مدل ایستا|Pouya’s expansion conjecture, then the static-model objection'],
@@ -63,3 +63,12 @@ const researchSections=[
  ]]
 ];
 
+
+researchSections.push(['دو شاخهٔ ماده و زمان|Matter and time paths',[
+ ['پرسش اصلی ماده|Main matter question',guideCore[0][1],'T27 matter V-RQ7'],
+ ['پرسش تحول زمانی|Evolution question',guideCore[1][1],'T27 time phase-arrow'],
+ ['نقطهٔ اتصال|Shared comparison','در هر مدل کمیت ثابت و کمیت متمایزکننده را جدا می‌سنجیم. تغییر علامت بار در دو پاسخ مزدوج دلیل وجود مسیر تبدیل الکترون به پوزیترون نیست. [61] [62] [63] [64]|In each model compare an invariant to a discriminant. Opposite charges in conjugate solutions do not establish an electron-to-positron conversion channel. [61] [62] [63] [64]','paths charge bridge'],
+ ['شواهد و حدود آن‌ها|Evidence and limits','تبدیل بسامد نور، نوسان طعم و اختلاط مزون سه پدیدهٔ متمایزند. پایداری ماده به بررسی جداگانه نیاز دارد. [59] [65] [66] [67] [73] [70] [71]|Frequency conversion, flavour oscillations and meson mixing are distinct. Material stability requires a separate analysis. [59] [65] [66] [67] [73] [70] [71]','particle-modes particle-mixing stability'],
+ ['آزمایش‌ها و روش|Experiments and method','آزمایشگاه خروجی محاسباتی مدل‌ها را نشان می‌دهد. تقارن سیگنال، وارونگی دینامیکی، بازیابی و نقش حافظه آزمون‌های جدا دارند. [60] [68] [69] [72]|The laboratory shows calculated outputs. Signal symmetry, dynamical reversal, recovery and memory require different tests. [60] [68] [69] [72]','lab symbols v-proposals'],
+ ...vibrationStudy.map(([name,q],i)=>[name,q,'V-RQ'+(i+1)+' v-questions'])
+]]);

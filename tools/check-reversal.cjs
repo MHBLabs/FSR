@@ -3,7 +3,7 @@
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
 const assert=require('node:assert/strict');
 const source=name=>fs.readFileSync(path.resolve(__dirname,'..',name+'.js'),'utf8');
-const code=['inquiry','reversal','reversal-lab','corpus','hypotheses','research','explore'].map(source).join('\n');
+const code=['inquiry','reversal','reversal-lab','guide','corpus','hypotheses','research','explore'].map(source).join('\n');
 const execute=vm.createContext({});
 vm.runInContext(code+`
 const pages=manuscript.trim().split(/^::/m).filter(Boolean).map(block=>{

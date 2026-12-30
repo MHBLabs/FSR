@@ -143,3 +143,9 @@ episode('T26',launch,'بازخوانی وارونگی و هویت رخداد|Rev
  ['a','','دستیار صورت دقیق‌تر را در H9 نگه داشت و میان پرسش‌های مادر و آزمون‌های TRSI پیوند برقرار کرد.|The assistant retained the refined parent proposition under H9 and cross-linked the TRSI tests.'],
  ['r','','بازاجرای نوسانگر و آزمون‌های تکمیلی ناظر، ساعت و ورود دوباره در مخزن TRSI ثبت شده‌اند. مسئلهٔ هویت رخداد باز مانده است.|The TRSI repository records oscillator replication and new observer, clock and reentry controls. Event identity remains open.']
 ],'reversing trsi event-identity trsi-audit H9','trsiLineage trsiReview');
+
+recordDays['2026-12-31']='۳۱ دسامبر|31 Dec';
+episode('T27','2026-12-31','تفکیک ماهیت ذره از جهت زمان|Separating particle identity from time direction',[
+ ['p','','پویا سؤال اصلی را به ماهیت خود ذره معطوف کرد، سه حاصل‌ضرب سینوسی را برای مقایسه مطرح کرد و دو شاخهٔ مستقل و مرتبط ماده و زمان را پذیرفت.|Pouya centred the inquiry on particle identity, posed the three sine products and approved two connected but independent paths for matter and time.'],
+ ['a','','دستیار شش پرسش پژوهشی نخست، آزمایش سه ساعت و مقایسهٔ میدان مختلط را پیشنهاد کرد. V-RQ7 صورت پژوهشی پرسش اصلی پویاست. سه آزمون P1 تا P3 پیشنهادهای جداگانه‌اند.|The assistant proposed the first six questions, the three-clock experiment and the complex-field comparison. V-RQ7 formulates Pouya’s primary question. P1–P3 are separate test proposals.']
+],'paths matter time lab v-questions v-proposals');

@@ -139,7 +139,10 @@ function registry(){
  <h1>${tr(current.title)}</h1></div>
  <button data-action="search">${icon('search')}${tr('جست‌وجو در پژوهش|Search research')}</button></div>
  <p class="regIntro">${tr('۱۲ گزاره در پنج دسته قرار دارند. رنگ و توضیح کنار هر گزاره، وضعیت آن را نشان می‌دهند. سه پیشنهاد پایانی برای بررسی مستقل مطرح شده‌اند.|The 12 core entries fall into five categories. Each entry states its current status. Three further proposals await independent review.')}</p>
- <div class="related">${link('priority',tr('چهار فرضیهٔ زمان و ارتعاش|Four time and vibration hypotheses')+' · V-H')}${link('assessment',tr('ارزیابی جداگانهٔ فضازمان|Separate spacetime assessment')+' · ST-H')}</div>
+ <div class="related">${link('v-proposals',tr('سه فرضیهٔ پیشنهادی|Three proposals')+' · P1–P3')}${link('v-questions','V-RQ1–7')}${link('priority',tr('چهار فرضیهٔ زمان و ارتعاش|Four time and vibration hypotheses')+' · V-H')}${link('assessment',tr('ارزیابی جداگانهٔ فضازمان|Separate spacetime assessment')+' · ST-H')}</div>
+ <details class="register-origin"><summary>${tr('فرضیه‌های پیشنهادی ماده و زمان|Matter and time proposals')} · P1–P3 ${icon('down')}</summary>
+ <p>${tr('سه پیشنهاد مستقل دربارهٔ جهت چرخش و بار، پایداری در برابر اختلال و نقش رد حافظه. این پیشنهادها هنوز آزموده نشده‌اند و شماره‌های قبلی تغییری نکرده‌اند.|Three untested proposals cover rotation and charge, perturbation stability and memory records. Original IDs are unchanged.')}</p>
+ ${relatedLinks('v-proposals,v-questions,phase-lab,three-clocks')}</details>
  <details class="register-origin"><summary>${tr('از چهار فرض آغازین تا فهرست TRSI|From four founding claims to the TRSI register')}${icon('down')}</summary>${lineageTable()}${relatedLinks('H9,trsi,trsi-audit')}</details>
  <div class="idbar" dir="ltr">${quick}</div>
  <div class="regLayout">

@@ -2,9 +2,12 @@
 
 **Fundamental Structures of Reality · Research Source of Truth**
 
-نسخهٔ 1.1 · تاریخ مبنا 2026-12-29 · زمان‌ها به وقت تهران (UTC+03:30)
+نسخهٔ 1.2 · تاریخ مبنا 2026-12-31 · زمان‌ها به وقت تهران (UTC+03:30)
 
 [سند مرجع پژوهش FSR](https://mhblabs.github.io/FSR/?lang=fa#source-of-truth) · [خط زمانی ایده‌های FSR](https://mhblabs.github.io/FSR/?lang=fa#timeline) · [فرضیه‌ها و گزاره‌های پژوهش](https://mhblabs.github.io/FSR/?lang=fa#hypotheses) · [English edition](https://mhblabs.github.io/FSR/?lang=en#source-of-truth)
+
+**شاخه‌های پژوهش**  
+[نقشهٔ پژوهش FSR](https://mhblabs.github.io/FSR/?lang=fa#paths) · [ماهیت بنیادی ماده](https://mhblabs.github.io/FSR/?lang=fa#matter) · [ماهیت بنیادی زمان](https://mhblabs.github.io/FSR/?lang=fa#time) · [روابط بنیادی میان فاز، هویت و تحول](https://mhblabs.github.io/FSR/?lang=fa#bridge) · [آزمایشگاه FSR](https://mhblabs.github.io/FSR/?lang=fa#lab) · [راهنمای نمادها و فرمول‌ها](https://mhblabs.github.io/FSR/?lang=fa#symbols) · [پرسش‌های پژوهشی ارتعاش و هویت](https://mhblabs.github.io/FSR/?lang=fa#v-questions) · [فرضیه‌های پیشنهادی و معیار رد](https://mhblabs.github.io/FSR/?lang=fa#v-proposals)
 
 **پرسش راهنما**  
 در مدل مکعب پویا، از مقایسهٔ وضعیت‌ها چه چیزی دربارهٔ زمان می‌توان فهمید؟ اگر یک مسیر را برعکس طی کنیم، کدام ویژگی‌ها واقعاً به وضعیت قبلی برمی‌گردند؟
@@ -22,6 +25,7 @@
 - [شناسه‌های محلی و تاریخچهٔ تطبیق TRSI](https://mhblabs.github.io/FSR/?lang=fa#source-of-truth/5)
 - [نتایج، محدودیت‌ها و آزمون‌های بعدی](https://mhblabs.github.io/FSR/?lang=fa#source-of-truth/6)
 - [منشأ، اصلاحات و نگهداری سند](https://mhblabs.github.io/FSR/?lang=fa#source-of-truth/7)
+- [دو شاخهٔ ماده و زمان](https://mhblabs.github.io/FSR/?lang=fa#source-of-truth/8)
 - [نمایهٔ زمانی و منشأ ایده‌ها](#provenance)
 - [منابع علمی مورد استناد](#references)
 
@@ -345,6 +349,80 @@ V-H1 تا V-H4 به‌ترتیب تقدم زمان، تقدم تغییر، وا�
 
 [FSR · 46a633ca](https://github.com/MHBLabs/FSR/commit/46a633cafe172ae8c768e55aab6bbe1346e3b9c5) · [FSR · d56ee781](https://github.com/MHBLabs/FSR/commit/d56ee7811d76f7c638ea7b8cd1f46fe6ccd34256) · [FSR · 22f4be8f](https://github.com/MHBLabs/FSR/commit/22f4be8f0ce99d641b33c584ec2b9bc7c0a6cfe8) · [FSR · bc195b8d](https://github.com/MHBLabs/FSR/commit/bc195b8d301118141f8f2b38eff9e02ccd7032c1) · [TRSI · e11b40ad](https://github.com/MHBLabs/TRSI/commit/e11b40ad53916e1c56109e1b103766ad2bc8a68b35a7fef56b0c19bee7186d7f)
 
+## 8 · دو شاخهٔ ماده و زمان
+
+### پرسش اصلی ماده
+
+اگر ساختارهای بنیادی جهان ماهیت نوسانی داشته باشند، آیا می‌توان با دست‌کاری جهت نوسان یا فرکانس، ماهیت وجودی ذرات را تغییر داد؟
+
+[T27](https://mhblabs.github.io/FSR/?lang=fa#timeline/T27) · [ماهیت بنیادی ماده](https://mhblabs.github.io/FSR/?lang=fa#matter) · [V-RQ7 · هویت ذره](https://mhblabs.github.io/FSR/?lang=fa#V-RQ7)
+
+### پرسش تحول زمانی
+
+اگر ساختارهای بنیادی جهان ماهیت نوسانی داشته باشند، آیا می‌توان با دست‌کاری جهت نوسان یا فرکانس، جهت تحول زمانی آن‌ها را تغییر داد؟
+
+[T27](https://mhblabs.github.io/FSR/?lang=fa#timeline/T27) · [ماهیت بنیادی زمان](https://mhblabs.github.io/FSR/?lang=fa#time) · [جهت فاز و پیکان زمان](https://mhblabs.github.io/FSR/?lang=fa#phase-arrow)
+
+### نقطهٔ اتصال
+
+در هر مدل کمیت ثابت و کمیت متمایزکننده را جدا می‌سنجیم. تغییر علامت بار در دو پاسخ مزدوج دلیل وجود مسیر تبدیل الکترون به پوزیترون نیست. [منبع 61](https://mcgreevy.physics.ucsd.edu/w19/2019-215B-lectures.pdf#page=33) [منبع 62](https://arxiv.org/abs/1409.3232) [منبع 63](https://doi.org/10.1103/PhysRevD.103.045008) [منبع 64](https://www.damtp.cam.ac.uk/user/tong/sm/standardmodel1.pdf#page=47)
+
+[نقشهٔ پژوهش FSR](https://mhblabs.github.io/FSR/?lang=fa#paths) · [بار و پادماده در میدان مختلط](https://mhblabs.github.io/FSR/?lang=fa#charge) · [روابط بنیادی میان فاز، هویت و تحول](https://mhblabs.github.io/FSR/?lang=fa#bridge)
+
+### شواهد و حدود آن‌ها
+
+تبدیل بسامد نور، نوسان طعم و اختلاط مزون سه پدیدهٔ متمایزند. پایداری ماده به بررسی جداگانه نیاز دارد. [منبع 59](https://www.damtp.cam.ac.uk/user/dt281/whatisqft.html) [منبع 65](https://arxiv.org/abs/1207.4226) [منبع 66](https://www.nobelprize.org/uploads/2018/06/kajita-lecture.pdf) [منبع 67](https://home.cern/searching-new-asymmetry-between-matter-and-antimatter/) [منبع 73](https://arxiv.org/abs/2110.01018) [منبع 70](https://kirkmcd.princeton.edu/examples/radiationless.pdf#page=2) [منبع 71](https://doi.org/10.1103/RevModPhys.48.553)
+
+[ارتعاش و هویت ذرات، از میدان تا ریسمان](https://mhblabs.github.io/FSR/?lang=fa#particle-modes) · [چه زمانی هویت آشکارشده تغییر می‌کند؟](https://mhblabs.github.io/FSR/?lang=fa#particle-mixing) · [پایداری ماده در برابر اختلال](https://mhblabs.github.io/FSR/?lang=fa#stability)
+
+### آزمایش‌ها و روش
+
+آزمایشگاه خروجی محاسباتی مدل‌ها را نشان می‌دهد. تقارن سیگنال، وارونگی دینامیکی، بازیابی و نقش حافظه آزمون‌های جدا دارند. [منبع 60](https://musicweb.ucsd.edu/~trsmyth/compExpAndSpecRep/Conjugate_Symmetry_Hermitia.html) [منبع 68](https://arxiv.org/abs/1310.1095) [منبع 69](https://www.scholarpedia.org/article/Loschmidt_echo) [منبع 72](https://bohr.physics.berkeley.edu/classes/221/notes/timerev.pdf#page=4)
+
+[آزمایشگاه FSR](https://mhblabs.github.io/FSR/?lang=fa#lab) · [راهنمای نمادها و فرمول‌ها](https://mhblabs.github.io/FSR/?lang=fa#symbols) · [فرضیه‌های پیشنهادی و معیار رد](https://mhblabs.github.io/FSR/?lang=fa#v-proposals)
+
+### ساعت درونی
+
+آیا جهت تحول فاز می‌تواند معیاری برای تعریف زمان داخلی یک سیستم باشد؟
+
+[V-RQ1 · ساعت درونی](https://mhblabs.github.io/FSR/?lang=fa#V-RQ1) · [پرسش‌های پژوهشی ارتعاش و هویت](https://mhblabs.github.io/FSR/?lang=fa#v-questions)
+
+### بازسازی تاریخچه
+
+آیا معکوس‌کردن تحول فاز تمام اجزای یک سیستم برای بازسازی تاریخچهٔ آن کافی است؟
+
+[V-RQ2 · بازسازی تاریخچه](https://mhblabs.github.io/FSR/?lang=fa#V-RQ2) · [پرسش‌های پژوهشی ارتعاش و هویت](https://mhblabs.github.io/FSR/?lang=fa#v-questions)
+
+### ثبات مشاهده‌پذیر
+
+آیا ثبات مشاهده‌پذیر می‌تواند حاصل تعامل نوسان‌های دارای جهت مخالف باشد؟
+
+[V-RQ3 · ثبات مشاهده‌پذیر](https://mhblabs.github.io/FSR/?lang=fa#V-RQ3) · [پرسش‌های پژوهشی ارتعاش و هویت](https://mhblabs.github.io/FSR/?lang=fa#v-questions)
+
+### اطلاعات جهت
+
+آیا تبدیل توابع فرد به زوج می‌تواند مدلی برای مطالعهٔ ازدست‌رفتن اطلاعات جهت زمانی باشد؟
+
+[V-RQ4 · اطلاعات جهت](https://mhblabs.github.io/FSR/?lang=fa#V-RQ4) · [پرسش‌های پژوهشی ارتعاش و هویت](https://mhblabs.github.io/FSR/?lang=fa#v-questions)
+
+### جهت نسبی
+
+آیا جهت زمان را می‌توان از روابط نسبی میان نوسانگرها استخراج کرد؟
+
+[V-RQ5 · جهت نسبی](https://mhblabs.github.io/FSR/?lang=fa#V-RQ5) · [پرسش‌های پژوهشی ارتعاش و هویت](https://mhblabs.github.io/FSR/?lang=fa#v-questions)
+
+### ناظر درونی
+
+تحت چه شرایطی معکوس‌کردن یک سیستم از درون آن قابل‌تشخیص است؟
+
+[V-RQ6 · ناظر درونی](https://mhblabs.github.io/FSR/?lang=fa#V-RQ6) · [پرسش‌های پژوهشی ارتعاش و هویت](https://mhblabs.github.io/FSR/?lang=fa#v-questions)
+
+### هویت ذره
+
+آیا جهت نوسان یا فرکانس ساختارهای بنیادی می‌تواند تعیین‌کنندهٔ هویت فیزیکی ذرات باشد؟
+
+[V-RQ7 · هویت ذره](https://mhblabs.github.io/FSR/?lang=fa#V-RQ7) · [پرسش‌های پژوهشی ارتعاش و هویت](https://mhblabs.github.io/FSR/?lang=fa#v-questions)
+
 <a id="provenance"></a>
 
 ## نمایهٔ زمانی و منشأ ایده‌ها
@@ -379,6 +457,7 @@ V-H1 تا V-H4 به‌ترتیب تقدم زمان، تقدم تغییر، وا�
 | [T24](https://mhblabs.github.io/FSR/?lang=fa#timeline/T24) | 2026-12-29 | دو پرسش تازه و فهرست شواهد | پویا، دستیار (ChatGPT)، سند و مخزن | [فهرست پرسش‌های FSR](https://mhblabs.github.io/FSR/?lang=fa#all-questions) · [زمان و ارتعاش، اول مرغ بود یا تخم‌مرغ؟](https://mhblabs.github.io/FSR/?lang=fa#priority) |
 | [T25](https://mhblabs.github.io/FSR/?lang=fa#timeline/T25) | 2026-12-29 | درخواست ثبت منشأ ایده‌ها و سند مرجع | پویا | [سند مرجع پژوهش FSR](https://mhblabs.github.io/FSR/?lang=fa#source-of-truth) |
 | [T26](https://mhblabs.github.io/FSR/?lang=fa#timeline/T26) | 2026-12-29 | بازخوانی وارونگی و هویت رخداد | پویا، دستیار (ChatGPT)، سند و مخزن | [Reversing به چه معناست؟](https://mhblabs.github.io/FSR/?lang=fa#reversing) · [از وارونگی مسیر تا هویت زمانی](https://mhblabs.github.io/FSR/?lang=fa#trsi) |
+| [T27](https://mhblabs.github.io/FSR/?lang=fa#timeline/T27) | 2026-12-31 | تفکیک ماهیت ذره از جهت زمان | پویا، دستیار (ChatGPT) | [نقشهٔ پژوهش FSR](https://mhblabs.github.io/FSR/?lang=fa#paths) · [ماهیت بنیادی ماده](https://mhblabs.github.io/FSR/?lang=fa#matter) |
 
 <a id="references"></a>
 
@@ -409,7 +488,22 @@ V-H1 تا V-H4 به‌ترتیب تقدم زمان، تقدم تغییر، وا�
 - 54 · [Relational Dynamics with Periodic Clocks](https://arxiv.org/abs/2409.06479v3) · Leonardo Chataignier, Philipp A. Höhn, Maximilian P. E. Lock & Fabio M. Mele · 2024 / v3, 2026
 - 55 · [Time Reversal](https://bohr.physics.berkeley.edu/classes/221/1112/notes/timerev.pdf#page=1) · Physics 221A · UC Berkeley
 - 56 · [Identity](https://plato.stanford.edu/entries/identity/) · Stanford Encyclopedia of Philosophy
+- 59 · [What is Quantum Field Theory?](https://www.damtp.cam.ac.uk/user/dt281/whatisqft.html) · David Tong · University of Cambridge
+- 60 · [Conjugate Symmetry (Hermitian)](https://musicweb.ucsd.edu/~trsmyth/compExpAndSpecRep/Conjugate_Symmetry_Hermitia.html) · Tamara Smyth · UC San Diego
+- 61 · [Quantum Field Theory · complex scalar fields](https://mcgreevy.physics.ucsd.edu/w19/2019-215B-lectures.pdf#page=33) · John McGreevy · UC San Diego, Physics 215B
+- 62 · [Charge-Swapping Q-balls](https://arxiv.org/abs/1409.3232) · E. J. Copeland, P. M. Saffin & S.-Y. Zhou · arXiv 2014
+- 63 · [Understanding Q-balls beyond the thin-wall limit](https://doi.org/10.1103/PhysRevD.103.045008) · Physical Review D 103, 045008 · 2021
+- 64 · [The Standard Model · Discrete symmetries](https://www.damtp.cam.ac.uk/user/tong/sm/standardmodel1.pdf#page=47) · David Tong · University of Cambridge
+- 65 · [Two-photon interference using background-free quantum frequency conversion of single photons from a semiconductor quantum dot](https://arxiv.org/abs/1207.4226) · Serkan Ates et al. · arXiv 2012
+- 66 · [Discovery of Atmospheric Neutrino Oscillations](https://www.nobelprize.org/uploads/2018/06/kajita-lecture.pdf) · Takaaki Kajita · Nobel Lecture, 2015
+- 67 · [Searching for new asymmetry between matter and antimatter](https://home.cern/searching-new-asymmetry-between-matter-and-antimatter/) · CERN · LHCb
+- 68 · [On the Relation between the Psychological and Thermodynamic Arrows of Time](https://arxiv.org/abs/1310.1095) · Leonard Mlodinow & Todd A. Brun · arXiv 2013
+- 69 · [Loschmidt echo](https://www.scholarpedia.org/article/Loschmidt_echo) · Scholarpedia · Review
+- 70 · [Probability current in stationary hydrogen states](https://kirkmcd.princeton.edu/examples/radiationless.pdf#page=2) · Kirk T. McDonald · Princeton University, p. 2
+- 71 · [The stability of matter](https://doi.org/10.1103/RevModPhys.48.553) · Elliott H. Lieb · Reviews of Modern Physics 48, 553 (1976)
+- 72 · [Time Reversal · antiunitary operators](https://bohr.physics.berkeley.edu/classes/221/notes/timerev.pdf#page=4) · Robert G. Littlejohn · UC Berkeley, 2021
+- 73 · [Mixing and CP violation in charm decays at LHCb](https://arxiv.org/abs/2110.01018) · LHCb · arXiv 2021
 
 ## بازتولید سند
 
-متن و پیوندها از داده‌های مشترک سایت در [record.js](record.js)، [history.js](history.js)، [hypotheses.js](hypotheses.js)، [corpus.js](corpus.js)، [reversal.js](reversal.js)، [inquiry.js](inquiry.js) و [references.js](references.js) می‌آیند. برای به‌روزرسانی، داده‌ها را در مخزن ویرایش کنید و دستور `node tools/build-reference.cjs` را اجرا کنید. دستور `node tools/build-reference.cjs --check` همسانی سند و داده‌ها را بررسی می‌کند.
+متن و پیوندها از داده‌های مشترک سایت در [record.js](record.js)، [history.js](history.js)، [hypotheses.js](hypotheses.js)، [corpus.js](corpus.js)، [reversal.js](reversal.js)، [inquiry.js](inquiry.js)، [guide.js](guide.js) و [references.js](references.js) می‌آیند. برای به‌روزرسانی، داده‌ها را در مخزن ویرایش کنید و دستور `node tools/build-reference.cjs` را اجرا کنید. دستور `node tools/build-reference.cjs --check` همسانی سند و داده‌ها را بررسی می‌کند.

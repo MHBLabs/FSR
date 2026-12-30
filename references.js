@@ -239,3 +239,22 @@ const references = {
   "57": ["Experimental verification of Landauer’s principle linking information and thermodynamics", "Antoine Bérut et al. · Nature 483 (2012)", "https://www.nature.com/articles/nature10872"],
   "58": ["Poincaré recurrence · Theorem 1.95", "University of Houston · Ergodic theory", "https://www.math.uh.edu/~climenha/doc/ethd-v0.1.pdf#page=82"]
 };
+
+// Source IDs remain stable across the question index, articles and research record.
+Object.assign(references,{
+ 59:['What is Quantum Field Theory?', 'David Tong · University of Cambridge','https://www.damtp.cam.ac.uk/user/dt281/whatisqft.html'],
+ 60:['Conjugate Symmetry (Hermitian)','Tamara Smyth · UC San Diego','https://musicweb.ucsd.edu/~trsmyth/compExpAndSpecRep/Conjugate_Symmetry_Hermitia.html'],
+ 61:['Quantum Field Theory · complex scalar fields','John McGreevy · UC San Diego, Physics 215B','https://mcgreevy.physics.ucsd.edu/w19/2019-215B-lectures.pdf#page=33'],
+ 62:['Charge-Swapping Q-balls','E. J. Copeland, P. M. Saffin & S.-Y. Zhou · arXiv 2014','https://arxiv.org/abs/1409.3232'],
+ 63:['Understanding Q-balls beyond the thin-wall limit','Physical Review D 103, 045008 · 2021','https://doi.org/10.1103/PhysRevD.103.045008'],
+ 64:['The Standard Model · Discrete symmetries','David Tong · University of Cambridge','https://www.damtp.cam.ac.uk/user/tong/sm/standardmodel1.pdf#page=47'],
+ 65:['Two-photon interference using background-free quantum frequency conversion of single photons from a semiconductor quantum dot','Serkan Ates et al. · arXiv 2012','https://arxiv.org/abs/1207.4226'],
+ 66:['Discovery of Atmospheric Neutrino Oscillations','Takaaki Kajita · Nobel Lecture, 2015','https://www.nobelprize.org/uploads/2018/06/kajita-lecture.pdf'],
+ 67:['Searching for new asymmetry between matter and antimatter','CERN · LHCb','https://home.cern/searching-new-asymmetry-between-matter-and-antimatter/'],
+ 68:['On the Relation between the Psychological and Thermodynamic Arrows of Time','Leonard Mlodinow & Todd A. Brun · arXiv 2013','https://arxiv.org/abs/1310.1095'],
+ 69:['Loschmidt echo','Scholarpedia · Review','https://www.scholarpedia.org/article/Loschmidt_echo'],
+ 70:['Probability current in stationary hydrogen states','Kirk T. McDonald · Princeton University, p. 2','https://kirkmcd.princeton.edu/examples/radiationless.pdf#page=2'],
+ 71:['The stability of matter','Elliott H. Lieb · Reviews of Modern Physics 48, 553 (1976)','https://doi.org/10.1103/RevModPhys.48.553'],
+ 72:['Time Reversal · antiunitary operators','Robert G. Littlejohn · UC Berkeley, 2021','https://bohr.physics.berkeley.edu/classes/221/notes/timerev.pdf#page=4'],
+ 73:['Mixing and CP violation in charm decays at LHCb','LHCb · arXiv 2021','https://arxiv.org/abs/2110.01018']
+});

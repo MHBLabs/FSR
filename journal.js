@@ -13,7 +13,7 @@ function recordLinks(list){
  }).join('')+'</div>'
 }
 function journalIntro(){
- return `<div class="journal-intro"><span>${fa?'۱۹ نوامبر تا ۲۹ دسامبر ۲۰۲۶':'19 Nov to 29 Dec 2026'} · ${tr('وقت تهران|Tehran time')}</span>
+ return `<div class="journal-intro"><span>${fa?'۱۹ نوامبر تا ۳۱ دسامبر ۲۰۲۶':'19 Nov to 31 Dec 2026'} · ${tr('وقت تهران|Tehran time')}</span>
  ${link('source-of-truth',icon('book')+tr('سند مرجع پژوهش|Research source of truth'))}</div>
  <div class="chronicle-controls">
  <div role="group" aria-label="${tr('نوع مشارکت|Contribution type')}">
@@ -60,7 +60,7 @@ function mountJournal(carry){
     return journalEntry(e,parts,initial?open.includes(e.id):false)
    }).filter(Boolean);
    if(!events.length)return '';
-   return `<section><h2><time datetime="${d}">${tr(title)} ${num(2026)}</time><span>${tr(({[pre]:'پیش‌زمینه|Background',[first]:'پیدایش ایده‌ها|Origins',[tests]:'پژوهش و آزمون|Research and tests',[launch]:'ثبت و انتشار|Publication'})[d])}</span></h2>${events.join('')}</section>`
+   return `<section><h2><time datetime="${d}">${tr(title)} ${num(2026)}</time><span>${tr(({[pre]:'پیش‌زمینه|Background',[first]:'پیدایش ایده‌ها|Origins',[tests]:'پژوهش و آزمون|Research and tests',[launch]:'ثبت و انتشار|Publication','2026-12-31':'ماده و زمان|Matter and time'})[d])}</span></h2>${events.join('')}</section>`
   }).join('');
   if(!initial&&count)area.querySelector('details').open=true;
   $('#event-count').textContent=count?num(count)+tr(' رویداد · از قدیم به جدید| entries · Oldest first'):tr('در این تاریخ موردی پیدا نشد.|No entries for this date.');
@@ -85,6 +85,7 @@ function mountJournal(carry){
 function recordContent(){
  return `<div class="journal-intro"><span>${tr('نسخهٔ|Version')} <bdi dir="ltr">${num(recordVersion)} · ${num(recordDate)}</bdi></span>${link('timeline',tr('خط زمانی ایده‌ها|Timeline of ideas')+' '+icon('arrow'))}</div>
  <p class="record-lede">${tr('پرسش پویا دربارهٔ مکعب جهان به دو مسیر رسید. آیا می‌توان زمان را از تغییرها استخراج کرد؟ اگر تغییرها را وارونه کنیم، چه چیزی به وضعیت قبلی برمی‌گردد؟ این سند منشأ، تعریف و شواهد هر ادعا را کنار هم می‌گذارد.|Pouya’s cube led to two questions. Can time be derived from change? If changes are reversed, what returns to its earlier state? This record connects claims to their origins, definitions and evidence.')}</p>
+ ${relatedLinks('paths,matter,time,v-questions,v-proposals')}
  <div class="record-files">${ext(repo+'/blob/main/'+recordFile,icon('book')+tr('سند فارسی در گیت‌هاب|Persian document on GitHub'))}
  <a download href="${recordFile}">${tr('دریافت فایل فارسی|Download Persian file')} <bdi dir="ltr">.md</bdi></a></div>
  <div id="register-sections">${researchSections.map(([title,rows],i)=>{

@@ -26,7 +26,7 @@ function fundamentalQuestions(){
  return [['question',coreQuestion],['priority',q.vibration],['spacetime',q.priority],
   ['spacetime',q.space],['snapshot-frames',q.slice],['quantum-links',q.origin],
   ['spacetime-models',q.reality],['distinction',q.distinction],['cycle-memory',q.recurrence],
-  ['directions',frameworkQuestion],['research',q.central],...reversalCore];
+  ['directions',frameworkQuestion],['research',q.central],...reversalCore,...guideCore];
 }
 // Read the active language, including table cells and questions embedded in prose.
 // Index only manuscript text, never controls or generated links.
@@ -49,6 +49,7 @@ function questionGroups(){
  for(const p of pages){
   add(p.id,p.title);
   for(const line of p.lines){
+   if(p.id==='emergence'&&line.startsWith('!'))continue; // also filed under priority
    if(!/^[@~]/.test(line))add(p.id,line.replace(/^[%!#>:-]/,''));
   }
  }
@@ -68,6 +69,7 @@ function questionIndex(){
  return `<label class="find index-find">${icon('search')}<input type="search" dir="auto" id="filter-questions" aria-label="${prompt}" placeholder="${prompt}"></label>
  <div role="status" id="question-total"></div>
  <section class="indexed"><div class="index-head"><h2>${tr('پرسش‌های بنیادی|Fundamental questions')}</h2><button id="browse-chapters">${tr('سایر پرسش‌ها|Other questions')}${icon('down')}</button></div>${main}</section>
+ ${relatedLinks('v-questions,v-proposals,paths')}
  <section class="indexed" id="other-questions" tabindex="-1"><h2>${tr('همهٔ پرسش‌های دیگر به تفکیک موضوع|All other questions by topic')}</h2>${rows}</section>`;
 }
 function mountQuestionIndex(){
