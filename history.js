@@ -155,3 +155,8 @@ episode('T28','2026-12-31','مقایسهٔ دو جهت در میدان مختل�
  ['a','','دستیار برای آزمون عددی، مدل یک‌بعدی میدان اسکالر را انتخاب کرد. شبیه‌سازی پیشنهادی با تغییر پهنا، بار اولیه را حفظ می‌کند.|The assistant selected a one-dimensional scalar model for numerical study. The proposed width perturbation preserves initial charge.'],
  ['r','','پرسش‌های فرعی V-RQ7 و مسیر ده منبع در کنار آزمایش‌های میدان، اختلال، نوترینو، پژواک و ساعت‌های رابطه‌ای قرار گرفتند.|V-RQ7 subquestions and a ten-source reading path accompany field, perturbation, neutrino, echo and relational clock labs.']
 ],'matter-result identity-tests field-lab perturb-lab flavour-lab echo-lab clock-lab reading-path');
+
+episode('T29','2026-12-31','مرور ادبیات فاز و بار|Review of phase and charge',[
+ ['p','','پویا خواست هر مرور به مسیر، موضوع، پرسش و منبع اصلی متصل باشد و نتیجهٔ ساختگی وارد سایت نشود.|Pouya requested reviews tied to a path, topic, question and primary source with no invented results.'],
+ ['a','','دستیار پرسش‌های ۸ تا ۱۴ و تفکیک وجود، هویت، پایداری و تبدیل‌پذیری را پیشنهاد کرد.|The assistant proposed questions 8–14 and a distinction between existence, identity, stability and conversion.']
+],'literature transformation v-questions sources');

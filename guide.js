@@ -90,7 +90,7 @@ const guideText=`
 :محتوای ذره‌ای;نابودی الکترون و پوزیترون;فوتون‌های خروجی|Particle content;Electron–positron annihilation;Outgoing photons
 پرسش اصلی پویا به دو ردیف پایانی برمی‌گردد. در ردیف سوم برچسب آشکارسازی را می‌سنجیم. در چهارم، ذرات ورودی و خروجی را جدا می‌شماریم.|Pouya’s question concerns the last two rows. In the third we measure a detection label. In the fourth we count the incoming and outgoing particles separately.
 @atlas-matter
-@see:V-RQ7,identity-tests,particle-mixing,reverse-state,basics
+@see:literature,transformation,V-RQ7,identity-tests,particle-mixing,reverse-state,basics
 ::matter-result 16 انرژی یکسان، بار مخالف|Same energy, opposite charge
 !${guideCore[6][1]}
 در یک مدل مشخص از میدان مختلط، جهت چرخش فاز علامت بار را تعیین می‌کند. دو میدان می‌توانند در هر نقطه اندازه و چگالی انرژی یکسان داشته باشند، اما بارهایشان مخالف باشد. این نتیجه دربارهٔ دو پاسخِ یک معادله است. [61] [76]|In a particular complex-field model, phase rotation sets the sign of charge. Two fields can share the same magnitude and energy density at every point and have opposite charges. This compares two solutions of one equation. [61] [76]
@@ -380,6 +380,24 @@ const waveGuide=`
 در آزمایش فیزیکی باید روشن شود چه سازوکاری سیگنال‌ها را جمع یا ضرب می‌کند. برهم‌نهی خطی به‌تنهایی عمل ضرب را انجام نمی‌دهد.|A physical experiment must specify the mechanism that adds or multiplies signals. Linear superposition alone does not multiply them.
 @see:V-RQ4,stillness,stability
 `;
+guideChapters.push('مرور ادبیات|Literature review');
+guideCore.push(['transformation','آیا تحول داخلی یک ساختار می‌تواند شرط لازم برای وجود خود آن ساختار باشد؟|Can internal dynamics be necessary for a structure to exist?']);
+vibrationStudy.push(
+ ['جهت فاز و بار|Phase direction and charge','آیا جهت تحول داخلی یک میدان می‌تواند علامت برخی اعداد کوانتومی را تعیین کند؟|Can internal phase evolution determine the sign of some quantum numbers?',
+ 'برای بار نوتر میدان اسکالر، دو جواب مزدوج را با یک قرارداد علامت مقایسه کن. تعمیم به دیگر اعداد کوانتومی نیاز به تقارن متناظر دارد. [76]|Compare conjugate scalar solutions under one sign convention. Other quantum numbers require their own symmetry analysis. [76]','ρ = 2R² θ̇','lr-phase,lr-dirac'],
+ ['شرط وجود|Existence condition','آیا وجود ساختارهای موضعی پایدار نیازمند حداقل نرخ تحول فاز داخلی است؟|Do stable localized structures require a minimum internal phase rate?',
+ 'شرط وجود را از آزمون پایداری جدا کن. کران پایین به پتانسیل بستگی دارد. [76]|Separate existence from stability. The lower bound depends on the potential. [76]','ω₋² = min V(f)/f²','lr-limit,stability'],
+ ['نزدیک صفر|Approaching zero','هنگام نزدیک‌شدن نرخ تحول داخلی به صفر، چه اتفاقی برای انرژی، بار و اندازهٔ فضایی ساختار رخ می‌دهد؟|What happens to energy, charge and spatial extent as the internal rate approaches zero?',
+ 'ابتدا دامنهٔ مجاز را تعیین کن. برای پارامتر آزمایشگاه، نزدیک‌ترین حد به صفر هنوز مثبت است. [76]|Determine the allowed domain first. The lab parameter gives a strictly positive lower bound on speed. [76]','β = ½ ⇒ 1/√2 < |ω| < 1','lr-limit,transformation'],
+ ['مسیر تبدیل|Conversion path','آیا مسیر دینامیکی پیوسته‌ای میان دو ساختار با بارهای مخالف وجود دارد؟|Is there a continuous physical trajectory between oppositely charged structures?',
+ 'برای سامانهٔ بسته با بار پایسته و ناصفر، این تغییر کل بار ممنوع است. در یک ناحیهٔ باز باید شار مرزی را حساب کرد. [62]|A closed system with conserved nonzero charge cannot reverse its total charge. An open region requires boundary flux accounting. [62]','ΔQ = −2Qᵢ','transformation,lr-swap'],
+ ['بازتوزیع و هویت|Redistribution and identity','آیا تغییر هویت مشاهده‌شده می‌تواند حاصل بازتوزیع کمیت‌های پایسته باشد؟|Can redistribution of conserved quantities mimic a change of identity?',
+ 'در شبیه‌سازی منتشرشده علامت بار یک ناحیه را با کل میدان مقایسه کن. معیار هویت ذره را جدا تعریف کن. [62] [81]|Compare regional and whole-field charge in the published simulation. Define particle identity separately. [62] [81]','Q = Q₁ + Q₂','lr-swap,lr-life'],
+ ['انرژی و تمایز|Energy and distinction','تحت چه شرایطی ساختاری می‌تواند با حفظ انرژی ویژگی‌های هویتی خود را تغییر دهد؟|Under what conditions can identity change while energy stays fixed?',
+ 'برابری انرژی دو پاسخ را با پایستگی انرژی در طول یک مسیر مقایسه کن. این دو شرط متفاوت‌اند. [76]|Compare equal endpoint energies with conservation along an actual trajectory. These are distinct conditions. [76]','E(ω) = E(−ω)','lr-phase,transformation'],
+ ['مرز تعمیم|Limits of analogy','آیا می‌توان رفتار میدان‌های اسکالر مختلط را در چارچوبی دقیق با رفتار میدان‌های فرمیونی مرتبط کرد؟|How can complex scalar and fermionic fields be compared rigorously?',
+ 'مولد تقارن و عملگر بار را در هر نظریه مشخص کن و آمار فرمیونی را لحاظ کن. [82]|Identify each symmetry generator and charge operator and account for fermionic statistics. [82]','Qₑ = e(Nₑ₊ − Nₑ₋)','lr-dirac,particle-modes']
+);
 const labGuide=`
 ::lab 19 آزمایشگاه FSR|FSR laboratory
 از یک آزمایش شروع کن. ابتدا پیش‌بینی کن کدام کمیت ثابت می‌ماند، یک پارامتر را تغییر بده و پیش‌بینی را با مشاهده مقایسه کن. نمودارها محاسبهٔ مدل‌اند و دادهٔ آزمایشگاهی نیستند.|Predict what stays fixed, change one parameter and compare your prediction to the readout. These charts calculate model outputs, not experimental measurements.
@@ -473,8 +491,9 @@ B و C می‌توانند مرجع باشند. نسبت سرعت زاویه‌�
 @see:V-RQ5,V-RQ6,emergence,reset
 ::v-questions 20 پرسش‌های پژوهشی ارتعاش و هویت|Research questions on oscillation and identity
 شمارهٔ هر پرسش ثابت است. شش مورد نخست پیشنهادهای دستیارند. صورت‌بندی هفتم از سؤال پویا دربارهٔ ماهیت ذره می‌آید و اولویت شاخهٔ ماده است. هر پرسش را برای دیدن شواهد و معیار آزمون باز کن.|IDs are stable. The first six are assistant proposals. The seventh comes from Pouya’s question about particle identity and leads the matter branch. Open each question for evidence and a test.
+پرسش‌های ۸ تا ۱۴ پیشنهادهای تازهٔ دستیار در [[literature/مرور ادبیات]] هستند و برای بررسی مطرح شده‌اند.|Questions 8–14 are assistant proposals arising from the [[literature/literature review]].
 @atlas-rqs
-@see:identity-tests,reading-path
+@see:literature,transformation,identity-tests,reading-path
 @see:all-questions,v-proposals,hypotheses
 ${vibrationStudy.map(([label,q,body,formula,related],i)=>`::V-RQ${i+1} 20 V-RQ${i+1} · ${label.replace('|','|V-RQ'+(i+1)+' · ')}
 !${q}
@@ -501,4 +520,96 @@ ${body}
 #P3 · جهت و ثبت داده|P3 · Direction and records
 در مدل سه نوسانگر، افزودن رکورد جهت‌دار باید تشخیص مسیر اصلی از معکوس را در نمونه‌های جدید نسبت به ورودیِ فقط نسبت‌ها بهتر کند. برچسب‌های متوازن و خط مبنای ۵۰ درصد را به کار ببر. اگر بهبود قابل اتکا دیده نشود، فرضیه برای آن طراحی پشتیبانی نمی‌شود. [68]|For three oscillators, a directional record should improve held-out reversal detection over ratios alone. Use balanced labels and a 50% baseline. No reliable gain would leave the proposed effect unsupported for that design. [68]
 @see:V-RQ1,V-RQ2,V-RQ4,V-RQ5,V-RQ6,clock-lab,three-clocks,H9,hypotheses
+@see:literature,transformation
+::literature 21 مرور ادبیات|Literature review
+این مرور موضوعی به شاخهٔ [[matter/ماهیت بنیادی ماده]] و پرسش [[V-RQ7/هویت ذره]] می‌پردازد. سه مقاله و یک درس‌نامه بر اساس ارتباط مستقیم با فاز، بار و امکان تبدیل انتخاب شده‌اند. این مجموعه مرور نظام‌مند همهٔ پژوهش‌ها نیست.|This focused review covers [[matter/the nature of matter]] and [[V-RQ7/particle identity]]. Three papers and one lecture chapter were selected for direct relevance to phase, charge and conversion. Coverage is selective.
+%موضوع و پیوند مرور;پرسش;نوع شواهد|Topic and review;Question;Evidence
+:[[lr-phase/فاز و علامت بار]];V-RQ8 · V-RQ13;تحلیل میدان|[[lr-phase/Phase and charge sign]];V-RQ8 · V-RQ13;Field analysis
+:[[lr-limit/مرز وجود تودهٔ میدان]];V-RQ9 · V-RQ10;پاسخ دقیق|[[lr-limit/Existence interval]];V-RQ9 · V-RQ10;Exact solution
+:[[lr-swap/تغییر علامت بار محلی]];V-RQ11 · V-RQ12;شبیه‌سازی|[[lr-swap/Local charge reversal]];V-RQ11 · V-RQ12;Simulation
+:[[lr-life/طول عمر ساختار مرکب]];V-RQ9 · V-RQ12;شبیه‌سازی|[[lr-life/Composite lifetime]];V-RQ9 · V-RQ12;Simulation
+:[[lr-dirac/الکترون و پوزیترون]];V-RQ7 · V-RQ14;درس‌نامهٔ نظری|[[lr-dirac/Electron and positron]];V-RQ7 · V-RQ14;Theory lecture
+#چگونه شواهد را بخوانیم؟|Reading the evidence
+ارجاع‌های نویسنده و سال، متن منبع را باز می‌کنند. شمارهٔ شکل و معادله به نسخهٔ پیوندشده اشاره دارد. نشانی انتشار در کتاب‌نامه آمده است. نمودار بازهٔ فرکانس نمایش یک نامساوی است. داده‌های آزمایشگاه سایت در این مرور به عنوان یافتهٔ مقاله استفاده نشده‌اند.|Author–date citations open the source text. Equation and figure numbers follow that version. Publication links appear below. The frequency diagram illustrates an inequality. Site simulations are excluded from the reported findings.
+@see:transformation,v-questions,reading-path,sources
+@apa
+::lr-phase 21 فاز داخلی و علامت بار نوتر|Internal phase and Noether charge
+مسیر [[matter/ماده]] ← [[charge/بار و پادماده]] · تحلیل نظری · [[V-RQ8/V-RQ8]] و [[V-RQ13/V-RQ13]]|Path [[matter/Matter]] · [[charge/Charge and antimatter]] · Theory · [[V-RQ8/V-RQ8]] and [[V-RQ13/V-RQ13]]
+!در دو میدان با انرژی برابر، چه کمیتی جهت چرخش را آشکار می‌کند؟|Which quantity distinguishes rotation directions at equal energy?
+بوکاک و همکاران در بخش ۲ میدان اسکالر مختلط با تقارن سراسری U(1) را بررسی می‌کنند. بار نوتر کمیتی است که به دلیل این تقارن پایسته می‌ماند. برای نمایهٔ حقیقی f و قرارداد فاز مثبت، روابط زیر از تعریف بار و انرژی به دست می‌آیند (Bowcock et al., 2009, Eqs. 2.1–2.8).|Section 2 studies a complex scalar field with global U(1) symmetry. The associated conserved quantity is its Noether charge. For real profile f and a positive phase convention the charge and energy definitions give the following relations (Bowcock et al., 2009, Eqs. 2.1–2.8).
+~Φ = R e<sup>iθ</sup>　　 ρ<sub>Q</sub> = −i(Φ* ∂ₜΦ − Φ ∂ₜΦ*) = 2R² ∂ₜθ
+در نمایش قطبی، R اندازه و θ فاز میدان است. در جواب زیر اندازه در هر نقطه ثابت می‌ماند و فاز با نرخ ω می‌چرخد.|In polar form R is the magnitude and θ the phase. In the solution below the local magnitude stays fixed while the phase rotates at rate ω.
+~Φ(x,t) = f(x)e<sup>iωt</sup>　　 ρ<sub>Q</sub> = 2ω f²　　 Q = ∫ρ<sub>Q</sub> dx
+~E = ∫ [ω² f² + (df/dx)² + V(f)] dx
+#نتیجهٔ تحلیلی|Analytic result
+برای دو پاسخ مزدوج، علامت ω در انرژی به دلیل توان دوم حذف می‌شود. در بار این علامت باقی می‌ماند. چگالی ρ مقدار موضعی است و انتگرال آن بار کل را می‌دهد.|For conjugate solutions the square removes the sign of ω in the energy. Charge retains the sign. Density is local and its integral gives total charge.
+~E(−ω) = E(ω)　　 Q(−ω) = −Q(ω)　　 |Φ|² = f²
+>حد نتیجه در FSR · این مقایسه میان دو پاسخ است. برای تبدیل یکی به دیگری باید تغییر بار کل را توضیح داد. بار این مدل را نمی‌توان بدون تعیین برهم‌کنش الکترومغناطیسی به بار الکتریکی نسبت داد.|FSR scope · This compares solutions. A conversion must account for the charge difference. An electromagnetic coupling would be needed to identify an electric charge.
+@see:lr-limit,lr-dirac,transformation
+@apa:76
+::lr-limit 21 آیا می‌توان از فرکانس صفر عبور کرد؟|Can the frequency pass through zero?
+مسیر [[matter/ماده]] ← [[stability/پایداری]] · وجود پاسخ موضعی · [[V-RQ9/V-RQ9]] و [[V-RQ10/V-RQ10]]|Path [[matter/Matter]] · [[stability/Stability]] · Localized solutions · [[V-RQ9/V-RQ9]] and [[V-RQ10/V-RQ10]]
+!آیا با کاهش نرخ چرخش، تودهٔ میدان تا صفر در همین خانواده باقی می‌ماند؟|Can a localized field remain in this family down to zero rotation rate?
+در یک بُعد فضایی، میدان باید دور از مرکز به صفر میل کند. همین شرط و وجود بیشینه در مرکز، دو کران بسامد را تعیین می‌کنند. f اندازهٔ میدان است و β شکل پتانسیل را تعیین می‌کند (Bowcock et al., 2009, Eqs. 2.7–2.17).|In one spatial dimension the field must decay far from its central maximum. These requirements constrain its frequency. Here f is the field amplitude and β controls the potential (Bowcock et al., 2009, Eqs. 2.7–2.17).
+~V(f) = f² − f⁴ + βf⁶　　 (df/dx)² = V(f) − ω²f²
+~ω₋² = min<sub>f > 0</sub> V(f)/f² = 1 − 1/(4β)　　 ω₊² = 1
+#نتیجهٔ شکل ۱ برای β = ½|Figure 1 for β = ½
+برای بسامد مثبت، با نزدیک شدن به کران پایین از بالا، انرژی و بار بدون کران رشد می‌کنند. در حد بالایی هر دو به صفر میل می‌کنند. بخش منفی نمودار زیر، قرینهٔ پاسخ منتشرشده تحت مزدوج‌گیری است (Bowcock et al., 2009, Fig. 1).|On the positive branch, energy and charge grow without bound toward the lower limit and vanish toward the upper limit. The negative interval below is the charge-conjugate reflection of the published branch (Bowcock et al., 2009, Fig. 1).
+~1/√2 < |ω| < 1
+@frequency-band
+>برداشت FSR · شاخهٔ جواب‌های موضعی پیش از صفر پایان می‌یابد. از این محاسبه نمی‌توان زمان فروپاشی یا سرنوشت یک تودهٔ تحت تحریک را تعیین کرد. با تغییر β کران هم تغییر می‌کند.|FSR interpretation · The localized branch ends before zero. This calculation cannot predict a driven lump’s fate or decay time. The bound depends on β.
+@see:lr-phase,transformation,lr-life
+@apa:76
+::lr-swap 21 جابه‌جایی بار در یک ساختار مرکب|Charge swapping in a composite
+مسیر [[matter/ماده]] ← [[charge/بار و پادماده]] · شبیه‌سازی عددی · [[V-RQ11/V-RQ11]] و [[V-RQ12/V-RQ12]]|Path [[matter/Matter]] · [[charge/Charge and antimatter]] · Numerical evidence · [[V-RQ11/V-RQ11]] and [[V-RQ12/V-RQ12]]
+!آیا تغییر علامت بار یک ناحیه به معنای تغییر بار کل است؟|Does a regional sign change reverse total charge?
+کوپلند و همکاران تحول دو تودهٔ هم‌پوشان با بار مخالف را در پتانسیل دارای جملهٔ لگاریتمی محاسبه کردند. شکل ۱ تغییر توزیع بار و انرژی را طی یک چرخه و شکل ۲ مجموع بارهای مثبت را نشان می‌دهد. در نمونهٔ بررسی‌شده بار کل صفر است و جابه‌جایی بار کندتر از نوسان هر توده رخ می‌دهد (Copeland et al., 2014, Figs. 1–2).|Overlapping lumps of opposite charge were evolved numerically in a potential with a logarithmic term. Figure 1 follows charge and energy over a cycle and Figure 2 tracks the sum of positive charges. In the illustrated case total charge is zero and swapping is slower than the individual oscillations (Copeland et al., 2014, Figs. 1–2).
+#خواندن نتیجه با قانون بقا|Interpreting the result through conservation
+~∂ρ/∂t + ∇·j = 0　　 dQ<sub>Ω</sub>/dt = −∮<sub>∂Ω</sub> j·n dS
+فرمول دوم صورت انتگرالی معادلهٔ پیوستگی است. Ω ناحیهٔ انتخابی، j جریان بار و n بردار یکهٔ رو به بیرون است. عبور بار از مرز می‌تواند علامت بار داخل را عوض کند.|The second equation is the integral form of continuity. Ω is the region, j the charge current and n its outward unit normal. Flux across the boundary can reverse the enclosed charge.
+>محدودیت · این شبیه‌سازی شاهد تبدیل یک الکترون منزوی به پوزیترون نیست.|Limit · The simulation does not demonstrate conversion of an isolated electron into a positron.
+@see:lr-life,lr-dirac,transformation
+@apa:62
+::lr-life 21 طول عمر و پایداری ساختارهای جابه‌جاکنندهٔ بار|Lifetime and stability of charge-swapping composites
+مسیر [[matter/ماده]] ← [[stability/پایداری دینامیکی]] · شبیه‌سازی عددی · [[V-RQ9/V-RQ9]] و [[V-RQ12/V-RQ12]]|Path [[matter/Matter]] · [[stability/Dynamic stability]] · Simulation · [[V-RQ9/V-RQ9]] and [[V-RQ12/V-RQ12]]
+!آیا تکرار جابه‌جایی بار برای نتیجه‌گیری دربارهٔ پایداری همیشگی کافی است؟|Does repeated charge swapping imply indefinite stability?
+مطالعهٔ نخست جابه‌جایی را نشان داد (Copeland et al., 2014). پژوهش بعدی با پتانسیل درجهٔ شش برای سنجش طول عمر، شرایط مرزی جاذب را در دو و سه بُعد فضایی به کار برد تا تابش خروجی کمتر به ناحیهٔ مطالعه برگردد. دو نویسنده در هر دو مقاله مشترک‌اند (Xie et al., 2021, Sections 2–3).|The earlier study established swapping (Copeland et al., 2014). The follow-up used a sextic potential and absorbing boundaries in two and three spatial dimensions to reduce returning radiation during lifetime estimates. The two studies share two authors (Xie et al., 2021, Sections 2–3).
+%مرحلهٔ معمول;رفتار گزارش‌شده|Typical stage;Reported behaviour
+:آرامش اولیه;ساختار از شرایط آغازین شکل می‌گیرد.|Relaxation;The initial configuration settles.
+:بازهٔ نخست;توزیع انرژی اندکی نوسان دارد و بار جابه‌جا می‌شود.|First plateau;Energy density oscillates slightly as charges swap.
+:واپاشی سریع;انرژی ناحیه و جدایی بارها سریع افت می‌کنند.|Rapid decay;Regional energy and charge separation fall rapidly.
+:بازهٔ دوم;یک تودهٔ نوسانی با چگالی بار بسیار کم باقی می‌ماند.|Second plateau;An oscillon with very small charge densities remains.
+در نمونه‌های دوقطبی دوبعدی، طول عمر به بسامد اولیه و فاصلهٔ آغازین بین توده‌ها وابسته بود. جدول توالی گزارش‌شده را خلاصه می‌کند (Xie et al., 2021, Figs. 2–3, 8–10, 17).|In two-dimensional dipoles the lifetime depended on initial frequency and separation. The table summarizes the reported sequence (Xie et al., 2021, Figs. 2–3, 8–10, 17).
+>حد نتیجه · عمر طولانی در محاسبهٔ عددی برای اثبات پایداری نامحدود کافی نیست.|Limit · A long numerical lifetime cannot establish indefinite stability.
+@see:lr-swap,lr-limit,transformation
+@apa:62 81
+::lr-dirac 21 حد تعمیم به الکترون و پوزیترون|Limits of the electron–positron analogy
+مسیر [[matter/ماده]] ← [[particle-modes/هویت ذره]] · درس‌نامهٔ نظری · [[V-RQ7/V-RQ7]] و [[V-RQ14/V-RQ14]]|Path [[matter/Matter]] · [[particle-modes/Particle identity]] · Lecture notes · [[V-RQ7/V-RQ7]] and [[V-RQ14/V-RQ14]]
+!آیا وارونگی یک فاز برای تبدیل الکترون به پوزیترون کافی است؟|Can a phase reversal alone convert an electron to a positron?
+در کوانتش میدان آزاد دیراک، دو جملهٔ بسط میدان علاوه بر عامل فاز، اسپینور و عملگر متفاوت دارند. فرمول زیر ساختار بسط را بدون ضرایب نرمال‌سازی نشان می‌دهد (Tong, n.d., Chapter 5).|The free Dirac field expansion pairs each phase with a distinct spinor and operator. Normalization factors are suppressed here (Tong, n.d., Chapter 5).
+~ψ(x) ∼ ∑<sub>s</sub> ∫ d³p [a<sub>s</sub>(p) u<sub>s</sub>(p) e<sup>−ip·x</sup> + b<sub>s</sub>†(p) v<sub>s</sub>(p) e<sup>+ip·x</sup>]
+در این قرارداد a الکترون را نابود و b† پوزیترون را ایجاد می‌کند. u و v اسپینور، p چهارتکانه و s برچسب اسپین است. هر دو نوع برانگیختگی انرژی مثبت دارند.|In this notation a annihilates an electron and b† creates a positron. Here u and v are spinors, p is four-momentum and s labels spin. Both excitations have positive energy.
+#حساب بار در پرسش FSR|Charge accounting for FSR
+~ΔQ = (+e) − (−e) = 2e
+اگر e اندازهٔ بار الکترون باشد، چنین تغییری در یک زیرسامانه به تغییر جبرانی منفی دو برابر e در بقیهٔ سامانه نیاز دارد. این شرط بقا سازوکار تبدیل ارائه نمی‌دهد.|For e the elementary charge, the rest of the system would have to compensate by −2e. This conservation requirement alone supplies no conversion mechanism.
+@see:lr-phase,identity-tests,transformation
+@apa:82
+::transformation 21 وجود، هویت، پایداری و تبدیل‌پذیری|Existence, identity, stability and conversion
+!${guideCore[9][1]}
+>پیشنهاد پژوهشی دستیار برای FSR · این چارچوب برای مقایسهٔ منابع است. هیچ آزمایش جدیدی در این مرور انجام نشده است.|Assistant proposal for FSR · This framework organizes the evidence. No new experiment was performed for this review.
+%مفهوم;معیار بررسی;مطالعه|Concept;Criterion;Review
+:وجود;شرایط داشتن پاسخ موضعی با انرژی متناهی;[[lr-limit/کران بسامد]]|Existence;Localized finite-energy solution;[[lr-limit/Frequency bounds]]
+:هویت;کمیت متمایزکنندهٔ دو پاسخ;[[lr-phase/علامت بار]]|Identity;Observable distinguishing two solutions;[[lr-phase/Charge sign]]
+:پایداری;پاسخ به اختلال و طول عمر;[[lr-life/واپاشی]]|Stability;Perturbation response and lifetime;[[lr-life/Decay]]
+:تبدیل‌پذیری;وجود مسیر سازگار با معادلات و بقا;[[lr-swap/شار بار]]|Conversion;Evolution consistent with dynamics and conservation;[[lr-swap/Charge flux]]
+#سه مسیر بررسی پیشنهادی|Three proposed lines of inquiry
+-کاهش نرخ چرخش تا کران مجاز و بررسی شرط موضعی ماندن میدان.|Decrease phase speed toward its allowed lower bound and examine localization.
+-مقایسهٔ دو جهت در انرژی برابر و مشخص‌کردن محل تبادل بار در یک فرایند فرضی.|Compare opposite orientations at equal energy and identify any required charge exchange.
+-بررسی حد بالایی بسامد و وابستگی آن به شکل پتانسیل.|Examine the upper frequency limit and its dependence on the potential.
+#پرسش‌های باز برای مطالعهٔ بعدی|Open questions for follow-up
+-آیا می‌توان با تعیین صریح عامل تحریک، خروج توده از شاخهٔ پاسخ‌های ساکن را بررسی کرد؟|Can an explicit driving mechanism be used to study departure from the stationary branch?
+-کدام گروه مستقل نتیجهٔ جابه‌جایی بار را با شرایط مرزی متفاوت بازتولید کرده است؟|Which independent group has reproduced swapping with different boundary conditions?
+-برای یک ذرهٔ بنیادی، توقف همهٔ تحولات داخلی چه تعریف مشاهده‌پذیری دارد و آیا ذره باقی می‌ماند؟|For an elementary particle, what observable would define a halt of all internal evolution and would the particle persist?
+@see:literature,V-RQ9,V-RQ10,V-RQ11,V-RQ13,V-RQ14,v-proposals
+
 `;

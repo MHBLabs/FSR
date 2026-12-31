@@ -268,3 +268,20 @@ Object.assign(references,{
  79:['DOE Explains...Nuclei','U.S. Department of Energy','https://www.energy.gov/science/doe-explainsnuclei'],
  80:['Observation of Time Reversal Violation in the B0 Meson System','BABAR Collaboration · 2012','https://arxiv.org/abs/1207.5832']
 });
+
+Object.assign(references,{
+ 81:['Charge-swapping Q-balls and their lifetimes','Q.-X. Xie, P. M. Saffin & S.-Y. Zhou · JHEP, 2021','https://arxiv.org/abs/2101.06988'],
+ 82:['Quantizing the Dirac field','D. Tong · Quantum field theory, Chapter 5 · University of Cambridge','https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S5.html']
+});
+const reviewAPA={
+ 76:['Bowcock et al., 2009','Bowcock, P., Foster, D., & Sutcliffe, P. (2009). Q-balls, integrability and duality. <i>Journal of Physics A: Mathematical and Theoretical, 42</i>(8), Article 085403.','10.1088/1751-8113/42/8/085403'],
+ 62:['Copeland et al., 2014','Copeland, E. J., Saffin, P. M., & Zhou, S.-Y. (2014). Charge-swapping Q balls. <i>Physical Review Letters, 113</i>(23), Article 231603.','10.1103/PhysRevLett.113.231603'],
+ 82:['Tong, n.d.','Tong, D. (n.d.). Quantizing the Dirac field. In <i>Quantum field theory</i> (Chap. 5). University of Cambridge.'],
+ 81:['Xie et al., 2021','Xie, Q.-X., Saffin, P. M., & Zhou, S.-Y. (2021). Charge-swapping Q-balls and their lifetimes. <i>Journal of High Energy Physics, 2021</i>(7), Article 62.','10.1007/JHEP07(2021)062']
+};
+function reviewRefs(ids='76 62 82 81'){
+ return '<h2>'+tr('منابع مرور ادبیات · APA 7|Literature review references · APA 7')+'</h2>'+ids.split(' ').map(k=>{
+ const [,entry,doi]=reviewAPA[k],url=doi?'https://doi.org/'+doi:references[k][2];
+ return '<p lang="en" dir="ltr" style="padding-left:1.6em;text-indent:-1.6em;text-align:left;overflow-wrap:anywhere">'+entry+' '+ext(url,url,'inline-link')+'</p>'
+ }).join('');
+}

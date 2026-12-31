@@ -27,6 +27,13 @@ vm.runInContext(`
    current=p;
    const html=p.id==='hypotheses'?registry():article();
    check(html,p.id);
+   if(p.id.startsWith('lr-')){
+    assert(html.includes('APA 7') && html.includes('V-RQ'),p.id);
+    for(const k of p.lines.find(row=>row.startsWith('@apa:')).slice(5).split(' ')){
+     assert(html.includes(reviewAPA[k][0]) && html.includes(reviewAPA[k][1]),p.id);
+     assert(html.includes(references[k][2].split('#')[0]),p.id);
+    }
+   }
    if(!fa&&p.group>=15)assert(!/[آ-ی]/.test(html),p.id);
   }
   for(const [key,s] of Object.entries(labSettings)){
@@ -34,7 +41,7 @@ vm.runInContext(`
    for(const [,args] of presets[key]||[])check(renderTrial(key,{...s,...args}),key);
   }
   const indexed=questionGroups().flat();
-  assert.equal(indexed.filter(([id])=>id.startsWith('V-RQ')).length,7);
+  assert.equal(indexed.filter(([id])=>id.startsWith('V-RQ')).length,14);
   console.log(lang(),pages.length,'pages,',fundamentalQuestions().length,'core questions,',indexed.length,'other questions,',Object.keys(references).length,'references');
  }
  assert.equal(Object.keys(labSettings).length,12);
@@ -51,7 +58,7 @@ vm.runInContext(`
  assert(renderTrial('mix',{a:440,b:441}).includes('881 Hz'));
  assert(renderTrial('mix',{a:440,b:-440}).includes('880 Hz'));
  assert(renderTrial('rotate',{amp:2,rate:3,time:0}).includes('−12'));
- const articleIds=['matter-result','field-lab','perturb-lab','flavour-lab','clock-lab','echo-lab','identity-tests','reading-path'];
+ const articleIds=['literature','lr-phase','lr-swap','lr-limit','lr-life','lr-dirac','transformation','matter-result','field-lab','perturb-lab','flavour-lab','clock-lab','echo-lab','identity-tests','reading-path'];
  for(const id of articleIds)assert(page(id),id);
  assert.equal(readingPriorities.length,10);
  assert.equal(new Set(readingPriorities.map(x=>x[0])).size,10);

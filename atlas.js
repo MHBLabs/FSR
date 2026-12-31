@@ -3,7 +3,7 @@ const atlasPaths=[
  [['particle-modes','ارتعاش و هویت ذرات|Vibration and particle identity','مدهای میدان و ریسمان|Field and string modes'],['charge','بار و پادماده|Charge and antimatter','میدان مختلط و Q-ball|Complex fields and Q-balls'],['stability','پایداری ماده|Material stability','پایداری دینامیکی|Dynamic stability']],
  [['emergence','زمان برآمده|Emergent time','پیج–ووترز|Page–Wootters'],['phase-arrow','جهت زمان|Time’s arrow','فاز و آنتروپی|Phase and entropy'],['trsi','وارونگی و هویت|Reversal and identity','TRSI']]
 ];
-const guideTools=[['paths','نقشهٔ پژوهش|Research map'],['lab','آزمایشگاه|Laboratory'],['basics','مبانی|Basics'],['symbols','راهنمای نمادها|Symbols'],['v-questions','پرسش‌های پژوهشی|Research questions']];
+const guideTools=[['literature','مرور ادبیات|Literature review'],['paths','نقشهٔ پژوهش|Research map'],['lab','آزمایشگاه|Laboratory'],['basics','مبانی|Basics'],['symbols','راهنمای نمادها|Symbols'],['v-questions','پرسش‌های پژوهشی|Research questions']];
 const guideList=(ids,cls='atlas-links')=>`<div class="${cls}">${ids.split(',').map(id=>link(id,`<span>${tr(page(id).title)}</span>${icon('next')}`)).join('')}</div>`;
 const guideHeading=t=>'<h2>'+tr(t)+'</h2>';
 const seven=()=>guideList(pages.filter(p=>p.group===18).map(p=>p.id).join(','));
@@ -99,7 +99,7 @@ function guideNav(p){
  const context={vibration:'frequency,reverse-state',priority:'emergence',wave:'sine-lab',reversing:'lab,sine-lab',experiments:'lab',trsi:'time',assessment:'v-proposals'};
  if(p.group<15)return context[p.id]?relatedLinks(context[p.id]):'';
  if(p.id==='paths')return '';
- const parent={16:'matter',17:'time',18:'lab',19:'lab',20:'v-questions'}[p.group];
+ const parent={16:'matter',17:'time',18:'lab',19:'lab',20:'v-questions',21:'literature'}[p.group];
  return relatedLinks([parent,'paths','symbols'].filter(id=>id&&id!==p.id).join(','));
 }
 

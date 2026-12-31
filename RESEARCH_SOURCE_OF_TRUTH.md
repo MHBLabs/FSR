@@ -2,7 +2,7 @@
 
 **Fundamental Structures of Reality · Research Source of Truth**
 
-نسخهٔ 1.3 · تاریخ مبنا 2026-12-31 · زمان‌ها به وقت تهران (UTC+03:30)
+نسخهٔ 1.4 · تاریخ مبنا 2026-12-31 · زمان‌ها به وقت تهران (UTC+03:30)
 
 [سند مرجع پژوهش FSR](https://mhblabs.github.io/FSR/?lang=fa#source-of-truth) · [خط زمانی ایده‌های FSR](https://mhblabs.github.io/FSR/?lang=fa#timeline) · [فرضیه‌ها و گزاره‌های پژوهش](https://mhblabs.github.io/FSR/?lang=fa#hypotheses) · [English edition](https://mhblabs.github.io/FSR/?lang=en#source-of-truth)
 
@@ -27,6 +27,7 @@
 - [منشأ، اصلاحات و نگهداری سند](https://mhblabs.github.io/FSR/?lang=fa#source-of-truth/7)
 - [دو شاخهٔ ماده و زمان](https://mhblabs.github.io/FSR/?lang=fa#source-of-truth/8)
 - [تمایز ماده و پادماده](https://mhblabs.github.io/FSR/?lang=fa#source-of-truth/9)
+- [مرور ادبیات](https://mhblabs.github.io/FSR/?lang=fa#source-of-truth/10)
 - [نمایهٔ زمانی و منشأ ایده‌ها](#provenance)
 - [منابع علمی مورد استناد](#references)
 
@@ -424,6 +425,48 @@ V-H1 تا V-H4 به‌ترتیب تقدم زمان، تقدم تغییر، وا�
 
 [V-RQ7 · هویت ذره](https://mhblabs.github.io/FSR/?lang=fa#V-RQ7) · [پرسش‌های پژوهشی ارتعاش و هویت](https://mhblabs.github.io/FSR/?lang=fa#v-questions)
 
+### جهت فاز و بار
+
+آیا جهت تحول داخلی یک میدان می‌تواند علامت برخی اعداد کوانتومی را تعیین کند؟
+
+[V-RQ8 · جهت فاز و بار](https://mhblabs.github.io/FSR/?lang=fa#V-RQ8) · [پرسش‌های پژوهشی ارتعاش و هویت](https://mhblabs.github.io/FSR/?lang=fa#v-questions)
+
+### شرط وجود
+
+آیا وجود ساختارهای موضعی پایدار نیازمند حداقل نرخ تحول فاز داخلی است؟
+
+[V-RQ9 · شرط وجود](https://mhblabs.github.io/FSR/?lang=fa#V-RQ9) · [پرسش‌های پژوهشی ارتعاش و هویت](https://mhblabs.github.io/FSR/?lang=fa#v-questions)
+
+### نزدیک صفر
+
+هنگام نزدیک‌شدن نرخ تحول داخلی به صفر، چه اتفاقی برای انرژی، بار و اندازهٔ فضایی ساختار رخ می‌دهد؟
+
+[V-RQ10 · نزدیک صفر](https://mhblabs.github.io/FSR/?lang=fa#V-RQ10) · [پرسش‌های پژوهشی ارتعاش و هویت](https://mhblabs.github.io/FSR/?lang=fa#v-questions)
+
+### مسیر تبدیل
+
+آیا مسیر دینامیکی پیوسته‌ای میان دو ساختار با بارهای مخالف وجود دارد؟
+
+[V-RQ11 · مسیر تبدیل](https://mhblabs.github.io/FSR/?lang=fa#V-RQ11) · [پرسش‌های پژوهشی ارتعاش و هویت](https://mhblabs.github.io/FSR/?lang=fa#v-questions)
+
+### بازتوزیع و هویت
+
+آیا تغییر هویت مشاهده‌شده می‌تواند حاصل بازتوزیع کمیت‌های پایسته باشد؟
+
+[V-RQ12 · بازتوزیع و هویت](https://mhblabs.github.io/FSR/?lang=fa#V-RQ12) · [پرسش‌های پژوهشی ارتعاش و هویت](https://mhblabs.github.io/FSR/?lang=fa#v-questions)
+
+### انرژی و تمایز
+
+تحت چه شرایطی ساختاری می‌تواند با حفظ انرژی ویژگی‌های هویتی خود را تغییر دهد؟
+
+[V-RQ13 · انرژی و تمایز](https://mhblabs.github.io/FSR/?lang=fa#V-RQ13) · [پرسش‌های پژوهشی ارتعاش و هویت](https://mhblabs.github.io/FSR/?lang=fa#v-questions)
+
+### مرز تعمیم
+
+آیا می‌توان رفتار میدان‌های اسکالر مختلط را در چارچوبی دقیق با رفتار میدان‌های فرمیونی مرتبط کرد؟
+
+[V-RQ14 · مرز تعمیم](https://mhblabs.github.io/FSR/?lang=fa#V-RQ14) · [پرسش‌های پژوهشی ارتعاش و هویت](https://mhblabs.github.io/FSR/?lang=fa#v-questions)
+
 ## 9 · تمایز ماده و پادماده
 
 ### سؤال بنیادی
@@ -449,6 +492,20 @@ V-H1 تا V-H4 به‌ترتیب تقدم زمان، تقدم تغییر، وا�
 فیزیک ذرات، کنترل اسپین، نوسان نوترینو و تقارن زمان پرسش‌های تجربی متفاوتی دارند. [منبع 74](https://home.cern/science/physics/standard-model/) [منبع 75](https://www.nature.com/articles/nature05065) [منبع 77](https://arxiv.org/pdf/0811.1194#page=10) [منبع 80](https://arxiv.org/abs/1207.5832) بستگی کوارک‌ها و هسته‌ها نیز از پایداری مدل میدان جداست. [منبع 78](https://www.energy.gov/science/doe-explainsthe-strong-force) [منبع 79](https://www.energy.gov/science/doe-explainsnuclei)
 
 [چه زمانی هویت آشکارشده تغییر می‌کند؟](https://mhblabs.github.io/FSR/?lang=fa#particle-mixing) · [آزمایش نوسان دو طعم نوترینو](https://mhblabs.github.io/FSR/?lang=fa#flavour-lab) · [جهت فاز و پیکان زمان](https://mhblabs.github.io/FSR/?lang=fa#phase-arrow) · [پایداری ماده در برابر اختلال](https://mhblabs.github.io/FSR/?lang=fa#stability) · [پژواک کوانتومی و خطای بازگشت](https://mhblabs.github.io/FSR/?lang=fa#echo-lab) · [خواندن یک ساعت از روی ساعت دیگر](https://mhblabs.github.io/FSR/?lang=fa#clock-lab)
+
+## 10 · مرور ادبیات
+
+### فاز، بار و وجود
+
+کران وجود پاسخ موضعی به پتانسیل وابسته است. [منبع 76](https://arxiv.org/pdf/0809.3895#page=5) دو پژوهش عددی جابه‌جایی بار محلی و طول عمر ساختار مرکب را بررسی می‌کنند. [منبع 62](https://arxiv.org/abs/1409.3232) [منبع 81](https://arxiv.org/abs/2101.06988) برای میدان دیراک باید عملگرهای فرمیونی را در نظر گرفت. [منبع 82](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S5.html)
+
+[T29](https://mhblabs.github.io/FSR/?lang=fa#timeline/T29) · [مرور ادبیات](https://mhblabs.github.io/FSR/?lang=fa#literature) · [فاز داخلی و علامت بار نوتر](https://mhblabs.github.io/FSR/?lang=fa#lr-phase) · [آیا می‌توان از فرکانس صفر عبور کرد؟](https://mhblabs.github.io/FSR/?lang=fa#lr-limit) · [جابه‌جایی بار در یک ساختار مرکب](https://mhblabs.github.io/FSR/?lang=fa#lr-swap) · [طول عمر و پایداری ساختارهای جابه‌جاکنندهٔ بار](https://mhblabs.github.io/FSR/?lang=fa#lr-life) · [حد تعمیم به الکترون و پوزیترون](https://mhblabs.github.io/FSR/?lang=fa#lr-dirac)
+
+### پیشنهاد دستیار
+
+آیا تحول داخلی یک ساختار می‌تواند شرط لازم برای وجود خود آن ساختار باشد؟
+
+[وجود، هویت، پایداری و تبدیل‌پذیری](https://mhblabs.github.io/FSR/?lang=fa#transformation) · [V-RQ9 · شرط وجود](https://mhblabs.github.io/FSR/?lang=fa#V-RQ9) · [V-RQ11 · مسیر تبدیل](https://mhblabs.github.io/FSR/?lang=fa#V-RQ11)
 
 <a id="provenance"></a>
 
@@ -486,6 +543,7 @@ V-H1 تا V-H4 به‌ترتیب تقدم زمان، تقدم تغییر، وا�
 | [T26](https://mhblabs.github.io/FSR/?lang=fa#timeline/T26) | 2026-12-29 | بازخوانی وارونگی و هویت رخداد | پویا، دستیار (ChatGPT)، سند و مخزن | [Reversing به چه معناست؟](https://mhblabs.github.io/FSR/?lang=fa#reversing) · [از وارونگی مسیر تا هویت زمانی](https://mhblabs.github.io/FSR/?lang=fa#trsi) |
 | [T27](https://mhblabs.github.io/FSR/?lang=fa#timeline/T27) | 2026-12-31 | تفکیک ماهیت ذره از جهت زمان | پویا، دستیار (ChatGPT) | [نقشهٔ پژوهش FSR](https://mhblabs.github.io/FSR/?lang=fa#paths) · [ماهیت بنیادی ماده](https://mhblabs.github.io/FSR/?lang=fa#matter) |
 | [T28](https://mhblabs.github.io/FSR/?lang=fa#timeline/T28) | 2026-12-31 | مقایسهٔ دو جهت در میدان مختلط | پویا، دستیار (ChatGPT)، سند و مخزن | [انرژی یکسان، بار مخالف](https://mhblabs.github.io/FSR/?lang=fa#matter-result) · [آزمون‌های هویت ذره](https://mhblabs.github.io/FSR/?lang=fa#identity-tests) |
+| [T29](https://mhblabs.github.io/FSR/?lang=fa#timeline/T29) | 2026-12-31 | مرور ادبیات فاز و بار | پویا، دستیار (ChatGPT) | [مرور ادبیات](https://mhblabs.github.io/FSR/?lang=fa#literature) · [وجود، هویت، پایداری و تبدیل‌پذیری](https://mhblabs.github.io/FSR/?lang=fa#transformation) |
 
 <a id="references"></a>
 
@@ -538,6 +596,8 @@ V-H1 تا V-H4 به‌ترتیب تقدم زمان، تقدم تغییر، وا�
 - 78 · [DOE Explains...The Strong Force](https://www.energy.gov/science/doe-explainsthe-strong-force) · U.S. Department of Energy
 - 79 · [DOE Explains...Nuclei](https://www.energy.gov/science/doe-explainsnuclei) · U.S. Department of Energy
 - 80 · [Observation of Time Reversal Violation in the B0 Meson System](https://arxiv.org/abs/1207.5832) · BABAR Collaboration · 2012
+- 81 · [Charge-swapping Q-balls and their lifetimes](https://arxiv.org/abs/2101.06988) · Q.-X. Xie, P. M. Saffin & S.-Y. Zhou · JHEP, 2021
+- 82 · [Quantizing the Dirac field](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S5.html) · D. Tong · Quantum field theory, Chapter 5 · University of Cambridge
 
 ## بازتولید سند
 

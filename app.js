@@ -44,7 +44,10 @@ function url(id){
 const link=(id,text,cls='')=>`<a href="${url(id)}" data-route class="${cls}" ${(current?.id??'')===id?'aria-current="page"':''}>${text}</a>`;
 const ext=(href,text,cls='')=>`<a href="${href}" class="${cls}" target="_blank" rel="noopener noreferrer">${text}</a>`;
 function cite(s){
- return s.replace(/\[\[([\w-]+)\/([^\]]+)\]\]/g,(_,id,title)=>link(id,title,'inline-link')).replace(/\[(\d+)\]/g,(_,n)=>ext(references[n][2],`<bdi dir="ltr">[${num(n)}]</bdi>`,'ref').replace('class="ref"',`class="ref" title="${references[n][0]}" aria-label="${references[n][0]}"`))
+ return s.replace(/\((Bowcock et al\., 2009|Copeland et al\., 2014|Xie et al\., 2021|Tong, n\.d\.)([^)]*)\)/g,(match,author)=>{
+ const id=Object.keys(reviewAPA).find(k=>reviewAPA[k][0]===author);
+ return ext(references[id][2].split('#')[0],'<bdi dir="ltr">'+match+'</bdi>','inline-link')
+ }).replace(/\[\[([\w-]+)\/([^\]]+)\]\]/g,(_,id,title)=>link(id,title,'inline-link')).replace(/\[(\d+)\]/g,(_,n)=>ext(references[n][2],`<bdi dir="ltr">[${num(n)}]</bdi>`,'ref').replace('class="ref"',`class="ref" title="${references[n][0]}" aria-label="${references[n][0]}"`))
 }
 function header(){
  const dark=root.dataset.mode==='dark';
@@ -113,7 +116,8 @@ function blocks(p){
  return out+(table?'</tbody></table></div>':'')
 }
 const sourceGroups=[
- ['ماده و هویت ذرات|Matter and particle identity','74 59 01 61 62 63 76 64 65 75 14 66 77 67 73 70 71 78 79'],
+ ['مرور ادبیات|Literature review','76 62 82 81'],
+ ['ماده و هویت ذرات|Matter and particle identity','74 59 01 61 62 63 76 81 82 64 65 75 14 66 77 67 73 70 71 78 79'],
  ['موج، فاز و جهت زمان|Waves, phase and time','49 60 55 72 69 24 68 19 29 07 52 54 80'],
  ['حرکت و فضا|Space & motion','14 15 37 40 45'],
  ['زمان|Time','07 19 20 22 23 24 28 29 30 42'],
@@ -129,6 +133,13 @@ function sourceLinks(i){
  return sourceGroups[i][1].split(' ').map(k=>ext(references[k][2],`<b>[${k}]</b><span>${references[k][0]}<small>${references[k][1]}</small></span>${icon('external')}`)).join('');
 }
 function special(key){
+ if(key==='apa'||key.startsWith('apa:'))return reviewRefs(key.split(':')[1]);
+ if(key==='frequency-band')return `<figure style="margin:1.3em 0"><svg viewBox="0 0 360 80" width="100%" dir="ltr" text-anchor="middle" font-size="12" role="img" aria-label="−1 &lt; ω &lt; −1/√2, 1/√2 &lt; ω &lt; 1">
+ <path d="M20 30H340" stroke="currentColor" stroke-dasharray="3 4"/>
+ <path d="M20 30H66.86 M293.14 30H340" stroke="var(--cyan)" stroke-width="7"/>
+ ${[[20,'−1'],[66.86,'−1/√2'],[293.14,'1/√2'],[340,'1']].map(([x,t])=>`<circle cx="${x}" cy="30" r="4" stroke="var(--cyan)" fill="var(--bg,#121827)"/><text x="${x}" y="55" fill="currentColor">${t}</text>`).join('')}
+ <text x="180" y="55" fill="currentColor">0</text><text x="180" y="20" fill="currentColor">ω</text></svg>
+ <figcaption>${tr('خط‌های پیوسته بازه‌های مجازند. نقاط انتهایی خارج از بازه‌اند. خط‌چین میانی شامل صفر است.|Solid segments show allowed intervals. Endpoints are excluded. The dashed gap includes zero.')}</figcaption></figure>`;
  if(key.startsWith('atlas-'))return atlasFeature(key.slice(6));
  if(key==='timeline')return journalIntro();
  if(key==='source-of-truth')return recordContent();
@@ -147,10 +158,10 @@ function special(key){
  if(key==='wave')return waveLab();
  if(key==='branch')return memoryExperiment();
  if(key==='framework')return framework();
- if(key==='refs')return `${relatedLinks('reading-path,matter-result,source-of-truth,timeline,research,all-questions,v-questions,paths')}${link('research-note',tr(page('research-note').title)+' '+icon('arrow'),'jumplink')}${documentLinks()}
- <p>${tr('شماره‌های ۱ تا ۳۶ به کتاب‌نامهٔ اولیه برمی‌گردند. منابع استفاده‌شده را با شمارهٔ ثابت فهرست کرده‌ایم. مدخل‌های ۵۹ تا ۸۰ به دو شاخهٔ ماده و زمان افزوده شده‌اند.|Numbers 1–36 come from the original bibliography. Cited sources retain their IDs. Entries 59–80 supplement the matter and time paths.')}</p>
+ if(key==='refs')return `${relatedLinks('literature,reading-path,matter-result,source-of-truth,timeline,research,all-questions,v-questions,paths')}${link('research-note',tr(page('research-note').title)+' '+icon('arrow'),'jumplink')}${documentLinks()}
+ <p>${tr('شماره‌های ۱ تا ۳۶ به کتاب‌نامهٔ اولیه برمی‌گردند. منابع استفاده‌شده را با شمارهٔ ثابت فهرست کرده‌ایم. مدخل‌های ۵۹ تا ۸۲ به دو شاخهٔ ماده و زمان افزوده شده‌اند.|Numbers 1–36 come from the original bibliography. Cited sources retain their IDs. Entries 59–82 supplement the matter and time paths.')}</p>
  <div class="choices sources">${sourceGroups.map(([t],i)=>`<button data-group="${i}" aria-pressed="${i===0}">${tr(t)}</button>`).join('')}</div>
- <div class="refs" dir="ltr">${sourceLinks(0)}</div>`;
+ <div class="refs" dir="ltr">${sourceLinks(0)}</div>${reviewRefs()}`;
  if(key==='paper')return ext(references['07'][2],references['07'][0]+' '+icon('external'),'paper');
  return figure(key)
 }
