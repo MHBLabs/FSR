@@ -279,9 +279,29 @@ const reviewAPA={
  82:['Tong, n.d.','Tong, D. (n.d.). Quantizing the Dirac field. In <i>Quantum field theory</i> (Chap. 5). University of Cambridge.'],
  81:['Xie et al., 2021','Xie, Q.-X., Saffin, P. M., & Zhou, S.-Y. (2021). Charge-swapping Q-balls and their lifetimes. <i>Journal of High Energy Physics, 2021</i>(7), Article 62.','10.1007/JHEP07(2021)062']
 };
-function reviewRefs(ids='76 62 82 81'){
+function reviewRefs(ids=reviewOrder){
  return '<h2>'+tr('منابع مرور ادبیات · APA 7|Literature review references · APA 7')+'</h2>'+ids.split(' ').map(k=>{
  const [,entry,doi]=reviewAPA[k],url=doi?'https://doi.org/'+doi:references[k][2];
  return '<p lang="en" dir="ltr" style="padding-left:1.6em;text-indent:-1.6em;text-align:left;overflow-wrap:anywhere">'+entry+' '+ext(url,url,'inline-link')+'</p>'
  }).join('');
 }
+
+// Stable IDs for the second literature review. Linked texts may be preprints.
+Object.assign(references,{
+ 83:['Observation of quantum motion of a nanomechanical resonator','A. H. Safavi-Naeini et al. · 2012','https://arxiv.org/abs/1108.4680'],
+ 84:['Invariant variation problems','E. Noether · 1918, translated by M. A. Tavel, 1971','https://arxiv.org/abs/physics/0503066'],
+ 85:['Quantum simulation of the Dirac equation','R. Gerritsma et al. · 2010','https://arxiv.org/abs/0909.0674'],
+ 86:['Quantum corrected Q-ball dynamics','Q.-X. Xie et al. · 2024','https://arxiv.org/abs/2312.01139'],
+ 87:['A 16-parts-per-trillion measurement of the antiproton-to-proton charge–mass ratio','M. J. Borchert et al. · 2022','https://www.nature.com/articles/s41586-021-04203-w'],
+ 88:['Magnetic monopoles in spin ice','C. Castelnovo, R. Moessner & S. L. Sondhi · 2008','https://arxiv.org/abs/0710.5515']
+});
+Object.assign(reviewAPA,{
+ 48:['Fitzpatrick, n.d.','Fitzpatrick, R. (n.d.). 4.7: Simple harmonic oscillator. In <i>Introductory quantum mechanics</i>. Physics LibreTexts.'],
+ 83:['Safavi-Naeini et al., 2012','Safavi-Naeini, A. H., Chan, J., Hill, J. T., Mayer Alegre, T. P., Krause, A., & Painter, O. (2012). Observation of quantum motion of a nanomechanical resonator. <i>Physical Review Letters, 108</i>(3), Article 033602.','10.1103/PhysRevLett.108.033602'],
+ 84:['Noether, 1918/1971','Noether, E. (1971). Invariant variation problems (M. A. Tavel, Trans.). <i>Transport Theory and Statistical Physics, 1</i>(3), 186–207. (Original work published 1918).','10.1080/00411457108231446'],
+ 85:['Gerritsma et al., 2010','Gerritsma, R., Kirchmair, G., Zähringer, F., Solano, E., Blatt, R., & Roos, C. F. (2010). Quantum simulation of the Dirac equation. <i>Nature, 463</i>(7277), 68–71.','10.1038/nature08688'],
+ 86:['Xie et al., 2024','Xie, Q.-X., Saffin, P. M., Tranberg, A., & Zhou, S.-Y. (2024). Quantum corrected Q-ball dynamics. <i>Journal of High Energy Physics, 2024</i>(1), Article 165.','10.1007/JHEP01(2024)165'],
+ 87:['Borchert et al., 2022','Borchert, M. J., Devlin, J. A., Erlewein, S. R., Fleck, M., Harrington, J. A., Higuchi, T., Latacz, B. M., Voelksen, F., Wursten, E. J., Abbass, F., Bohman, M. A., Mooser, A. H., Popper, D., Wiesinger, M., Will, C., Blaum, K., Matsuda, Y., Ospelkaus, C., Quint, W., … Ulmer, S. (2022). A 16-parts-per-trillion measurement of the antiproton-to-proton charge–mass ratio. <i>Nature, 601</i>(7891), 53–57.','10.1038/s41586-021-04203-w'],
+ 88:['Castelnovo et al., 2008','Castelnovo, C., Moessner, R., & Sondhi, S. L. (2008). Magnetic monopoles in spin ice. <i>Nature, 451</i>(7174), 42–45.','10.1038/nature06433']
+});
+const reviewOrder=Object.keys(reviewAPA).sort((a,b)=>reviewAPA[a][1].localeCompare(reviewAPA[b][1],'en')).join(' ');

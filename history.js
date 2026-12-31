@@ -160,3 +160,9 @@ episode('T29','2026-12-31','مرور ادبیات فاز و بار|Review of pha
  ['p','','پویا خواست هر مرور به مسیر، موضوع، پرسش و منبع اصلی متصل باشد و نتیجهٔ ساختگی وارد سایت نشود.|Pouya requested reviews tied to a path, topic, question and primary source with no invented results.'],
  ['a','','دستیار پرسش‌های ۸ تا ۱۴ و تفکیک وجود، هویت، پایداری و تبدیل‌پذیری را پیشنهاد کرد.|The assistant proposed questions 8–14 and a distinction between existence, identity, stability and conversion.']
 ],'literature transformation v-questions sources');
+
+episode('T30','2026-12-31','فرکانس صفر و انرژی نقطهٔ صفر|Zero frequency and zero-point energy',[
+ ['p','','پویا خواست هفت محور مرور دوم با استفاده از ScholarGPT بررسی شوند.|Pouya requested the seven review topics using ScholarGPT.'],
+ ['a','','دستیار چهار پرسش ۱۵ تا ۱۸ و سه آزمایش ذهنی را به عنوان پیشنهاد پژوهشی ثبت کرد.|The assistant proposed questions 15–18 and three thought experiments.'],
+ ['r','','مرور دوم میان کاهش بسامد و کاهش برانگیختگی تمایز می‌گذارد.|The second review distinguishes lowering frequency from removing excitations.']
+],'literature lr-zero lr-ground stop-thought');

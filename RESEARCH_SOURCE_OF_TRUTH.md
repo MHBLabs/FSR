@@ -2,7 +2,7 @@
 
 **Fundamental Structures of Reality · Research Source of Truth**
 
-نسخهٔ 1.4 · تاریخ مبنا 2026-12-31 · زمان‌ها به وقت تهران (UTC+03:30)
+نسخهٔ 1.5 · تاریخ مبنا 2026-12-31 · زمان‌ها به وقت تهران (UTC+03:30)
 
 [سند مرجع پژوهش FSR](https://mhblabs.github.io/FSR/?lang=fa#source-of-truth) · [خط زمانی ایده‌های FSR](https://mhblabs.github.io/FSR/?lang=fa#timeline) · [فرضیه‌ها و گزاره‌های پژوهش](https://mhblabs.github.io/FSR/?lang=fa#hypotheses) · [English edition](https://mhblabs.github.io/FSR/?lang=en#source-of-truth)
 
@@ -28,6 +28,7 @@
 - [دو شاخهٔ ماده و زمان](https://mhblabs.github.io/FSR/?lang=fa#source-of-truth/8)
 - [تمایز ماده و پادماده](https://mhblabs.github.io/FSR/?lang=fa#source-of-truth/9)
 - [مرور ادبیات](https://mhblabs.github.io/FSR/?lang=fa#source-of-truth/10)
+- [مرور دوم · توقف و هویت](https://mhblabs.github.io/FSR/?lang=fa#source-of-truth/11)
 - [نمایهٔ زمانی و منشأ ایده‌ها](#provenance)
 - [منابع علمی مورد استناد](#references)
 
@@ -467,6 +468,30 @@ V-H1 تا V-H4 به‌ترتیب تقدم زمان، تقدم تغییر، وا�
 
 [V-RQ14 · مرز تعمیم](https://mhblabs.github.io/FSR/?lang=fa#V-RQ14) · [پرسش‌های پژوهشی ارتعاش و هویت](https://mhblabs.github.io/FSR/?lang=fa#v-questions)
 
+### توقف و حالت پایه
+
+آیا حذف برانگیختگی‌ها یعنی فرکانس نوسانگر صفر شده است؟
+
+[V-RQ15 · توقف و حالت پایه](https://mhblabs.github.io/FSR/?lang=fa#V-RQ15) · [پرسش‌های پژوهشی ارتعاش و هویت](https://mhblabs.github.io/FSR/?lang=fa#v-questions)
+
+### هویت جمعی
+
+چطور آرایش جمعی می‌تواند رفتاری ذره‌مانند با بار مؤثر ایجاد کند؟
+
+[V-RQ16 · هویت جمعی](https://mhblabs.github.io/FSR/?lang=fa#V-RQ16) · [پرسش‌های پژوهشی ارتعاش و هویت](https://mhblabs.github.io/FSR/?lang=fa#v-questions)
+
+### هم‌پوشانی
+
+تحت چه شرایطی دو ساختار با جهت تحول مخالف پس از هم‌پوشانی باقی می‌مانند؟
+
+[V-RQ17 · هم‌پوشانی](https://mhblabs.github.io/FSR/?lang=fa#V-RQ17) · [پرسش‌های پژوهشی ارتعاش و هویت](https://mhblabs.github.io/FSR/?lang=fa#v-questions)
+
+### نبود تغییر
+
+اگر هیچ تغییر قابل ثبت نباشد، چگونه می‌توان گذشت زمان را از درون سامانه تشخیص داد؟
+
+[V-RQ18 · نبود تغییر](https://mhblabs.github.io/FSR/?lang=fa#V-RQ18) · [پرسش‌های پژوهشی ارتعاش و هویت](https://mhblabs.github.io/FSR/?lang=fa#v-questions)
+
 ## 9 · تمایز ماده و پادماده
 
 ### سؤال بنیادی
@@ -507,6 +532,26 @@ V-H1 تا V-H4 به‌ترتیب تقدم زمان، تقدم تغییر، وا�
 
 [وجود، هویت، پایداری و تبدیل‌پذیری](https://mhblabs.github.io/FSR/?lang=fa#transformation) · [V-RQ9 · شرط وجود](https://mhblabs.github.io/FSR/?lang=fa#V-RQ9) · [V-RQ11 · مسیر تبدیل](https://mhblabs.github.io/FSR/?lang=fa#V-RQ11)
 
+## 11 · مرور دوم · توقف و هویت
+
+### پرسش راهنما
+
+آیا ارتعاش ویژگی یک موجودیت است یا خودِ موجودیت حاصل ارتعاش است؟
+
+[T30](https://mhblabs.github.io/FSR/?lang=fa#timeline/T30) · [مرور ادبیات](https://mhblabs.github.io/FSR/?lang=fa#literature) · [سه آزمایش ذهنی دربارهٔ توقف و هویت](https://mhblabs.github.io/FSR/?lang=fa#stop-thought)
+
+### دو معنای توقف
+
+مرز پایداری به مدل بستگی دارد. [منبع 76](https://arxiv.org/pdf/0809.3895#page=5) در نوسانگر کوانتومی کاهش تعداد برانگیختگی با کاهش بسامد تفاوت دارد. [منبع 48](https://phys.libretexts.org/Bookshelves/Quantum_Mechanics/Introductory_Quantum_Mechanics_%28Fitzpatrick%29/04%3A_One-Dimensional_Potentials/4.07%3A_Simple_Harmonic_Oscillator) [منبع 83](https://arxiv.org/abs/1108.4680)
+
+[فرکانس صفر و مرز پایداری](https://mhblabs.github.io/FSR/?lang=fa#lr-zero) · [انرژی نقطهٔ صفر](https://mhblabs.github.io/FSR/?lang=fa#lr-ground) · [V-RQ15 · توقف و حالت پایه](https://mhblabs.github.io/FSR/?lang=fa#V-RQ15)
+
+### تقارن و برآمدگی
+
+قانون بقا [منبع 84](https://arxiv.org/abs/physics/0503066)، شبیه‌سازی دیراک [منبع 85](https://arxiv.org/abs/0909.0674)، تقریب هارتری [منبع 86](https://arxiv.org/abs/2312.01139)، اندازه‌گیری نسبت بار به جرم [منبع 87](https://www.nature.com/articles/s41586-021-04203-w) و مدل یخ اسپینی [منبع 88](https://arxiv.org/abs/0710.5515) سطوح مختلف شواهد هستند.
+
+[قضیهٔ نوتر و منشأ پایستگی بار](https://mhblabs.github.io/FSR/?lang=fa#lr-noether) · [ریزجنبش دیراک و تداخل](https://mhblabs.github.io/FSR/?lang=fa#lr-zitter) · [سولیتون‌ها و تصحیحات کوانتومی](https://mhblabs.github.io/FSR/?lang=fa#lr-solitons) · [تقارن ماده و پادماده در تلهٔ پنینگ](https://mhblabs.github.io/FSR/?lang=fa#lr-cpt) · [شبه‌ذرات برآمده در یخ اسپینی](https://mhblabs.github.io/FSR/?lang=fa#lr-emergent)
+
 <a id="provenance"></a>
 
 ## نمایهٔ زمانی و منشأ ایده‌ها
@@ -544,6 +589,7 @@ V-H1 تا V-H4 به‌ترتیب تقدم زمان، تقدم تغییر، وا�
 | [T27](https://mhblabs.github.io/FSR/?lang=fa#timeline/T27) | 2026-12-31 | تفکیک ماهیت ذره از جهت زمان | پویا، دستیار (ChatGPT) | [نقشهٔ پژوهش FSR](https://mhblabs.github.io/FSR/?lang=fa#paths) · [ماهیت بنیادی ماده](https://mhblabs.github.io/FSR/?lang=fa#matter) |
 | [T28](https://mhblabs.github.io/FSR/?lang=fa#timeline/T28) | 2026-12-31 | مقایسهٔ دو جهت در میدان مختلط | پویا، دستیار (ChatGPT)، سند و مخزن | [انرژی یکسان، بار مخالف](https://mhblabs.github.io/FSR/?lang=fa#matter-result) · [آزمون‌های هویت ذره](https://mhblabs.github.io/FSR/?lang=fa#identity-tests) |
 | [T29](https://mhblabs.github.io/FSR/?lang=fa#timeline/T29) | 2026-12-31 | مرور ادبیات فاز و بار | پویا، دستیار (ChatGPT) | [مرور ادبیات](https://mhblabs.github.io/FSR/?lang=fa#literature) · [وجود، هویت، پایداری و تبدیل‌پذیری](https://mhblabs.github.io/FSR/?lang=fa#transformation) |
+| [T30](https://mhblabs.github.io/FSR/?lang=fa#timeline/T30) | 2026-12-31 | فرکانس صفر و انرژی نقطهٔ صفر | پویا، دستیار (ChatGPT)، سند و مخزن | [مرور ادبیات](https://mhblabs.github.io/FSR/?lang=fa#literature) · [فرکانس صفر و مرز پایداری](https://mhblabs.github.io/FSR/?lang=fa#lr-zero) |
 
 <a id="references"></a>
 
@@ -569,6 +615,7 @@ V-H1 تا V-H4 به‌ترتیب تقدم زمان، تقدم تغییر، وا�
 - 39 · [Time Regained: How the Human Brain Constructs Memory for Time](https://pmc.ncbi.nlm.nih.gov/articles/PMC6345531/) · PubMed Central
 - 41 · [How Does Webb See Back in Time?](https://science.nasa.gov/mission/webb/science-overview/science-explainers/how-does-webb-see-back-in-time/) · NASA
 - 46 · [Brain Development During Adolescence: Neuroscientific Insights Into This Developmental Period](https://pmc.ncbi.nlm.nih.gov/articles/PMC3705203/) · PubMed Central
+- 48 · [Simple Harmonic Oscillator](https://phys.libretexts.org/Bookshelves/Quantum_Mechanics/Introductory_Quantum_Mechanics_%28Fitzpatrick%29/04%3A_One-Dimensional_Potentials/4.07%3A_Simple_Harmonic_Oscillator) · Richard Fitzpatrick · Physics LibreTexts
 - 52 · [Robustness of the Page-Wootters construction across different pictures, states of the universe and system-clock interactions](https://arxiv.org/abs/2204.11740) · Simone Rijavec · 2023
 - 53 · [The causal set approach to quantum gravity](https://arxiv.org/abs/1903.11544) · Sumati Surya · 2019
 - 54 · [Relational Dynamics with Periodic Clocks](https://arxiv.org/abs/2409.06479v3) · Leonardo Chataignier, Philipp A. Höhn, Maximilian P. E. Lock & Fabio M. Mele · 2024 / v3, 2026
@@ -598,6 +645,12 @@ V-H1 تا V-H4 به‌ترتیب تقدم زمان، تقدم تغییر، وا�
 - 80 · [Observation of Time Reversal Violation in the B0 Meson System](https://arxiv.org/abs/1207.5832) · BABAR Collaboration · 2012
 - 81 · [Charge-swapping Q-balls and their lifetimes](https://arxiv.org/abs/2101.06988) · Q.-X. Xie, P. M. Saffin & S.-Y. Zhou · JHEP, 2021
 - 82 · [Quantizing the Dirac field](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S5.html) · D. Tong · Quantum field theory, Chapter 5 · University of Cambridge
+- 83 · [Observation of quantum motion of a nanomechanical resonator](https://arxiv.org/abs/1108.4680) · A. H. Safavi-Naeini et al. · 2012
+- 84 · [Invariant variation problems](https://arxiv.org/abs/physics/0503066) · E. Noether · 1918, translated by M. A. Tavel, 1971
+- 85 · [Quantum simulation of the Dirac equation](https://arxiv.org/abs/0909.0674) · R. Gerritsma et al. · 2010
+- 86 · [Quantum corrected Q-ball dynamics](https://arxiv.org/abs/2312.01139) · Q.-X. Xie et al. · 2024
+- 87 · [A 16-parts-per-trillion measurement of the antiproton-to-proton charge–mass ratio](https://www.nature.com/articles/s41586-021-04203-w) · M. J. Borchert et al. · 2022
+- 88 · [Magnetic monopoles in spin ice](https://arxiv.org/abs/0710.5515) · C. Castelnovo, R. Moessner & S. L. Sondhi · 2008
 
 ## بازتولید سند
 

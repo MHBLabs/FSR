@@ -1,6 +1,6 @@
 'use strict';
 // A single bilingual record drives the web view and the Markdown export.
-const recordVersion='1.4', recordDate='2026-12-31';
+const recordVersion='1.5', recordDate='2026-12-31';
 const coverage='این مرور بر پایهٔ گفت‌وگوهای بازیابی‌شده، یادداشت پژوهش و تاریخچهٔ دو مخزن است. پوشش کل بایگانی قابل تأیید نیست. انتساب‌ها نقش افراد در همین گفت‌وگوها را نشان می‌دهند و ادعای تقدم علمی ندارند.|Based on retrieved conversations, the research note and two repository histories. Complete archive coverage could not be verified. Attributions describe contributions to these discussions and make no claim of scientific priority.';
 const researchOrigin = {
  H1:['T06','حدس پویا دربارهٔ انبساط، سپس نقد ضرورت آن با مدل ایستا|Pouya’s expansion conjecture, then the static-model objection'],
@@ -83,4 +83,10 @@ researchSections.push(['تمایز ماده و پادماده|Matter and antimat
 researchSections.push(['مرور ادبیات|Literature review',[
  ['فاز، بار و وجود|Phase, charge and existence','کران وجود پاسخ موضعی به پتانسیل وابسته است. [76] دو پژوهش عددی جابه‌جایی بار محلی و طول عمر ساختار مرکب را بررسی می‌کنند. [62] [81] برای میدان دیراک باید عملگرهای فرمیونی را در نظر گرفت. [82]|Existence bounds depend on the potential. [76] Numerical studies address charge swapping and composite lifetime. [62] [81] The Dirac field requires fermionic operators. [82]','T29 literature lr-phase lr-limit lr-swap lr-life lr-dirac'],
  ['پیشنهاد دستیار|Assistant proposal',guideCore[9][1],'transformation V-RQ9 V-RQ11']
+]]);
+
+researchSections.push(['مرور دوم · توقف و هویت|Review two · Stopping and identity',[
+ ['پرسش راهنما|Guiding question',guideCore[10][1],'T30 literature stop-thought'],
+ ['دو معنای توقف|Two meanings of stopping','مرز پایداری به مدل بستگی دارد. [76] در نوسانگر کوانتومی کاهش تعداد برانگیختگی با کاهش بسامد تفاوت دارد. [48] [83]|Stability bounds depend on the model. [76] Reducing occupation differs from reducing frequency. [48] [83]','lr-zero lr-ground V-RQ15'],
+ ['تقارن و برآمدگی|Symmetry and emergence','قانون بقا [84]، شبیه‌سازی دیراک [85]، تقریب هارتری [86]، اندازه‌گیری نسبت بار به جرم [87] و مدل یخ اسپینی [88] سطوح مختلف شواهد هستند.|Conservation [84], Dirac simulation [85], Hartree approximation [86], charge-to-mass measurements [87] and spin ice [88] offer distinct kinds of evidence.','lr-noether lr-zitter lr-solitons lr-cpt lr-emergent']
 ]]);

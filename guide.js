@@ -398,6 +398,83 @@ vibrationStudy.push(
  ['مرز تعمیم|Limits of analogy','آیا می‌توان رفتار میدان‌های اسکالر مختلط را در چارچوبی دقیق با رفتار میدان‌های فرمیونی مرتبط کرد؟|How can complex scalar and fermionic fields be compared rigorously?',
  'مولد تقارن و عملگر بار را در هر نظریه مشخص کن و آمار فرمیونی را لحاظ کن. [82]|Identify each symmetry generator and charge operator and account for fermionic statistics. [82]','Qₑ = e(Nₑ₊ − Nₑ₋)','lr-dirac,particle-modes']
 );
+const phaseTwo=[
+ ['zero','فرکانس صفر و مرز پایداری|Zero frequency and stability','stability','تحلیل دقیق|Exact solutions','9,10',
+ 'آیا با کند کردن چرخش داخلی، تودهٔ میدان تا فرکانس صفر پایدار می‌ماند؟|Does a field lump stay stable as its internal rotation slows toward zero?',
+ 'در مدل یک‌بعدی، پتانسیل تعیین می‌کند کدام پاسخ‌ها وجود دارند. شیب منحنی بار روی شاخهٔ مثبت برای سنجش پایداری کلاسیک به کار می‌رود. در اینجا f اندازهٔ میدان و β ضریب جملهٔ درجهٔ شش است (Bowcock et al., 2009, Eqs. 2.11–2.22).|In one dimension the potential sets the domain of solutions. The charge slope on the positive branch tests classical stability. Here f is the field magnitude and β the sextic coefficient (Bowcock et al., 2009, Eqs. 2.11–2.22).',
+ 'V(f) = f² − f⁴ + βf⁶　　 dQ/dω < 0',
+ `%مدل;بازهٔ وجود برای ω مثبت;پایداری در مدل|Model;Positive branch;Stability in this model
+:β = ½;۱/√۲ تا ۱، بدون دو سر;با نزدیک شدن به کران پایین، انرژی و بار نامحدود رشد می‌کنند و شیب بار منفی است.|β = ½;1/√2 < ω < 1;Energy and charge diverge near the lower bound and the charge slope is negative.
+:β = 0;صفر تا ۱، بدون دو سر;فقط بالاتر از ۱/√۲ معیار شیب برقرار است.|β = 0;0 < ω < 1;Only ω > 1/√2 passes the slope test.
+#وقتی β صفر است|When β is zero
+~Q = 4ω√(1 − ω²)　　 dQ/dω = 4(1 − 2ω²)/√(1 − ω²)
+~κ = √(1 − ω²)　　 f(x) = κ sech(κx)　　 E = 4κ(1 + 2ω²)/3
+با قرار دادن حد ω به سوی صفر در معادلات ۲٫۱۹ و ۲٫۲۰، در واحدهای بی‌بُعد مقاله، بار به صفر، انرژی به چهار سوم و نمایه به تابع سکنت هذلولوی میل می‌کند. این حد ریاضی نمونه‌ای از باقی ماندن یک نمایهٔ ناپایدار با انرژی غیرصفر است.|Taking ω toward zero in Eqs. 2.19–2.20 gives zero limiting charge, energy 4/3 and a hyperbolic secant profile in the paper’s dimensionless units. This mathematical limit illustrates an unstable profile with nonzero energy.
+در مدل اول اصلاً به این حد نمی‌رسیم (Bowcock et al., 2009, Section 2.1).|The first model cannot reach that limit (Bowcock et al., 2009, Section 2.1).`,
+ 'مقایسهٔ خانوادهٔ پاسخ‌ها سرنوشت یک تودهٔ واقعی تحت تحریک را تعیین نمی‌کند. تغییر ω در این جدول معمولاً بار کل را هم تغییر می‌دهد.|A family of solutions cannot predict the fate of a driven lump. Varying ω across the table generally varies total charge too.','76'],
+ ['ground','انرژی نقطهٔ صفر|Zero-point energy','stillness','نظریه و اندازه‌گیری|Theory and measurement','10,15',
+ 'آیا حذف برانگیختگی‌ها یعنی فرکانس نوسانگر صفر شده است؟|Does removing excitations set the oscillator frequency to zero?',
+ 'در نوسانگر هماهنگ، n تعداد کوانتوم‌های برانگیختگی است. ω را جرم m و سختی فنر k تعیین می‌کنند. در حالت پایه n صفر است ولی چاه پتانسیل هنوز وجود دارد (Fitzpatrick, n.d.).|In a harmonic oscillator n counts excitations. Mass m and stiffness k set ω. The ground state has n equal to zero while confinement remains (Fitzpatrick, n.d.).',
+ 'ω = √(k/m)　　 Eₙ = ℏω(n + ½)　　 E₀ = ℏω/2',
+ `~⟨x⟩₀ = 0　　 (Δx)₀² = ℏ/(2mω)
+برای نوسانگرِ با مرکز صفر، میانگین مکان ثابت است و اندازه‌گیری‌های تکراری روی حالت‌های یکسان پراکندگی دارند. این پراکندگی مسیر رفت‌وبرگشت کلاسیکی را مشخص نمی‌کند.|For a centered oscillator the mean position stays fixed while repeated measurements on identically prepared states have a spread. This spread does not specify a classical trajectory.
+#اندازه‌گیری با نور|Optical measurement
+پژوهشگران مُد مکانیکی ۳٫۹۹ گیگاهرتزی را سرد کردند و عدم تقارن دو نوار جانبی نور کاوشگر را سنجیدند. این عدم تقارن به سهم نوسانات نقطهٔ صفر در نویز جابه‌جایی حساس بود. میانگین تعداد فونون‌ها ۲٫۶ با عدم قطعیت ۰٫۲ گزارش شد (Safavi-Naeini et al., 2012).|Researchers cooled a 3.99 GHz mechanical mode and compared the probe’s two optical sidebands. Their asymmetry probed the zero-point contribution to displacement noise. Mean occupancy was 2.6 ± 0.2 phonons (Safavi-Naeini et al., 2012).
+%عملیات;چه تغییر می‌کند؟|Operation;What changes?
+:سرد کردن در ω ثابت;میانگین تعداد فونون‌ها کاهش می‌یابد.|Cooling at fixed ω;Mean phonon occupation falls.
+:کاهش k تا صفر در جرم ثابت;قید مکانی برداشته می‌شود و پهنای حالت پایه در حد صفر رشد نامحدود دارد.|Taking k to zero at fixed mass;Confinement disappears and the limiting ground-state width diverges.`,
+ 'نمونه نزدیک حالت پایه بود. در ω دقیقاً صفر، مدل ذرهٔ آزاد روی خط کامل حالت پایهٔ نرمال‌پذیر ندارد. از این آزمایش نمی‌توان دربارهٔ از بین رفتن یک ذرهٔ بنیادی نتیجه گرفت.|The mode was near its ground state. At exactly zero frequency a free particle on the full line lacks a normalizable ground state. The measurement cannot establish disappearance of an elementary particle.','48 83'],
+ ['noether','قضیهٔ نوتر و منشأ پایستگی بار|Noether’s theorem and charge conservation','charge','قضیه و کاربرد|Theorem and application','8,11',
+ 'اگر جهت فاز علامت بار را تعیین می‌کند، چرا نمی‌توان آن را آزادانه وارونه کرد؟|If phase rotation sets the sign of charge, why can it not be freely reversed?',
+ 'قضیهٔ اول نوتر برای تقارن پیوستهٔ کنش با پارامترهای ثابت، روی جواب‌های معادلات حرکت قانون بقا می‌دهد. در تقارن فاز سراسری، همهٔ نقاط میدان به اندازهٔ یک زاویهٔ یکسان تغییر فاز می‌دهند (Noether, 1918/1971, Theorem I).|Noether’s first theorem relates a continuous finite-parameter symmetry of the action to conservation on solutions. A global phase shift turns every field value by the same constant angle (Noether, 1918/1971, Theorem I).',
+ 'Φ → e<sup>iα</sup>Φ　　 ∂ₜρ + ∇·j = 0　　 Q = ∫ρ d³x',
+ `در مدل میدان مختلط، افزودن زاویهٔ ثابت α نرخ فاز را تغییر نمی‌دهد. ولی مزدوج‌گیری میدان، نرخ را وارونه می‌کند و جواب دیگری با بار مخالف می‌دهد (Bowcock et al., 2009, Eqs. 2.1–2.4).|In the complex field model a constant shift α leaves the phase rate unchanged. Conjugation reverses that rate and gives a different solution with opposite charge (Bowcock et al., 2009, Eqs. 2.1–2.4).
+~θ → θ + α ⇒ θ̇ → θ̇　　 Φ → Φ* ⇒ θ̇ → −θ̇`,
+ 'اگر شار خالص از مرز صفر باشد، بار کل ثابت است. تعویض دو جواب روی کاغذ تحول مجاز یک سامانهٔ بسته را نشان نمی‌دهد.|Zero net boundary flux fixes total charge. Switching solutions on paper does not specify a closed-system trajectory.','76 84'],
+ ['zitter','ریزجنبش دیراک و تداخل|Zitterbewegung and interference','particle-modes','شبیه‌سازی کوانتومی با یون|Trapped-ion quantum simulation','7,14',
+ 'آیا ریزجنبش در هر حالت دیراکی دیده می‌شود؟|Does every Dirac state exhibit trembling motion?',
+ 'در شبیه‌ساز تک‌یونی، دو تراز داخلی یون نقش مؤلفه‌های اسپینور و حرکت یون نقش حرکت ذره را بازی کردند. صورت یک‌بعدی همیلتونی مؤثر با سرعت و جرم قابل تنظیم چنین است (Gerritsma et al., 2010).|Two internal ion levels represented spinor components and ion motion represented particle motion. The effective one-dimensional Hamiltonian has adjustable speed and mass parameters (Gerritsma et al., 2010).',
+ 'H = c<sub>eff</sub> p σₓ + m<sub>eff</sub> c<sub>eff</sub>² σ<sub>z</sub>',
+ `ماتریس‌های پائولی روی دو مؤلفهٔ داخلی عمل می‌کنند. وقتی دو بخش انرژی مثبت و منفی بستهٔ موج هم‌پوشانی داشتند، میانگین مکان نوسان کرد. با جدا شدن آن‌ها این اثر کاهش یافت. در حالت آماده‌شده روی شاخهٔ منفی ریزجنبش دیده نشد (Gerritsma et al., 2010, Figs. 2–3).|Pauli matrices act on the two internal components. Overlapping positive and negative energy components produced oscillations of mean position. Separation reduced the effect. A prepared negative-branch state showed no trembling (Gerritsma et al., 2010, Figs. 2–3).`,
+ 'کمیت اندازه‌گیری‌شده مکان یون در شبیه‌ساز بود. این نتیجه مدرک مشاهدهٔ مستقیم مسیر داخلی الکترون آزاد نیست.|The measured position belonged to the simulated system’s ion. This does not directly resolve internal motion of a free electron.','85'],
+ ['solitons','سولیتون‌ها و تصحیحات کوانتومی|Solitons and quantum corrections','stability','شبیه‌سازی تقریبی|Approximate simulation','9,12',
+ 'وقتی نوسانات کوانتومی را وارد مدل می‌کنیم، بار توده کجا می‌رود؟|Where does the lump’s charge go when quantum fluctuations are included?',
+ 'در تقریب هارتری ناهمگن، پژوهشگران میدان میانگین و مُدهای کوانتومی را با هم دنبال کردند. تجزیهٔ زیر نمادگذاری توضیحی برای جدا کردن میانگین و نوسان پیرامون آن است (Xie et al., 2024).|An inhomogeneous Hartree calculation followed the mean field and quantum modes together. This notation illustrates the split into a mean and fluctuations around it (Xie et al., 2024).',
+ 'Φ̂ = ⟨Φ̂⟩ + δΦ̂　　 ⟨δΦ̂⟩ = 0',
+ `در محاسبات مقاله بار میان میدان میانگین و مُدهای کوانتومی مبادله شد. تصحیحات کوانتومی بسامد جابه‌جایی بار ساختار مرکب را تغییر دادند و برخوردها معمولاً تبادل تناوبی را تضعیف کردند (Xie et al., 2024).|The calculation showed charge exchange between mean field and quantum modes. Corrections changed the swapping frequency of composites and collisions tended to suppress periodic exchange (Xie et al., 2024).`,
+ 'بر پایهٔ چکیدهٔ ناشر. تقریب هارتری حل دقیق تمام اثرهای کوانتومی نیست. بار میدان میانگین به‌تنهایی برای حساب بار کل کافی نیست.|Based on the publisher abstract. Hartree is approximate. Mean-field charge alone cannot account for total charge.','86'],
+ ['cpt','تقارن ماده و پادماده در تلهٔ پنینگ|Matter and antimatter in a Penning trap','charge','اندازه‌گیری مستقیم|Precision measurement','7,13',
+ 'آیا نسبت بار به جرم پروتون و پادپروتون از نظر اندازه متفاوت است؟|Do proton and antiproton charge-to-mass ratios differ in magnitude?',
+ 'میدان مغناطیسی B مسیر بار را خم می‌کند. در حالت ایده‌آل، اندازهٔ بسامد زاویه‌ای سیکلوترونی به اندازهٔ نسبت بار به جرم وابسته است. گروه BASE از طیف‌سنجی تله‌های پنینگ سرد برای مقایسه استفاده کرد (Borchert et al., 2022).|A magnetic field B bends a charged trajectory. The ideal cyclotron angular speed depends on the magnitude of charge divided by mass. BASE used cryogenic Penning-trap spectroscopy for the comparison (Borchert et al., 2022).',
+ 'ω<sub>c</sub> = |q| B / m　　 R = −(q/m)<sub>p̄</sub> / (q/m)<sub>p</sub>',
+ `با این قرارداد، برابری اندازه‌ها و مخالفت علامت‌ها به R برابر یک می‌انجامد. نتیجه با این مقدار سازگار بود. عدم قطعیت نسبی گزارش‌شده ۱۶ قسمت در تریلیون بود (Borchert et al., 2022).|With this sign convention equal magnitudes and opposite signs predict R equal to one. The comparison was consistent with this value at a reported fractional uncertainty of 16 parts per trillion (Borchert et al., 2022).`,
+ 'بر پایهٔ گزارش ناشر و چکیده. عدد ۱۶ اندازهٔ عدم قطعیت است. میدان خارجی حرکت مداری را تعیین می‌کند و آزمایش دربارهٔ منشأ درونی بار داوری نمی‌کند.|Based on the abstract and publisher summary. The 16 parts describe uncertainty. The external field governs orbital motion and the comparison does not identify the origin of charge.','87'],
+ ['emergent','شبه‌ذرات برآمده در یخ اسپینی|Emergent quasiparticles in spin ice','particle-modes','مدل نظری مادهٔ چگال|Condensed matter theory','7,16',
+ 'چطور آرایش جمعی می‌تواند رفتاری ذره‌مانند با بار مؤثر ایجاد کند؟|How can collective ordering produce particle-like behaviour with an effective charge?',
+ 'در یخ اسپینی، جهت‌های مغناطیسی روی چهاروجهی‌ها قرار دارند. در آرایش کم‌انرژی دو جهت به داخل و دو جهت به بیرون‌اند. وارونگی یک اسپین مشترک دو نقص با علامت مخالف می‌سازد (Castelnovo et al., 2008, Eq. 3).|Spin ice consists of tetrahedra with magnetic moments. A low-energy configuration has two pointing in and two out. Reversing one shared spin creates oppositely signed defects (Castelnovo et al., 2008, Eq. 3).',
+ 'Q = ±2μ/a<sub>d</sub>',
+ `%چهاروجهی;تعداد رو به داخل;تعداد رو به بیرون;بار مؤثر|Tetrahedron;In;Out;Effective charge
+:پیش از وارونگی;۲;۲;صفر|Before flip;2;2;Zero
+:همسایهٔ اول پس از وارونگی;۳;۱;یک علامت|First neighbour after flip;3;1;One sign
+:همسایهٔ دوم پس از وارونگی;۱;۳;علامت مخالف|Second neighbour after flip;1;3;Opposite sign
+در این مدل μ اندازهٔ گشتاور مغناطیسی و a با زیرنویس d فاصلهٔ مرکزهای دو چهاروجهی همسایه است. با وارونگی‌های بعدی می‌توان دو نقص را از هم دور کرد (Castelnovo et al., 2008).|Here μ is the magnetic moment magnitude and a with subscript d is the spacing of adjacent tetrahedron centres. Additional flips can separate the defects (Castelnovo et al., 2008).`,
+ 'بار مؤثر مغناطیسی درون ماده تعریف می‌شود. این مثال برای بررسی برآمدگی مفید است و منشأ الکترون را تعیین نمی‌کند.|The effective magnetic charge is defined within the material. This example of emergence does not establish the origin of electrons.','88']
+];
+guideCore.push(['stop-thought','آیا ارتعاش ویژگی یک موجودیت است یا خودِ موجودیت حاصل ارتعاش است؟|Is oscillation a property of an entity or can it constitute the entity?']);
+vibrationStudy.push(
+ ['توقف و حالت پایه|Stopping and the ground state',phaseTwo[1][5],'مقدار میانگین، پراکندگی و فاصلهٔ ترازها را جدا ثبت کن. [48] [83]|Distinguish the mean, spread and level spacing. [48] [83]','E₁ − E₀ = ℏω','lr-ground,lr-zero,stop-thought'],
+ ['هویت جمعی|Collective identity',phaseTwo[6][5],'یک اسپین را روی دو چهاروجهی همسایه دنبال کن و بار مؤثر هر دو را حساب کن. [88]|Track a shared spin and account for both effective charges. [88]','Q₁ + Q₂ = 0','lr-emergent,stop-thought'],
+ ['هم‌پوشانی|Overlap','تحت چه شرایطی دو ساختار با جهت تحول مخالف پس از هم‌پوشانی باقی می‌مانند؟|When can oppositely rotating structures persist after overlap?','فاز نسبی، فاصله، پتانسیل و تابش خروجی را مشخص کن. [62] [81]|Specify relative phase, separation, potential and outgoing radiation. [62] [81]','Qₜₒₜ = Q₁ + Q₂','lr-swap,lr-solitons,stop-thought'],
+ ['نبود تغییر|Absence of change','اگر هیچ تغییر قابل ثبت نباشد، چگونه می‌توان گذشت زمان را از درون سامانه تشخیص داد؟|If no change can be recorded, how could an internal observer detect elapsed time?','ثابت بودن یک مشاهده‌پذیر را از ثابت بودن همهٔ هم‌بستگی‌ها جدا کن.|Distinguish one stationary observable from stationary correlations across the system.','Δθ = 0 (mod 2π)','stop-thought,emergence,clock-lab']
+);
+const twoLang=(a,b)=>[0,1].map(i=>a.split('|')[i]+b.split('|')[i]).join('|');
+const phaseTwoIndex=phaseTwo.map(([id,t,,kind,q])=>':'+[0,1].map(i=>'[[lr-'+id+'/'+t.split('|')[i]+']];'+q.split(',').map(n=>'V-RQ'+n).join(' · ')+';'+kind.split('|')[i]).join('|')).join('\n');
+const phaseTwoText=phaseTwo.map(([id,title,path,kind,q,question,lead,equation,body,limit,refs])=>{
+ const links=q.split(',').map(n=>'[[V-RQ'+n+'/V-RQ'+n+']]').join(' · ');
+ const pathText={'charge':'بار و پادماده|Charge and antimatter','stability':'پایداری ماده|Stability','stillness':'سکون ظاهری|Apparent stillness','particle-modes':'هویت ذره|Particle identity'}[path];
+ const meta=[0,1].map(i=>['[[matter/'+['ماهیت بنیادی ماده','Nature of matter'][i]+']]','[['+path+'/'+pathText.split('|')[i]+']]',kind.split('|')[i],links].join(' · ')).join('|');
+ return ['::lr-'+id+' 21 '+title,meta,'!'+question,lead,'~'+equation,body,'>'+twoLang('دامنهٔ نتیجه · |Scope · ',limit),'@see:literature,stop-thought,'+(id==='ground'?'lr-zero':id==='zero'?'lr-limit':'lr-ground'),'@apa:'+refs].join('\n')
+}).join('\n');
 const labGuide=`
 ::lab 19 آزمایشگاه FSR|FSR laboratory
 از یک آزمایش شروع کن. ابتدا پیش‌بینی کن کدام کمیت ثابت می‌ماند، یک پارامتر را تغییر بده و پیش‌بینی را با مشاهده مقایسه کن. نمودارها محاسبهٔ مدل‌اند و دادهٔ آزمایشگاهی نیستند.|Predict what stays fixed, change one parameter and compare your prediction to the readout. These charts calculate model outputs, not experimental measurements.
@@ -491,7 +568,7 @@ B و C می‌توانند مرجع باشند. نسبت سرعت زاویه‌�
 @see:V-RQ5,V-RQ6,emergence,reset
 ::v-questions 20 پرسش‌های پژوهشی ارتعاش و هویت|Research questions on oscillation and identity
 شمارهٔ هر پرسش ثابت است. شش مورد نخست پیشنهادهای دستیارند. صورت‌بندی هفتم از سؤال پویا دربارهٔ ماهیت ذره می‌آید و اولویت شاخهٔ ماده است. هر پرسش را برای دیدن شواهد و معیار آزمون باز کن.|IDs are stable. The first six are assistant proposals. The seventh comes from Pouya’s question about particle identity and leads the matter branch. Open each question for evidence and a test.
-پرسش‌های ۸ تا ۱۴ پیشنهادهای تازهٔ دستیار در [[literature/مرور ادبیات]] هستند و برای بررسی مطرح شده‌اند.|Questions 8–14 are assistant proposals arising from the [[literature/literature review]].
+پرسش‌های ۸ تا ۱۸ پیشنهادهای تازهٔ دستیار در [[literature/مرور ادبیات]] هستند و برای بررسی مطرح شده‌اند.|Questions 8–18 are assistant proposals arising from the [[literature/literature review]].
 @atlas-rqs
 @see:literature,transformation,identity-tests,reading-path
 @see:all-questions,v-proposals,hypotheses
@@ -501,7 +578,7 @@ ${i===6?'@see:identity-tests,matter-result':i===1?'@see:echo-lab':i===0||i===4?'
 #ارزیابی و روش آزمون|Assessment and test
 ${body}
 ~${formula}
-@see:${related},v-questions,v-proposals`).join('\n')}
+@see:${[...new Set([...related.split(','),...phaseTwo.filter(r=>r[4].split(',').includes(String(i+1))).map(r=>'lr-'+r[0]),'v-questions','v-proposals'])].join(',')}`).join('\n')}
 ::reading-path 20 ده منبع برای مطالعهٔ مرحله‌ای|A ten-source reading path
 این ترتیب برای پیگیری سؤال هویت ذره پیشنهاد شده است. شمارهٔ ردیف اولویت مطالعه است و عدد داخل کروشه شناسهٔ ثابت منبع است. برای هر مطالعه، ادعای قابل‌بررسی را از روش و محدودیت آن جدا کن.|This order follows the particle identity question. Row numbers give reading priority and bracketed numbers identify sources. For each work separate the claim from its method and limits.
 @atlas-priority
@@ -522,7 +599,13 @@ ${body}
 @see:V-RQ1,V-RQ2,V-RQ4,V-RQ5,V-RQ6,clock-lab,three-clocks,H9,hypotheses
 @see:literature,transformation
 ::literature 21 مرور ادبیات|Literature review
-این مرور موضوعی به شاخهٔ [[matter/ماهیت بنیادی ماده]] و پرسش [[V-RQ7/هویت ذره]] می‌پردازد. سه مقاله و یک درس‌نامه بر اساس ارتباط مستقیم با فاز، بار و امکان تبدیل انتخاب شده‌اند. این مجموعه مرور نظام‌مند همهٔ پژوهش‌ها نیست.|This focused review covers [[matter/the nature of matter]] and [[V-RQ7/particle identity]]. Three papers and one lecture chapter were selected for direct relevance to phase, charge and conversion. Coverage is selective.
+این مرور موضوعی به [[matter/ماهیت بنیادی ماده]] و [[V-RQ7/هویت ذره]] می‌پردازد. دامنهٔ آن گزینشی است. هر ردیف به شواهد و محدودیت‌های همان موضوع می‌رسد.|This selective review examines [[matter/the nature of matter]] and [[V-RQ7/particle identity]]. Each row links to evidence and its limits.
+#مرحلهٔ دوم · آیا توقف نوسان معنای یگانه‌ای دارد؟|Phase two · What does stopping an oscillation mean?
+ابتدا [[lr-zero/کاهش بسامد]] را با [[lr-ground/کاهش تعداد برانگیختگی‌ها]] مقایسه کن. اولی می‌تواند معادله یا پاسخ انتخابی را تغییر دهد. دومی می‌تواند در بسامد ثابت رخ دهد.|Compare [[lr-zero/lowering frequency]] with [[lr-ground/removing excitations]]. The former can change the equation or the solution being examined. The latter can occur at fixed frequency.
+%موضوع و پیوند مرور;پرسش;نوع شواهد|Topic and review;Question;Evidence
+${phaseTwoIndex}
+@see:stop-thought,transformation
+#مرحلهٔ اول · فاز و هویت|Phase one · Phase and identity
 %موضوع و پیوند مرور;پرسش;نوع شواهد|Topic and review;Question;Evidence
 :[[lr-phase/فاز و علامت بار]];V-RQ8 · V-RQ13;تحلیل میدان|[[lr-phase/Phase and charge sign]];V-RQ8 · V-RQ13;Field analysis
 :[[lr-limit/مرز وجود تودهٔ میدان]];V-RQ9 · V-RQ10;پاسخ دقیق|[[lr-limit/Existence interval]];V-RQ9 · V-RQ10;Exact solution
@@ -594,6 +677,19 @@ ${body}
 اگر e اندازهٔ بار الکترون باشد، چنین تغییری در یک زیرسامانه به تغییر جبرانی منفی دو برابر e در بقیهٔ سامانه نیاز دارد. این شرط بقا سازوکار تبدیل ارائه نمی‌دهد.|For e the elementary charge, the rest of the system would have to compensate by −2e. This conservation requirement alone supplies no conversion mechanism.
 @see:lr-phase,identity-tests,transformation
 @apa:82
+${phaseTwoText}
+::stop-thought 21 سه آزمایش ذهنی دربارهٔ توقف و هویت|Three thought experiments on stopping and identity
+!${guideCore[10][1]}
+>پیشنهادهای دستیار برای FSR · این سه سناریو آزمایش ذهنی‌اند. برای هیچ‌کدام داده یا نتیجهٔ تجربی تازه‌ای ادعا نمی‌شود.|Assistant proposals for FSR · These thought experiments make no claim to new measurements.
+#۱. توقف ارتعاش|1. Stopping an oscillation
+دو نوسانگر یکسان را تصور کن. یکی را سرد کن و در دیگری فنر را ضعیف کن. آیا می‌توان از سکون میانگین مکان به تنهایی تشخیص داد کدام تغییر رخ داده؟ فاصلهٔ ترازها و پراکندگی مکان را مقایسه کن. برای تعمیم به ذره ابتدا باید مشخص کنیم کدام مُد قابل کنترل است و جرم و بار چگونه سنجیده می‌شوند.|Cool one of two identical oscillators and soften the spring of the other. Can a stationary mean position tell the interventions apart? Compare level spacing and position spread. For a particle we first need to identify the controllable mode and define independent mass and charge measurements.
+@see:V-RQ15,lr-ground,lr-zero
+#۲. دو چرخش مخالف|2. Opposite rotations
+دو توده با انرژی برابر و بار مخالف را نزدیک کن. آیا صفر شدن بار کل همان ناپدید شدن انرژی است؟ برای تمایز عبور، تشکیل ساختار مرکب یا واپاشی، انرژی درون ناحیه و انرژی تابش خروجی را جدا دنبال کن.|Bring together equal-energy lumps of opposite charge. Does zero net charge imply vanishing energy? Track energy inside the region and outgoing radiation to distinguish passage, binding and decay.
+@see:V-RQ17,lr-life,lr-solitons
+#۳. جهان بدون تغییر|3. A world without change
+فرض کن حتی حافظه و ساعت هم نتوانند وضعیت تازه‌ای ثبت کنند. چه مشاهده‌ای دو لحظه را متمایز می‌کند؟ ناتوانی در اندازه‌گیری مدت به‌تنهایی پرسش وجود جهان یا زمان را حل نمی‌کند. در ساعت رابطه‌ای باید امکان تمایز قرائت‌ها و هم‌بستگی آن‌ها را سنجید.|Suppose even memory and clocks cannot acquire a new record. What observation could distinguish two instants? Inability to measure duration alone cannot settle whether the world or time exists. A relational clock needs distinguishable readings and correlations.
+@see:V-RQ18,emergence,three-clocks,bridge,literature
 ::transformation 21 وجود، هویت، پایداری و تبدیل‌پذیری|Existence, identity, stability and conversion
 !${guideCore[9][1]}
 >پیشنهاد پژوهشی دستیار برای FSR · این چارچوب برای مقایسهٔ منابع است. هیچ آزمایش جدیدی در این مرور انجام نشده است.|Assistant proposal for FSR · This framework organizes the evidence. No new experiment was performed for this review.

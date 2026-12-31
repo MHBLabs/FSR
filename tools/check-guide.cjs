@@ -41,7 +41,8 @@ vm.runInContext(`
    for(const [,args] of presets[key]||[])check(renderTrial(key,{...s,...args}),key);
   }
   const indexed=questionGroups().flat();
-  assert.equal(indexed.filter(([id])=>id.startsWith('V-RQ')).length,14);
+  assert.equal(indexed.filter(([id])=>id.startsWith('V-RQ')).length,18);
+  assert.equal(pages.filter(p=>p.id.startsWith('lr-')).length,12);
   console.log(lang(),pages.length,'pages,',fundamentalQuestions().length,'core questions,',indexed.length,'other questions,',Object.keys(references).length,'references');
  }
  assert.equal(Object.keys(labSettings).length,12);
